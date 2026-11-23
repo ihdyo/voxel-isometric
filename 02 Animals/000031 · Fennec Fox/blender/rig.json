@@ -1,0 +1,47 @@
+{
+ "code": "000031",
+ "rigged": "2026-11-22T09:08:25",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T01:36:28",
+ "motion_hash": "f9dbe4e16c9b9b8a",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 12,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48,
+  "sniff": 48
+ },
+ "blend": "000031 \u00b7 Fennec Fox \u00b7 Rig.blend",
+ "glb": "000031 \u00b7 Fennec Fox \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 3.351814084398482,
+  "box_size": [
+   2.3462698590789373,
+   2.045819401741028
+  ]
+ },
+ "vertices": 1290,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "muzzle",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

@@ -1,0 +1,45 @@
+{
+ "code": "000073",
+ "rigged": "2026-11-22T09:41:04",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T06:19:11",
+ "motion_hash": "59e375640e98d4eb",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 11,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48
+ },
+ "blend": "000073 \u00b7 Southern Cassowary \u00b7 Rig.blend",
+ "glb": "000073 \u00b7 Southern Cassowary \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 5.115159366812025,
+  "box_size": [
+   1.8375073153128199,
+   3.5806115567684174
+  ]
+ },
+ "vertices": 1708,
+ "groups": [
+  "beak",
+  "body",
+  "foot_l",
+  "foot_r",
+  "head",
+  "leg_l",
+  "leg_r",
+  "neck",
+  "shin_l",
+  "shin_r"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

@@ -4,7 +4,7 @@
 
 ## Palette (must match `animal.json → look.palette`; the first key is the main colour)
 
-| Key | Colour (hex colour or #hex) | Where |
+| Key | Colour (#RRGGBB) | Where |
 |---|---|---|
 | `skin` | `#A6A09B` | dusky grey mosaic-textured skin plates on torso, head and legs |
 | `fold` | `#57534D` | deep armor-like skin folds across neck, shoulders, back and rump |
@@ -13,34 +13,46 @@
 | `white` | `#FAFAF9` | eye sclera highlight |
 | `eye` | `#171717` | small dark eyes |
 
-Background (not modelled): `#B1E1C9` (soft mint).
+Background (not modelled): `#A7E4C6` (soft mint).
 
 ## Size and pose
 
-- Size: 42 × 16 × 23 voxels posed (L × W × H); longest side 42, budget 38–46 (target 42) from the real size 3.5 m (lip to tail tip, about 3.5 m (body 3.1–3.2 m plus 60–70 cm tail per ADW)).
+- Size: 45 × 17 × 22 voxels posed (L × W × H); longest side 45, budget 39–53 (target 46) from the real size 3.5 m (lip to tail tip, about 3.5 m (body 3.1–3.2 m plus 60–70 cm tail per ADW)).
 - Pose: see Personality, pose and expression. Head towards +X, feet on z = 0 in the rest pose, left flank at −Y; modelled symmetric, mirrored, then posed at the joints.
-- Parts: leg_fl, leg_fr, leg_hl, leg_hr, body, tail, head, horn, ear_l, ear_r.
+- Parts: body, leg_hl, shin_hl, leg_fl, shin_fl, head, muzzle, horn, ear_l, tail, tail_tip, leg_hr, shin_hr, leg_fr, shin_fr, ear_r.
 
 ## Personality, pose and expression
 
 - Personality: quiet and elusive, ancient forest wanderer of Ujung Kulon.
-- Pose: a steady rainforest stride, distinctive saddle-like armor skin folds carved across shoulders and rump, single short horn on the pointed-lip head.
-- Expression: calm dark eyes, pointed prehensile upper lip and erect rounded ears.
+- Pose: a steady rainforest stride on pillar legs, the front left foot forward with its knee folding, the big head turned to the camera and reaching a little up to browse, the single short horn on the nose, the pointed upper lip out, the ears up.
+- Expression: calm dark eyes on the sides of the head under a heavy fold, painted flat.
+
+## Motion (every animal is rigged and animated; set in `animal.json → motion`)
+
+- Plan: walker; actions: `pose`, `idle`, `walk`, `reach`.
+- Sections the rig drives (one bone each, named from `vf_standards.SECTION_STEMS`): leg_hl, shin_hl, leg_fl, shin_fl, head, muzzle, horn, ear_l, tail, tail_tip, leg_hr, shin_hr, leg_fr, shin_fr, ear_r.
+- Done when `vf.py preview` (or `vf.py rig`) reports rig check PASS and the loops look right.
 
 ## Proportions (inclusive voxel ranges of each part in the rest pose, as built)
 
 | Part | x | y | z | Pose |
 |---|---|---|---|---|
-| leg_fl | 17 to 20 | -5 to -2 | 0 to 8 | turned ry -10°; on body |
-| leg_fr | 17 to 20 | 2 to 5 | 0 to 8 | turned ry +5°; on body |
-| leg_hl | 2 to 5 | -5 to -2 | 0 to 8 | turned ry +8°; on body |
-| leg_hr | 2 to 5 | 2 to 5 | 0 to 8 | on body |
-| body | 0 to 23 | -6 to 6 | 8 to 20 |  |
-| tail | -2 to 0 | -1 to 1 | 11 to 17 | turned rx -10°; on body |
-| head | 22 to 33 | -4 to 4 | 9 to 18 | turned rx +4°, ry +3°, rz -8°; on body |
-| horn | 30 to 32 | -1 to 1 | 18 to 22 | turned ry +12°; on head |
-| ear_l | 23 to 24 | -4 to -3 | 18 to 21 | on head |
-| ear_r | 23 to 24 | 3 to 4 | 18 to 21 | on head |
+| body | 0 to 26 | -8 to 8 | 8 to 19 |  |
+| leg_hl | 2 to 6 | -8 to -4 | 4 to 7 | turned ry +12°; on body |
+| shin_hl | 2 to 6 | -8 to -4 | 0 to 3 | turned ry -8°; on leg_hl |
+| leg_fl | 20 to 24 | -8 to -4 | 4 to 7 | turned ry -16°; on body |
+| shin_fl | 20 to 24 | -8 to -4 | 0 to 3 | turned ry +22°; on leg_fl |
+| head | 26 to 34 | -6 to 6 | 8 to 17 | turned rx +3°, ry -4°, rz -14°; on body |
+| muzzle | 34 to 39 | -4 to 4 | 7 to 12 | on head |
+| horn | 35 to 37 | -1 to 1 | 12 to 16 | turned ry -8°; on muzzle |
+| ear_l | 28 to 29 | -6 to -5 | 17 to 20 | turned rx +8°, ry -4°; on head |
+| tail | -3 to 0 | 0 to 0 | 15 to 17 | turned ry -32°, rz +10°; on body |
+| tail_tip | -5 to -3 | 0 to 0 | 15 to 17 | turned ry -6°; on tail |
+| leg_hr | 2 to 6 | 4 to 8 | 4 to 7 | turned ry -12°; on body |
+| shin_hr | 2 to 6 | 4 to 8 | 0 to 3 | on leg_hr |
+| leg_fr | 20 to 24 | 4 to 8 | 4 to 7 | turned ry +10°; on body |
+| shin_fr | 20 to 24 | 4 to 8 | 0 to 3 | on leg_fr |
+| ear_r | 28 to 29 | 5 to 6 | 17 to 20 | turned rx -12°, ry +6°; on head |
 
 ## Recognisable features (in order of importance)
 

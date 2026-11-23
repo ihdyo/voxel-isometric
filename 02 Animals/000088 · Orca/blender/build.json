@@ -1,0 +1,148 @@
+{
+ "code": "000088",
+ "built": "2026-11-22T09:49:19",
+ "blender": "5.3.0",
+ "model_hash": "4d7aa9609b635da3",
+ "look_hash": "324768827ceefe67",
+ "build_standards": {
+  "_system/studio/blender/vf_standards.py": "c878450764209479",
+  "_system/studio/blender/vf_voxel.py": "3a8c897aadf8a319",
+  "_system/studio/blender/vf_scene.py": "a377dedbb887c485"
+ },
+ "standards_version": "2.3",
+ "rig": "iso_top",
+ "geometry": "mob",
+ "model": {
+  "errors": [],
+  "notes": [
+   "the pose moves the lowest point to z = -0.28: the engine sets the animal back on the ground",
+   "posed size 50.4 x 22.6 x 20.3 voxels (L x W x H), 4698 voxels, colours black, eye, saddle, white, parts body, flipper_l, flipper_r, flukes, head, tail, tail_tip; turned flipper_l, flipper_r, flukes, head, tail, tail_tip"
+  ],
+  "size": [
+   50,
+   21,
+   20
+  ],
+  "voxels": 4698
+ },
+ "frames": {
+  "ILL 1x1": {
+   "ortho_scale": 6.256849109983318,
+   "view": [
+    6.256849109983318,
+    6.256849109983318
+   ],
+   "box_size": [
+    4.379794376988323,
+    3.4408242162317038
+   ]
+  },
+  "ILL 9x16": {
+   "ortho_scale": 9.495489164202326,
+   "view": [
+    5.341212654863808,
+    9.495489164202326
+   ],
+   "box_size": [
+    4.379794376988323,
+    3.4408242162317038
+   ]
+  },
+  "ILL 16x9": {
+   "ortho_scale": 8.995618865965238,
+   "view": [
+    8.995618865965238,
+    5.060035612105446
+   ],
+   "box_size": [
+    4.379794376988323,
+    3.4408242162317038
+   ]
+  },
+  "INF 1x1": {
+   "ortho_scale": 9.385772548367989,
+   "view": [
+    9.385772548367989,
+    9.385772548367989
+   ],
+   "box_size": [
+    4.379794376988323,
+    3.4408242162317038
+   ]
+  },
+  "INF 9x16": {
+   "ortho_scale": 14.07865882255198,
+   "view": [
+    7.919245587685488,
+    14.07865882255198
+   ],
+   "box_size": [
+    4.379794376988323,
+    3.4408242162317038
+   ]
+  },
+  "INF 16x9": {
+   "ortho_scale": 10.579213470986288,
+   "view": [
+    10.579213470986288,
+    5.950807577429787
+   ],
+   "box_size": [
+    4.379794376988323,
+    3.4408242162317038
+   ]
+  }
+ },
+ "renders": {
+  "LOW": {
+   "ILL 1x1": {
+    "seconds": 2.8,
+    "size": [
+     1024,
+     1024
+    ],
+    "at": "2026-11-22"
+   },
+   "ILL 9x16": {
+    "seconds": 0.8,
+    "size": [
+     576,
+     1024
+    ],
+    "at": "2026-11-22"
+   },
+   "ILL 16x9": {
+    "seconds": 0.6,
+    "size": [
+     1024,
+     576
+    ],
+    "at": "2026-11-22"
+   },
+   "INF 1x1": {
+    "seconds": 0.9,
+    "size": [
+     1024,
+     1024
+    ],
+    "at": "2026-11-22"
+   },
+   "INF 9x16": {
+    "seconds": 0.7,
+    "size": [
+     576,
+     1024
+    ],
+    "at": "2026-11-22"
+   },
+   "INF 16x9": {
+    "seconds": 0.6,
+    "size": [
+     1024,
+     576
+    ],
+    "at": "2026-11-22"
+   }
+  }
+ }
+}

@@ -1,17 +1,19 @@
-"""Voxel Fauna · what the render menu runs: every step on a chosen list of animals, with chosen options.
+"""Voxel Fauna · what the studio menu runs: every step on a chosen list of animals, with chosen options.
 
-The menu (render_cli.py) decides WHICH animals and WHAT; this module does it, with the live progress line:
+The menu (studio.py) decides WHICH animals and WHAT; this module does it, with the live progress line:
 
     build_many(rows, force)                              model.py -> .blend
     preview_many(rows, force, stills, rig_force, jobs)   LOW stills, then the rig, the rig check and the GIF loops
     final_many(rows, parts, low, force)                  the ULTRA (or LOW) export renders: masters "dyn", "block", the "loop"
     package_many(rows, parts, low, force)                the offline package, any mix of PACKAGE_PARTS
     rig_many(rows, force, no_preview, jobs, lineups)     the rig and loops again
+    collect_many(rows, parts, dest, layout, overwrite)   copies the chosen files (GIF, PDFs, stock JPEG, zip ...) to a folder
 
 `rows` are the menu's rows: (folder, animal, ...). Every function returns (done, skipped): lists of codes and of
 "code (why)" strings, and never stops at one animal's failure: the others go on.
 """
 import os
+import shutil
 import time
 
 import vflib as VL
@@ -298,4 +300,112 @@ def package_many(rows, parts=PART_IDS, low=False, force=False):
         finally:
             VL.LIVE.stop()
     _summary("package", done, skipped)
+    return done, skipped
+
+
+# ---- the export copy: the finished files, copied out to a folder -----------------------------------------------------------
+# (id, label, what it is)
+COLLECT_PARTS = (
+    ("dyn", "Master, dynamic pose", "VF-<code>-MASTER-DYN.png, 4096 px"),
+    ("block", "Master, blocky pose", "VF-<code>-MASTER-BLOCK.png, 4096 px"),
+    ("gif", "Loop GIF", "VF-<code>-LOOP.gif"),
+    ("stock", "Stock JPEG", "VF-<code>-STOCK.jpg"),
+    ("card_en", "A5 card, English", "VF-<code>-CARD-EN.pdf"),
+    ("card_id", "A5 card, Bahasa Indonesia", "VF-<code>-CARD-ID.pdf"),
+    ("zip", "Gumroad zip", "<code> · <Name> · Voxel Fauna.zip"),
+    ("csv", "Stock upload CSVs", "Adobe Stock and Shutterstock sheets"),
+)
+COLLECT_IDS = tuple(p[0] for p in COLLECT_PARTS)
+COLLECT_FOLDER = {"dyn": "Masters", "block": "Masters", "gif": "GIF", "stock": "Stock", "card_en": "PDF", "card_id": "PDF",
+                  "zip": "Gumroad", "csv": "CSV"}
+COLLECT_PRESETS = (
+    ("all", "everything", COLLECT_IDS),
+    ("stock", "stock: JPEG + CSVs", ("stock", "csv")),
+    ("pdf", "PDF cards", ("card_en", "card_id")),
+    ("gif", "GIF", ("gif",)),
+    ("gumroad", "Gumroad zip", ("zip",)),
+    ("masters", "the two masters", ("dyn", "block")),
+)
+
+
+def collect_sources(folder, animal, part):
+    """The files of one part that exist now (a part with nothing built yet gives [])."""
+    import package as PK
+    code = animal["code"]
+    if part == "dyn":
+        outs = [PK.export_file(folder, code, "MASTER-DYN")]
+    elif part == "block":
+        outs = [PK.export_file(folder, code, "MASTER-BLOCK")]
+    else:
+        outs = part_outputs(folder, animal, part)
+    return [p for p in outs if os.path.isfile(p)]
+
+
+def collect_target(dest, folder, part, src, layout):
+    name = os.path.basename(src)
+    if layout == "flat":
+        return os.path.join(dest, name)
+    if layout == "type":
+        return os.path.join(dest, COLLECT_FOLDER[part], name)
+    return os.path.join(dest, os.path.basename(folder), name)
+
+
+def needs_copy(src, dst, overwrite):
+    if not os.path.exists(dst):
+        return True
+    if overwrite == "never":
+        return False
+    if overwrite == "always":
+        return True
+    return os.path.getsize(src) != os.path.getsize(dst) or os.path.getmtime(src) > os.path.getmtime(dst) + 1
+
+
+def collect_state(folder, animal, parts, dest, layout="animal", overwrite="newer"):
+    """'nothing' (none of the chosen files exist yet), 'todo' (one needs copying) or 'done', plus the counts (found, to copy)."""
+    found = todo = 0
+    for part in parts:
+        for src in collect_sources(folder, animal, part):
+            found += 1
+            todo += needs_copy(src, collect_target(dest, folder, part, src, layout), overwrite)
+    return ("nothing" if not found else "todo" if todo else "done"), found, todo
+
+
+def copy_file(src, dst):
+    """Copies through a temporary name so a stopped copy never leaves a half file under the real name."""
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    tmp = dst + ".part"
+    shutil.copy2(src, tmp)
+    os.replace(tmp, dst)
+
+
+def collect_many(rows, parts=COLLECT_IDS, dest="", layout="animal", overwrite="newer", force=False):
+    """Copies the chosen parts of the chosen animals into `dest`. Files already there are left (or replaced) by
+    `overwrite`; `force` replaces all. An animal with none of the chosen files built is skipped with a note."""
+    parts = [p for p in COLLECT_IDS if p in parts]
+    if force:
+        overwrite = "always"
+    done, skipped, n_files, n_bytes = [], [], 0, 0
+    vf.out(f"copy to {dest}  (layout: {layout}, existing files: {overwrite})")
+    for d, an, *_r in rows:
+        try:
+            made = 0
+            for part in parts:
+                for src in collect_sources(d, an, part):
+                    dst = collect_target(dest, d, part, src, layout)
+                    if needs_copy(src, dst, overwrite):
+                        copy_file(src, dst)
+                        made += 1
+                        n_bytes += os.path.getsize(src)
+            n_files += made
+            if made:
+                vf.out(f"  {VL.TICK} {_label(an)}: {made} file(s)")
+                done.append(an["code"])
+            elif collect_state(d, an, parts, dest, layout, overwrite)[1] == 0:
+                skipped.append(f"{an['code']} (nothing built to copy)")
+            else:
+                done.append(an["code"] + " (already there)")
+        except OSError as e:
+            _fail(skipped, an, e)
+    vf.out(f"copied {n_files} file(s), {n_bytes / 1048576:.1f} MB -> {dest}")
+    _summary("export copy", done, skipped)
     return done, skipped

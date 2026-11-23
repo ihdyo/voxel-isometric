@@ -6,7 +6,7 @@ blocky pose, each cropping to 1:1, 9:16 and 16:9), a looped animation (GIF) and 
 in English and in Bahasa Indonesia (front: minimal and playful, the model and the info, no photo for now; back:
 the blocky model, "powered by ihdyo"), sold on **Gumroad** and stock sites (**Adobe Stock** first, then Shutterstock, Freepik and
 others; see `01 Guide/Voxel Fauna · Stock Platforms.md`). The owner is ihdyo, who also runs Nilant (sibling folder
-`../Nilant`); this project copies Nilant's directory conventions, naming, render.bat and Blender render configuration,
+`../Nilant`); this project copies Nilant's directory conventions, naming, voxel.bat and Blender render configuration,
 adapted for stills. Source of truth: `A:\WORK!!\_startup\nilant-voxel-isometric`; remote
 `https://github.com/ihdyo/nilant-isometric-voxel` (branch `main`).
 
@@ -17,14 +17,14 @@ production), `_system/log/DECISIONS.md` (newest rows win), `_system/log/PLAN.md`
 
 ## Consistency contract (the same result whichever model or person works here)
 1. **`python _system/studio/scripts/vf.py verify` before calling any work done.** It checks the standards lock, that
-   the skill's standards table matches the code, every animal's files (sources, photo licence, voxel brief vs palette,
+   the skill's standards table matches the code, every animal's files (sources, reference-photo log, voxel brief vs palette,
    card copy fits) and which `.blend` files are stale.
 2. **The standards are locked** in `_system/data/standards.lock.json`: `vf_standards.py` (every number), `vf_voxel.py`,
    `vf_scene.py`, `vf_job.py`, `infographic.py`. Change one only for a reason, show the owner before/after stills
    (`vf.py selftest`, `vf.py selftest --compare`, an animal's preview), and only after the OK run
    `vf.py lock "what and why"` then `vf.py standards --write`. Never relock to make `verify` pass.
 3. **Built files come from scripts:** an animal's `.blend` from its `blender/model.py` (`vf.py build`), the images from
-   the built `.blend` (`vf.py preview|final`, `render.bat`), `overview.md` and `blender/README.md` from `vf.py`, the
+   the built `.blend` (`vf.py preview|final`, `voxel.bat`), `overview.md` and `blender/README.md` from `vf.py`, the
    registry rows from `vf.py register`, publish-log rows from `vf.py log`. Never edit a built file by hand.
 4. **Two approvals per animal, both the owner's:** the LOW preview (`vf.py approve <code> preview`, before any ULTRA
    render) and the finished animal (`vf.py approve <code> final`). Never approve on the owner's behalf.
@@ -38,7 +38,7 @@ production), `_system/log/DECISIONS.md` (newest rows win), `_system/log/PLAN.md`
    engine for every animal, never in one animal's model or files.
 
 ## Status (2026-11-18)
-- Engine, skill, template, registry, guides, `render.bat` and `key-prompt.md` in place; rig `iso_top` approved;
+- Engine, skill, template, registry, guides, `voxel.bat` and `key-prompt.md` in place; rig `iso_top` approved;
   colour changed to Khronos PBR Neutral + neutral fill (owner: "the model colour is so pale").
 - **Bulky, posed blocky-mob look APPROVED and locked, standards v2.1** (owner, 2026-11-16, after three rounds: "minecraft mobs vibes", "keep the
   texture flat solid", then "blocky bulk style like the attached image", rotatable sections, flat plates, a pose and
@@ -62,15 +62,15 @@ production), `_system/log/DECISIONS.md` (newest rows win), `_system/log/PLAN.md`
   `vf_rig.py` (idle, walk, flap, hop, swim, waddle + species specials) chosen in `animal.json → motion`, and GIF
   previews in `_system/cache/preview/<code>/anim/`. All twenty-five rigged and checked (`vf.py rig-check`: every
   vertex on one bone, each bone bent moves exactly its sections; T-pose sheet
-  `02 Animals/Voxel Fauna · Twenty-five examples · rig check (T-pose).jpg`); approved and locked in v2.2 (below);
+  `02 Animals/_preview/Voxel Fauna · 000001-000025 · rig check (T-pose).jpg`); approved and locked in v2.2 (below);
   expressions and video exports not started (`_system/log/PLAN.md`).
 - **Six models reworked** (owner, 2026-11-17): the polar bear in two body sections (upper and lower, no neck), the
   flamingo's and the frog's legs in upper and lower parts, the koala, wolf and rabbit standing on all four feet.
 - **Owner approved all 25 models and the motion** (2026-11-17): the 25 preview approvals recorded, the motion locked
   as standards v2.2 (`vf_standards.MOTION`, `vf_rig.py` in the lock).
 - **Export package APPROVED and locked, standards v2.2 + the export package** (owner, 2026-11-17: "i approve everything"): `blender/vf_export.py` renders the two masters and the loop
-  frames from the rig (`vf.py final`, `render.bat` → 3, rendering only); `scripts/package.py` builds
-  the GIF and the A5 cards offline (`vf.py package`, `render.bat` → P); Indonesian copy in
+  frames from the rig (`vf.py final`, `voxel.bat` → U, rendering only); `scripts/package.py` builds
+  the GIF and the A5 cards offline (`vf.py package`, `voxel.bat` → P); Indonesian copy in
   `animal.json → i18n.id` for all 25. Checked end to end at LOW on all 25; the ULTRA renders run on the RTX 3050
   (this second PC has an Intel UHD 730, which crashes on a 4096 ULTRA pass). The card front v5: no photo, the Nilant
   wordmark top right, the model centred on its body with its own rendered shadow, a few particles in the background's
@@ -87,7 +87,9 @@ production), `_system/log/DECISIONS.md` (newest rows win), `_system/log/PLAN.md`
     in every file, name and document (`vflib.CODE_DIGITS`, `next_code`).
   - **Tailwind removed:** `03 Design/Color/tailwind-v4-palette.json` deleted; every colour is a hex (the tokens'
     exact values); card colours come from the background's hue on `vf_color.RAMP` (`"#RRGGBB-700"`).
-  - **Backgrounds at one chroma:** OKLCH (0.87, 0.06, hue), the hue per animal from its habitat or the complement of
+  - **Backgrounds at one chroma:** OKLCH (0.87, 0.075, hue) — owner, 2026-11-21: "slightly increase the saturation so
+    the saturation equals to the level of around 200 of the tailwind color" (was 0.06; every background re-written in
+    place, hue and lightness kept, sRGB gamut max where 0.075 will not fit) — the hue per animal from its habitat or the complement of
     its coat (`look.background`, `background_oklch`, `background_name`, `why`; `BACKGROUND_RULE`, ΔE ≥ 20).
   - **Registry split:** `05 Publish/Voxel Fauna · Registry.xlsx` lists the animals' information (all 100,
     `vf.py registry`); each platform has its own workbook in `05 Publish/Platforms/` (items, state, publish log).
@@ -104,10 +106,24 @@ production), `_system/log/DECISIONS.md` (newest rows win), `_system/log/PLAN.md`
   - **A face layer was tried on 000001 and removed entirely** (owner: "undo everything that face related"): every
     face stays painted flat, and the engine has no face-layer code.
   - All 25 rebuilt, rigged (rig check PASS) and looped at LOW; previews need the owner's approval again.
-- Next: the owner's review of the 25 LOW
-  previews (`vf.py approve <code> preview`), the ULTRA renders
-  (`render.bat` → 3, then P) and `approve <code> final`; then `00 TODO/026-100.txt` (the next 75 animals). Still
-  awaiting the owner: the Poppins italic download, contributor names and Gumroad licence.
+- **000026–000100 (the second prompt, 2026-11-21):** information rechecked (copy cut to the card limits, IUCN
+  codes fixed, flagged facts in each animal.json's `notes`), 75 models built (26 resampled to their size budget,
+  25 written), rigged, looped and carded at LOW; lineups per 25 in `02 Animals/_preview/` (`vf.py lineups`);
+  photos pending the owner's OK of the download batch (`info.photo.planned_file`) — **moot now** (owner, 2026-11-21:
+  "remove the photo of the real animal completely": `info.photo` deleted from every animal.json, no photograph on any
+  artwork).
+- **000026–000100 rebuilt to the standard (the third prompt, 2026-11-22, `00 TODO/26-100 new todo.txt`):** the drafts
+  (made elsewhere) missed the requirements; all 75 `model.py` rewritten by hand in three parts (26–50, 51–75,
+  76–100) in the approved style: big sections, mirrored, a stride and the head to the camera, a face painted flat,
+  names the rig drives (apes walk on `leg_fl` + `shin_fl` arms, octopus arms are `leg_*`/`foot_*`/`arm_*`, whales and
+  fish swim `tail` → `tail_tip` → `flukes`; `key-prompt.md` "Other body plans"); motions and briefs updated. A second
+  pass the same day against the measured 1–25 design logic (owner: the kangaroo in a big lower `body` and a smaller
+  upper `torso`; bigger heads on the heavy animals; the shapes that still read deformed). Stills, rigs (all 75 rig
+  checks PASS), loops and LOW cards in English and Indonesian rendered; lineups and before/after sheets per 25 in
+  `02 Animals/_preview/`; the previews wait for the owner's approval.
+- Next: the owner's review of the LOW previews of all 100 (the lineups in
+  `02 Animals/_preview/`; `vf.py approve <code> preview`), the ULTRA renders (`voxel.bat` → U, then P) and
+  `approve <code> final`. Still awaiting the owner: the Poppins italic download, contributor names and Gumroad licence.
 
 ## Hard rules
 - **One source of truth each:** numbers in `_system/studio/blender/vf_standards.py`; an animal's names, look, card copy,
@@ -116,11 +132,12 @@ production), `_system/log/DECISIONS.md` (newest rows win), `_system/log/PLAN.md`
   `05 Publish/Voxel Fauna · Registry.xlsx` (built from `animal.json`); the platform targets and their publish logs in
   `05 Publish/Platforms/Voxel Fauna · <Platform>.xlsx` (+ `Voxel Fauna · Publish Log.md`).
 - **Colours:** every colour is a `#RRGGBB` hex (owner, 2026-11-21: "remove the tailwind color palette completely").
-  Backgrounds: OKLCH lightness 0.87, chroma 0.06 for every animal, the hue chosen per animal (`BACKGROUND_RULE`).
+  Backgrounds: OKLCH lightness 0.87, chroma 0.075 for every animal (the Tailwind-200 level, owner 2026-11-21), the hue chosen per animal (`BACKGROUND_RULE`).
 - **No AI-generated images, ever** (animals, references, backgrounds, photos on the artwork).
-- **Photos:** genuine, public domain, CC0 or CC BY only (never BY-SA, NC, ND), logged in the animal's
-  `docs/references.md` with author, licence and URL, credited on the information artwork. Stock sites get the
-  stock image only (`STOCK.jpg`, the dynamic master; the cards carry a third-party photo); Gumroad gets the whole export package.
+- **Photos (modelling references only, never on the artwork; owner, 2026-11-21: "remove the photo of the real animal
+  completely"):** genuine, public domain, CC0 or CC BY only (never BY-SA, NC, ND), logged in the animal's
+  `docs/references.md` with author, licence and URL (research references, not credited on any artwork). Stock sites get the
+  stock image only (`STOCK.jpg`, the dynamic master); Gumroad gets the whole export package.
 - **No brand in the exports** (owner, 2026-11-15): no logo, watermark, signature or URL in the masters, the stock
   image or the loop. The one exception (owner, 2026-11-17): the back of the A5 card carries "powered by" + the
   ihdyo mark + "ihdyo", small, black on a light background and white on a dark one (`03 Design/Logo/`); and the front of the card carries the
@@ -140,13 +157,13 @@ production), `_system/log/DECISIONS.md` (newest rows win), `_system/log/PLAN.md`
 | `key-prompt.md` | attach it with one animal's `docs/voxel-model.md` to Claude Sonnet (browser) to write that animal's `model.py` |
 | `00 TODO/` | the owner's brief and scratch prompts (not part of the pipeline) |
 | `01 Guide/` | `Voxel Fauna · Production Workflow`, `· Stock Platforms`, `· Prerequisites` |
-| `02 Animals/` | `_Template/` and one folder per species `NNNNNN · Common Name/`: `overview.md` (generated), `animal.json`, `docs/animal-info.md`, `docs/references.md`, `docs/voxel-model.md`, `assets/photos/`, `blender/model.py` + the built `.blend` + `build.json` + `README.md` (+ the animation rig `· Rig.blend`, `· Rig.glb`, `rig.json`), `export/` (the export package: `VF-<code>-MASTER-DYN.png`, `-MASTER-BLOCK.png`, `-LOOP.gif`, `-CARD-EN.pdf`, `-CARD-ID.pdf`; beside them `-STOCK.jpg`, the dynamic master as the stock JPEG, no crop) |
+| `02 Animals/` | `_Template/`, `_preview/` (the review lineups per 25 animals: rig check, motion GIF, LOW illustrations, card fronts and backs; `vf.py lineups`) and one folder per species `NNNNNN · Common Name/`: `overview.md` (generated), `animal.json`, `docs/animal-info.md`, `docs/references.md`, `docs/voxel-model.md`, `assets/photos/`, `blender/model.py` + the built `.blend` + `build.json` + `README.md` (+ the animation rig `· Rig.blend`, `· Rig.glb`, `rig.json`), `export/` (the export package: `VF-<code>-MASTER-DYN.png`, `-MASTER-BLOCK.png`, `-LOOP.gif`, `-CARD-EN.pdf`, `-CARD-ID.pdf`; beside them `-STOCK.jpg`, the dynamic master as the stock JPEG, no crop) |
 | `03 Design/` | `DESIGN-SYSTEM.md`, `Color/` (the colour rules; hex only), `Fonts/` (Poppins, OFL), `Logo/` (the owner's ihdyo mark, for the card back), `Reference/` (approved look sheets) |
 | `04 Library/` | licence and download log |
 | `05 Publish/` | `Voxel Fauna · Registry.xlsx` (Read Me, Animals: the animal information), `Platforms/Voxel Fauna · <Platform>.xlsx` (one per platform: Read Me, Items, Publish Log), `Voxel Fauna · Publish Log.md`, `Voxel Fauna · Publishing Checklist.md`, `Stock/` (CSVs), `Gumroad/` (zips) |
-| `_system/studio/render/` | `render.bat` (double-click: a cover, then every step on the animals you choose, with checkboxes for what to build; `animal_path.txt` = where `02 Animals` is), `P` in its menu packages offline: GIF, cards, stock JPEG and CSVs, zip, registry, `Voxel Fauna · How to Render.md`, `README.md` (status of every animal) |
+| `_for human_/` | the owner's manual tools (2026-11-24): `voxel.bat` (double-click, **the one script**: ASCII header, one-key hotkeys B build, L LOW, U ULTRA, R rig, P package, E export copy, A approve, N new, 1 one animal, D dashboard, F files, V verify, T tools, O open, S settings, H help), `Voxel Fauna · How to Use.md`, `STATUS.md` (status of every animal, written by `vf.py`), `module/` (the data besides the code: `header.txt` the ASCII art, `settings.json` every variable, `options.json`, `python_path.txt`; see `module/README.md`) |
 | `_system/studio/blender/` | engine (bpy): `vf_standards.py`, `vf_voxel.py` (the grid), `vf_scene.py` (meshes, stage, cameras, profiles, passes, composite), `vf_job.py` (one Blender run: build, or open a .blend and render), `vf_rig.py` (the animation rig and motion library, locked), `vf_export.py` (the ULTRA export renders: masters and loop, proposed), `selftest_model.py` |
-| `_system/studio/scripts/` | `vf.py` (command line), `render_cli.py` (render.bat's menu: cover, job screens, animal picker, command line), `render_jobs.py` (what each step runs on the chosen animals; the package in pieces), `render_art.py` (the cover), `vflib.py`, `infographic.py` (card system), `package.py` (GIF, A5 cards; locked), `registry.py`, `stock.py` |
+| `_system/studio/scripts/` | `vf.py` (command line), `studio.py` (the program behind voxel.bat: home screen and hotkeys, settings table, job screens, animal picker, command line), `render_jobs.py` (what each step runs on the chosen animals; the package in pieces; the export copy), `render_art.py` (the cover), `vflib.py`, `infographic.py` (card system), `package.py` (GIF, A5 cards; locked), `registry.py`, `stock.py` |
 | `_system/data/`, `_system/log/`, `_system/cache/` | standards lock + brand; WORKLOG / DECISIONS / PLAN; previews, plates, job logs (git-ignored) |
 | `.claude/skills/` | `voxel-animal-production` (ours, canonical); `bsk-*` generic Blender craft (MIT, from Nilant) |
 
@@ -155,10 +172,12 @@ production), `_system/log/DECISIONS.md` (newest rows win), `_system/log/PLAN.md`
 (LOW from the .blend + contact sheet, then rig and loops) · `approve <code> preview|final` (owner's word only) ·
 `final <code> [--low]` (the two masters and the loop frames; resumes) · `package <code> [--low]` · `package-all` · `package-pending [code]` · `render-all LOW|ULTRA` · `info <code> [--profile LOW|ULTRA]` (re-lay the cards only) ·
 `overview <code>` · `register <code>` · `stock <code> [--only …]` · `log <code|Image ID> <platform> <action>` ·
-`registry` (the Animals sheet from every animal.json) · `selftest [--ultra] [--ratios 1x1] [--compare]` · `rig <code> [--force] [--no-preview]` (animation rig + GIF loops) ·
+`registry` (the Animals sheet from every animal.json) · `lineups [--batch 000026-000050]` (the review sheets per 25 animals in `02 Animals/_preview`) · `selftest [--ultra] [--ratios 1x1] [--compare]` · `rig <code> [--force] [--no-preview]` (animation rig + GIF loops) ·
 `rig-all [--jobs 3]` (+ the motion lineup) · `rig-check [<code>]` (T-pose renders + bend test) · `verify` · `lock "<what and why>"` · `standards [--write]`.
-`render.bat` runs build / previews / finals from a menu. Blender is found through `BLENDER`, then
-`_system/studio/blender_path.txt` (written by render.bat), then the regular 5.3.0 install Nilant uses.
+`_for human_/voxel.bat` runs everything from one menu (`voxel.bat set` lists every setting; `voxel.bat vf <cmd>` runs this engine). Blender is found through `BLENDER`, then the
+setting `paths.blender` (`_for human_/module/settings.json`), then `module/blender_path.txt`, then the regular 5.3.0 install Nilant uses. The animals
+folder is `VF_ANIMALS`, then the setting `paths.animals`, then `02 Animals`. `voxel.bat` > E copies finished files into `paths.export`
+(fallback `_temp/` in this project, git-ignored).
 
 ## Gotchas learned
 - **EEVEE has no shadow catcher** (`is_shadow_catcher` is Cycles only; tested in 5.3.0), and a lit ground in AgX tops
@@ -176,7 +195,7 @@ production), `_system/log/DECISIONS.md` (newest rows win), `_system/log/PLAN.md`
   buffer as is.
 - Poppins' own metrics leave a third of an em of air above each line; the composer measures one em from the ascender
   top (`Pen.ASC = 0.74`) and keeps numbers with their unit when wrapping.
-- `cmd /c render.bat` from a shell whose working directory contains `!` fails ("not recognized"); run it by its full
+- `cmd /c voxel.bat` from a shell whose working directory contains `!` fails ("not recognized"); run it by its full
   path or double-click it (it `cd`s to its own folder).
 - Bash heredocs in this harness mangle backslashes and some apostrophes: write files with the Write/Edit tools. A
   Python script fed through stdin (`python - <<EOF`) also failed to save `Voxel Fauna · Registry.xlsx` (OSError 22 on

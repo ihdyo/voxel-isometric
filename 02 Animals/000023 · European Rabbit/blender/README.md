@@ -11,7 +11,7 @@
 | `000023 · European Rabbit · Rig.glb` | the same rig and actions as glTF binary (Y up, one animation per action) |
 | `rig.json` | the rig's stamp: plan, bones, actions, the still and motion hashes |
 
-- Build: **current**, built 2026-11-21T16:57:14
-- Animation rig: **current**, hopper plan, 11 bones, rigged 2026-11-21T16:57:18
+- Build: **current**, built 2026-11-21T19:49:37
+- Animation rig: **current**, hopper plan, 11 bones, rigged 2026-11-22T09:02:01
 - Model: the pose moves the lowest point to z = -0.12: the engine sets the animal back on the ground; posed size 16.9 x 9.2 x 19.2 voxels (L x W x H), 840 voxels, colours belly, ear, eye, fur, nose, tail, parts body, ear_l, ear_r, head, leg_fl, leg_fr, leg_hl, leg_hr, shin_hl, shin_hr; turned ear_l, ear_r, head, leg_fl, leg_fr
 - Standards 2.3, rig `iso_top`, geometry `mob`, Blender 5.3.0

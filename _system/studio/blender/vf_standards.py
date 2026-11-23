@@ -201,19 +201,25 @@ SHADOW = dict(strength=0.65,      # how dark a full shadow gets (0 = no shadow, 
               smooth=0.004,       # the shadow factor is box-blurred twice over this share of the short side first
               ground_grey=0.25,   # albedo of the shadow-pass ground (keeps its light below 1.0 so nothing clips)
               ground_size=400.0)  # metres
-BACKGROUND_RULE = dict(chroma=0.06, lightness=0.87, lightness_range=(0.74, 0.88), tolerance=0.004,
-                       min_delta_e=20.0, max_chroma=0.07, lightness_band=(0.74, 0.93))
+BACKGROUND_RULE = dict(chroma=0.075, lightness=0.87, lightness_range=(0.74, 0.88), tolerance=0.004,
+                       min_delta_e=20.0, max_chroma=0.11, lightness_band=(0.74, 0.93))
                              # PROPOSED 2026-11-21 (owner: "change all the background colors to break from the color
                              # palette. make it dynamic but have same saturation for all ... show the suitable color
                              # for the animal, like maybe the habitat, the color from color theory"): every background
-                             # is OKLCH (lightness, chroma 0.06, hue): one chroma for the whole collection (0.06 is the
-                             # most every hue holds in sRGB at lightness 0.87), its own hue per animal (its habitat, or
+                             # is OKLCH (lightness, chroma 0.075, hue): one chroma for the whole collection, its own hue
+                             # per animal (its habitat, or
                              # the complement of its coat), written in animal.json look.background (hex),
                              # background_oklch [L, C, h] and background_name. Lightness 0.87 unless the animal's
                              # main colour needs another (0.74-0.88) to stand out by CIE76 delta E 20 (a fixed chroma
                              # cannot reach the old 30 against a mid-grey coat). `max_chroma` and `lightness_band` keep
                              # pastel() a safety net that leaves a rule background unchanged.
                              # Before (2026-11-16): a Tailwind token or hex rendered as a pastel, chroma capped at 0.07.
+                             # CHANGED 2026-11-21 (owner: "the background saturation is too low. slightly increase the
+                             # saturation so the saturation equals to the level of around 200 of the tailwind color, then
+                             # edit all the animal background color"): chroma 0.06 -> 0.075, the level of the Tailwind
+                             # -200 shades (median OKLCH chroma of red-200 ... rose-200 = 0.073-0.077). Every background
+                             # re-written at its own lightness and hue, chroma 0.075 or the sRGB gamut maximum at that
+                             # lightness and hue when 0.075 will not fit (deep blues and reds, vf_color.gamut_max).
                              # APPROVED by the owner 2026-11-16 (owner: "the background color is too vibrant, make it slightly
                              # desaturated so the animal more popup", then "keep the background vivid but pastel (not
                              # too vibrant or neon), keep it calm"): the background renders as a vivid pastel of its
@@ -267,17 +273,18 @@ FRAMING = {
             "9x16": dict(zone=(0.0, 0.0, 1.0, 1.0), fill=0.82),
             "16x9": dict(zone=(0.0, 0.0, 1.0, 1.0), fill=0.68)},
     "INF": {"1x1": dict(zone=(0.31, 0.32, 0.97, 0.71), fill=0.94),
-            "9x16": dict(zone=(0.03, 0.215, 0.62, 0.475), fill=0.94),
+            "9x16": dict(zone=(0.03, 0.215, 0.97, 0.475), fill=0.94),
             "16x9": dict(zone=(0.02, 0.08, 0.48, 0.95), fill=0.90)},
 }
 
 # ---- Information artwork (Duolingo-style card system) ----------------------------------------------------------------------
-# Owner (2026-11-16): "edit it like the duolingo style so it more appealing" and "provide the real photo of the animal
-# on the animal's infograph". One system in three arrangements (never a crop of another): chunky rounded cards with a
-# darker "lip" under them (flat, no gradients, no shadows), white stat tiles, a bold full-colour fun-fact card, an
-# IUCN chip in the status colour, and a real photograph in a framed card with its credit. Units: u = 1 % of the
-# frame's short side; boxes in frame fractions (x0, y0, x1, y1). Type never shrinks to fit: too much text is an error
-# naming the field to shorten. Copy rules (voice) are in the skill, section 5.
+# Owner (2026-11-16): "edit it like the duolingo style so it more appealing". One system in three arrangements (never
+# a crop of another): chunky rounded cards with a darker "lip" under them (flat, no gradients, no shadows), white stat
+# tiles, a bold full-colour fun-fact card, an IUCN chip in the status colour. The real photograph was removed
+# completely 2026-11-21 (owner: "remove the photo of the real animal completely"): the header takes the photo's place
+# (1x1, 16x9) and the 9x16 animal takes its zone (FRAMING above). Units: u = 1 % of the frame's short side; boxes in
+# frame fractions (x0, y0, x1, y1). Type never shrinks to fit: too much text is an error naming the field to shorten.
+# Copy rules (voice) are in the skill, section 5.
 TYPE = dict(display="Poppins-ExtraBold.ttf", heading="Poppins-Bold.ttf", body="Poppins-Medium.ttf",
             value="Poppins-ExtraBold.ttf", label="Poppins-Bold.ttf", italic="Poppins-MediumItalic.ttf",
             italic_fallback="Poppins-Medium.ttf", fact="Poppins-SemiBold.ttf", faux_italic_shear=0.2,
@@ -285,11 +292,11 @@ TYPE = dict(display="Poppins-ExtraBold.ttf", heading="Poppins-Bold.ttf", body="P
 INFO_STYLE = dict(
     # APPROVED by the owner 2026-11-16 (owner: "edit the infographic card design to more appealing. current design is too lame and
     # boring and have tight spacing, make it breathe"): chunkier cards with roomier padding, wider gutters, a pixel-art
-    # icon badge on every heading and stat tile (the voxel look carried into the cards), the photo as a tilted sticker.
-    # Was radius 1.5, lip 0.6, pad 1.4, photo frame 0.7, no icons, no tilt.
+    # icon badge on every heading and stat tile (the voxel look carried into the cards). The photograph and its frame,
+    # tilt and licence list were removed 2026-11-21 (owner: "remove the photo of the real animal completely").
+    # Was radius 1.5, lip 0.6, pad 1.4, no icons.
     radius=2.2, lip=0.9, pad=2.0,               # u: card corner radius, the darker lip under a card, inner padding
-    card="white", photo_frame=1.0,              # stat tiles and info cards are white; the photo sits in a white frame
-    photo_tilt=-3.0,                            # degrees: the framed photo is pasted like a sticker, tilted a little
+    card="white",                               # stat tiles and info cards are white
     gap=2.2,                                    # u: the gutter between stat tiles
     tile_pad=1.3,                               # u: the inner padding of a stat tile (a compact chip)
     badge_shades=-100,                          # an icon badge on a white card: the background family one step lighter
@@ -308,27 +315,26 @@ INFO_STYLE = dict(
                 ("weight", "weight"), ("lifespan", "heart"), ("egg", "egg"), ("litter", "egg"), ("bab", "egg"),
                 ("young", "egg"), ("pregnan", "egg"), ("speed", "bolt"), ("walk", "bolt"), ("dive", "bolt"),
                 ("breath", "bolt")),
-    photo_licences=("Public domain", "CC0", "CC BY 2.0", "CC BY 2.5", "CC BY 3.0", "CC BY 4.0"),
 )
 INFO_LAYOUTS = {
-    "1x1": dict(header=(0.06, 0.055, 0.64, 0.27), photo=(0.695, 0.06, 0.935, 0.285),
+    "1x1": dict(header=(0.06, 0.055, 0.94, 0.27),
                 stats=(0.06, 0.33, 0.295, 0.705), stats_cols=1,
                 cards=[("habitat", (0.06, 0.745, 0.34, 0.945)), ("diet", (0.36, 0.745, 0.64, 0.945)),
                        ("fact", (0.66, 0.745, 0.94, 0.945))],
                 size=dict(kicker=1.15, title=6.2, sci=2.3, chip=1.15, label=1.05, value=2.2, heading=1.3,
-                          body=1.6, fact=1.65, credit=0.9)),
-    "9x16": dict(header=(0.07, 0.035, 0.93, 0.205), photo=(0.645, 0.228, 0.93, 0.39),
+                          body=1.6, fact=1.65)),
+    "9x16": dict(header=(0.07, 0.035, 0.93, 0.205),
                  stats=(0.07, 0.488, 0.93, 0.615), stats_cols=2,
                  cards=[("habitat", (0.07, 0.637, 0.93, 0.738)), ("diet", (0.07, 0.755, 0.93, 0.853)),
                         ("fact", (0.07, 0.87, 0.93, 0.975))],
                  size=dict(kicker=2.0, title=8.8, sci=3.6, chip=2.0, label=1.8, value=3.7, heading=2.1,
-                           body=2.45, fact=2.5, credit=1.4)),
-    "16x9": dict(header=(0.50, 0.055, 0.785, 0.355), photo=(0.805, 0.065, 0.962, 0.355),
+                           body=2.45, fact=2.5)),
+    "16x9": dict(header=(0.50, 0.055, 0.965, 0.355),
                  stats=(0.50, 0.39, 0.965, 0.62), stats_cols=2,
                  cards=[("habitat", (0.50, 0.65, 0.649, 0.945)), ("diet", (0.658, 0.65, 0.807, 0.945)),
                         ("fact", (0.816, 0.65, 0.965, 0.945))],
                  size=dict(kicker=1.75, title=6.8, sci=3.0, chip=1.75, label=1.45, value=2.7, heading=1.55,
-                           body=1.85, fact=1.9, credit=1.25)),
+                           body=1.85, fact=1.9)),
 }
 INFO_LIMITS = dict(common=22, scientific=34, kicker=30, stats=4, stat_label=12, stat_value=11,
                    habitat=100, diet=95, fact=115, facts=2)

@@ -2,7 +2,7 @@
   "code": "000041",
   "common": "Japanese Macaque",
   "scientific": "Macaca fuscata",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,12 +13,12 @@
       "white": "#FAFAF9",
       "eye": "#973C00"
     },
-    "background": "#F9C5CC",
+    "background": "#FDC3CB",
     "background_name": "soft rose",
     "background_oklch": [
-      0.87,
-      0.06,
-      9.1
+      0.871,
+      0.067,
+      9.3
     ],
     "accent": null,
     "why": "A soft cherry-blossom rose pink that echoes Japanese spring blossoms and complements the expressive red face.",
@@ -31,7 +31,7 @@
     }
   },
   "info": {
-    "kicker": "Mammal · Old World monkey family",
+    "kicker": "Mammal · Monkey family",
     "classification": {
       "kingdom": "Animalia",
       "phylum": "Chordata",
@@ -81,7 +81,7 @@
       }
     ],
     "habitat": {
-      "text": "Subtropical evergreen forests, cool temperate broadleaf woods and snowy subalpine mountains across Honshu, Shikoku and Kyushu.",
+      "text": "Warm evergreen forests up to snowy mountains on Japan's islands of Honshu, Shikoku and Kyushu.",
       "source": [
         1,
         2
@@ -95,7 +95,7 @@
     },
     "facts": [
       {
-        "text": "Known as 'snow monkeys', they are the northernmost-living non-human primates and famously soak in volcanic hot springs.",
+        "text": "Called 'snow monkeys', they live farther north than any other monkey and soak in hot springs.",
         "source": [
           1,
           3
@@ -107,18 +107,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Yosemite",
-      "licence": "CC BY 3.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Macaca_fuscata_fuscata1.jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -164,23 +153,26 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "602dfe25c14e80ad/39a5ba96fd7df517"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 036-050); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "quadruped",
+    "plan": "walker",
     "actions": [
       "pose",
       "idle",
-      "walk",
-      "groom"
+      "walk"
     ],
     "status": "proposed 2026-11-20, not approved yet"
   },

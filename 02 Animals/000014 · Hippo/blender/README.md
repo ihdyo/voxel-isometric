@@ -11,7 +11,7 @@
 | `000014 · Hippo · Rig.glb` | the same rig and actions as glTF binary (Y up, one animation per action) |
 | `rig.json` | the rig's stamp: plan, bones, actions, the still and motion hashes |
 
-- Build: **current**, built 2026-11-21T16:56:13
-- Animation rig: **current**, walker plan, 10 bones, rigged 2026-11-21T16:56:18
+- Build: **current**, built 2026-11-21T19:47:13
+- Animation rig: **current**, walker plan, 10 bones, rigged 2026-11-22T08:57:50
 - Model: the pose moves the lowest point to z = -0.47: the engine sets the animal back on the ground; posed size 45.1 x 22.1 x 28.4 voxels (L x W x H), 12343 voxels, colours eye, mouth, pink, skin, tusk, parts body, ear_l, ear_r, head, jaw, leg_fl, leg_fr, leg_hl, leg_hr; turned ear_l, ear_r, head, jaw, leg_fl, leg_fr, leg_hl, leg_hr
 - Standards 2.3, rig `iso_top`, geometry `mob`, Blender 5.3.0

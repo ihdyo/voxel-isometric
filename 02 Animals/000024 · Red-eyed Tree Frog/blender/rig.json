@@ -1,10 +1,10 @@
 {
  "code": "000024",
- "rigged": "2026-11-21T16:57:25",
+ "rigged": "2026-11-22T09:02:36",
  "blender": "5.3.0",
- "still_built": "2026-11-21T16:57:21",
+ "still_built": "2026-11-21T19:49:53",
  "motion_hash": "6a2530cb68587d06",
- "rig_engine": "78ec5c9923cbc596",
+ "rig_engine": "4bfb0382aa1b12db",
  "plan": "hopper",
  "bones": 9,
  "fps": 24,
@@ -16,10 +16,10 @@
  "blend": "000024 \u00b7 Red-eyed Tree Frog \u00b7 Rig.blend",
  "glb": "000024 \u00b7 Red-eyed Tree Frog \u00b7 Rig.glb",
  "frame": {
-  "ortho_scale": 3.2381152849235564,
+  "ortho_scale": 3.4362132515228847,
   "box_size": [
-   2.266680699446489,
-   1.9774862229824066
+   2.405349276066019,
+   2.390244521200657
   ]
  },
  "vertices": 1176,

@@ -13,12 +13,12 @@
       "nose": "#FFA1AD",
       "eye": "#0A0A0A"
     },
-    "background": "#D0DAAE",
+    "background": "#CFDBA3",
     "background_name": "spring-meadow green",
     "background_oklch": [
-      0.87,
-      0.06,
-      118
+      0.869,
+      0.075,
+      118.1
     ],
     "accent": null,
     "why": "A spring meadow, where rabbits graze at dawn and dusk.",
@@ -105,18 +105,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-close-up.jpg",
-      "author": "Rolf Dietrich Brecher",
-      "licence": "CC BY 2.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Wild_rabbit_(27990033777).jpg",
-      "centre": [
-        0.4,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -153,9 +142,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "d3f5c35b89ff76fc/d0771d09d3c9efed"
+    "preview_key": "a2502e7b36404d07/25818c3f5ec0c55f"
   },
   "notes": [
     "Seeded 2026-11-16 (owner: 'create another 10 animals', chose the mixed set incl. game mobs); facts from ADW, the IUCN assessment and cited papers; photos approved by the owner as a batch."

@@ -1,31 +1,52 @@
 """000032 · Arctic Fox (Vulpes lagopus) · voxel model, bulky blocky-mob style.
-Built from docs/voxel-model.md. Palette keys: coat, shade, nose, pad, white, eye. Size: 34 x 13 x 18 voxels posed."""
+Built from docs/voxel-model.md. Palette keys: coat, shade, nose, pad, white, eye. Size: 30 x 13 x 18 voxels posed.
+Personality: plucky and cozy, wrapped in a thick winter coat. Pose: a brisk trot on short furry legs, the front left
+paw forward, the round head turned to the camera, the small rounded ears perked, the big bottle-brush tail held out
+behind and a little up. Expression: bright golden-amber eyes with black pupils to the inside under faint grey brows,
+a cheerful smile under the black button nose, painted flat."""
 
 
 def build(g):
-    # fluffy winter-white body
-    g.box((1, -4, 5), (17, 4, 12), "coat", part="body")
-    g.paint((2, -3, 5), (16, 3, 6), "shade", of="body")
-    # short furred legs
-    for leg, x in (("leg_hl", 2), ("leg_fl", 14)):
-        g.box((x, -4, 0), (x + 2, -2, 5), "coat", part=leg)
-        g.paint((x, -4, 0), (x + 2, -2, 0), "pad", of=leg)
-        g.joint(leg, pivot=(x + 1, -3, 5), parent="body")
-    # thick bottle-brush tail
-    g.box((-10, -2, 7), (0, 2, 11), "coat", part="tail")
-    g.paint((-10, -2, 7), (-1, 2, 8), "shade", of="tail")
-    g.joint("tail", pivot=(1, 0, 9), rotate=(0, -12, -6), parent="body")
-    # compact head and small rounded ears
-    g.box((16, -4, 9), (23, 4, 16), "coat", part="head")
-    g.box((23, -2, 9), (24, 2, 12), "coat", part="head")
-    g.set(24, 0, 12, "nose", part="head")
-    g.box((23, -3, 13), (23, -3, 14), "white", part="head")
-    g.box((23, -2, 13), (23, -2, 14), "eye", part="head")
-    g.joint("head", pivot=(17, 0, 12), rotate=(4, 2, -10), parent="body")
-    g.box((17, -4, 16), (19, -2, 18), "coat", part="ear_l")
-    g.paint((19, -3, 16), (19, -3, 17), "shade", of="ear_l")
-    g.joint("ear_l", pivot=(18, -3, 16), parent="head")
+    # body: a puffy white box, cool grey shading underneath
+    g.box((0, -4, 4), (11, 4, 10), "coat", part="body")
+    g.paint((1, -3, 4), (10, 3, 4), "shade", of="body")
+    g.paint((0, -4, 4), (11, -4, 5), "shade", of="body")
+    # legs: short 3 x 3 pillars, furry grey soles
+    for name, x in (("leg_hl", 1), ("leg_fl", 8)):
+        g.box((x, -4, 0), (x + 2, -2, 3), "coat", part=name)
+        g.paint((x, -4, 0), (x + 2, -2, 0), "pad", of=name)
+        g.joint(name, pivot=(x + 1.5, -3, 4), parent="body")
+    # head: a big round box, wider than the body, a grey chin
+    g.box((11, -5, 7), (17, 5, 14), "coat", part="head")
+    g.paint((15, -5, 7), (17, 5, 7), "shade", of="head")
+    g.joint("head", pivot=(12, 0.5, 10), rotate=(3, 4, -14), parent="body")
+    # face, painted flat: amber eyes with the black pupils to the inside, faint grey level brows
+    g.box((17, -4, 10), (17, -4, 11), "eye", part="head")
+    g.box((17, -3, 10), (17, -3, 11), "nose", part="head")
+    g.set(17, -4, 11, "white", part="head")
+    g.box((17, -4, 12), (17, -3, 12), "shade", part="head")
+    # muzzle: short, the black button nose on its top front edge, a cheerful U smile
+    g.box((18, -2, 7), (19, 2, 9), "coat", part="muzzle")
+    g.paint((19, -1, 9), (19, 1, 9), "nose", of="muzzle")
+    g.box((19, -1, 7), (19, 1, 7), "nose", part="muzzle")
+    g.set(19, -2, 8, "nose", part="muzzle")
+    g.joint("muzzle", pivot=(18, 0.5, 8), parent="head")
+    # ears: small rounded blocks, grey inside
+    g.box((13, -4, 15), (14, -3, 16), "coat", part="ear_l")
+    g.paint((14, -3, 15), (14, -3, 15), "shade", of="ear_l")
+    g.joint("ear_l", pivot=(13.5, -3, 15), rotate=(10, 0, 0), parent="head")
+    # the big bottle-brush tail: two thick blocks held out behind
+    g.box((-5, -2, 6), (-1, 2, 10), "coat", part="tail")
+    g.paint((-5, -2, 6), (-1, 2, 6), "shade", of="tail")
+    g.joint("tail", pivot=(0, 0.5, 8), rotate=(0, 12, 12), parent="body")
+    g.box((-9, -2, 6), (-6, 2, 9), "coat", part="tail_tip")
+    g.joint("tail_tip", pivot=(-5.5, 0.5, 7.5), rotate=(0, 14, 8), parent="tail")
     g.mirror()
-    g.joint("leg_fl", pivot=(15, -3, 5), rotate=(0, -12, 0), parent="body")
-    g.joint("leg_hl", pivot=(3, -3, 5), rotate=(0, 10, 0), parent="body")
-    g.joint("leg_fr", pivot=(15, 3, 5), rotate=(0, 6, 0), parent="body")
+    # the other corner of the smile, the right ear tipped back a little (lopsided and cheerful)
+    g.set(19, 2, 8, "nose", part="muzzle")
+    g.joint("ear_r", pivot=(13.5, 4, 15), rotate=(-14, 10, 0), parent="head")
+    # a brisk trot: the front left paw forward, the hind left back
+    g.joint("leg_fl", pivot=(9.5, -3, 4), rotate=(0, -20, 0), parent="body")
+    g.joint("leg_fr", pivot=(9.5, 4, 4), rotate=(0, 14, 0), parent="body")
+    g.joint("leg_hl", pivot=(2.5, -3, 4), rotate=(0, 16, 0), parent="body")
+    g.joint("leg_hr", pivot=(2.5, 4, 4), rotate=(0, -14, 0), parent="body")

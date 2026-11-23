@@ -2,7 +2,7 @@
   "code": "000098",
   "common": "Monarch Butterfly",
   "scientific": "Danaus plexippus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,11 +12,11 @@
       "body": "#171717",
       "eye": "#171717"
     },
-    "background": "#E0D5A8",
+    "background": "#E3D59C",
     "background_name": "soft straw",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.871,
+      0.075,
       95.9
     ],
     "accent": null,
@@ -30,7 +30,7 @@
     }
   },
   "info": {
-    "kicker": "Insect · Brush-footed butterfly family",
+    "kicker": "Insect · Brush-footed family",
     "classification": {
       "kingdom": "Animalia",
       "phylum": "Chordata",
@@ -104,18 +104,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -152,25 +141,28 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "649fb46290f1bc5c/e750982c8d6cd9a0"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
-    "plan": "flier",
+    "plan": "bird",
     "actions": [
       "pose",
       "idle",
-      "flutter",
-      "glide"
+      "flap"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "2026-11-21: model written; rigged and looped at LOW"
   },
   "i18n": {
     "id": {

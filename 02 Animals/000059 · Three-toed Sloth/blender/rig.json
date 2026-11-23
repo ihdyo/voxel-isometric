@@ -1,0 +1,45 @@
+{
+ "code": "000059",
+ "rigged": "2026-11-22T09:32:11",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T02:27:42",
+ "motion_hash": "8e613c1d73e7ea36",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 10,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48,
+  "doze": 48
+ },
+ "blend": "000059 \u00b7 Three-toed Sloth \u00b7 Rig.blend",
+ "glb": "000059 \u00b7 Three-toed Sloth \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 3.4345456994404753,
+  "box_size": [
+   2.2890135234442415,
+   2.4041819896083325
+  ]
+ },
+ "vertices": 1674,
+ "groups": [
+  "body",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "shin_fl",
+  "shin_fr",
+  "tail"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

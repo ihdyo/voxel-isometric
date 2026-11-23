@@ -4,7 +4,7 @@
 
 ## Palette (must match `animal.json → look.palette`; the first key is the main colour)
 
-| Key | Colour (hex colour or #hex) | Where |
+| Key | Colour (#RRGGBB) | Where |
 |---|---|---|
 | `coat` | `#F54900` | rusty red-brown back, head and muscular tail |
 | `belly` | `#FEF3C6` | pale cream chest, belly and inner limbs |
@@ -13,33 +13,44 @@
 | `white` | `#FAFAF9` | the white of each eye |
 | `eye` | `#171717` | the pupils |
 
-Background (not modelled): `#EECEAA` (soft sand).
+Background (not modelled): `#F4CC9E` (soft sand).
 
 ## Size and pose
 
-- Size: 24 × 14 × 40 voxels rest (L × W × H); longest side 40, budget 48–56 (target 56) from the real size 2.4 m (head-and-body 1.3–1.6 m plus tail 1.0–1.2 m).
+- Size: 28 × 15 × 37 voxels posed (L × W × H); longest side 37, budget 34–46 (target 40) from the real size 2.4 m (head-and-body 1.3–1.6 m plus tail 1.0–1.2 m).
 - Pose: see Personality, pose and expression. Head towards +X, feet on z = 0 in the rest pose, left flank at −Y; modelled symmetric, mirrored, then posed at the joints.
-- Parts: body, tail, leg_hl, foot_hl, arm_l, head, ear_l, arm_r, ear_r.
+- Parts: body, torso, leg_hl, shin_hl, leg_fl, head, muzzle, ear_l, tail, tail_tip, leg_hr, shin_hr, leg_fr, ear_r.
 
 ## Personality, pose and expression
 
 - Personality: energetic and alert, spring-loaded sprinter of the red centre.
-- Pose: upright poised stance balanced on long hind feet and heavy tail, ears perked forward.
-- Expression: bright curious eyes and a twitching nose.
+- Pose: upright and poised on the long hind feet and the heavy tail, the body in two sections (owner, 2026-11-22: "the kangaroo body should separated from upper and bottom body while the upper body smaller"): the big lower body with the thighs on its flanks, the smaller upper body leaning a little forward with the short forepaws held up near the chest (the left one higher), the head turned to the camera, the tall pointed ears perked (one swivelled back).
+- Expression: bright curious eyes with the pupils to the inside under brows lifting to the middle, a small smile under the twitching dark nose, painted flat.
+
+## Motion (every animal is rigged and animated; set in `animal.json → motion`)
+
+- Plan: hopper; actions: `pose`, `idle`, `hop`.
+- Sections the rig drives (one bone each, named from `vf_standards.SECTION_STEMS`): torso, leg_hl, shin_hl, leg_fl, head, muzzle, ear_l, tail, tail_tip, leg_hr, shin_hr, leg_fr, ear_r.
+- Done when `vf.py preview` (or `vf.py rig`) reports rig check PASS and the loops look right.
 
 ## Proportions (inclusive voxel ranges of each part in the rest pose, as built)
 
 | Part | x | y | z | Pose |
 |---|---|---|---|---|
-| body | 8 to 19 | -5 to 5 | 9 to 25 |  |
-| tail | 0 to 8 | -2 to 2 | 2 to 11 | turned ry +8°; on body |
-| leg_hl | 9 to 15 | -7 to -4 | 4 to 12 | turned ry -10°; on body |
-| foot_hl | 11 to 22 | -7 to -4 | 0 to 2 | on leg_hl |
-| arm_l | 16 to 21 | -6 to -4 | 18 to 22 | turned ry +18°; on body |
-| head | 12 to 23 | -4 to 4 | 25 to 32 | turned rx +4°, ry +4°, rz -10°; on body |
-| ear_l | 13 to 15 | -4 to -2 | 32 to 39 | turned rx -8°, ry +6°, rz +8°; on head |
-| arm_r | 16 to 21 | 4 to 6 | 18 to 22 | turned ry +18°; on body |
-| ear_r | 13 to 15 | 2 to 4 | 32 to 39 | turned rx +8°, ry +6°, rz -8°; on head |
+| body | 0 to 9 | -5 to 5 | 6 to 15 |  |
+| torso | 2 to 8 | -4 to 4 | 15 to 24 | turned ry +6°; on body |
+| leg_hl | 0 to 7 | -7 to -5 | 5 to 13 | on body |
+| shin_hl | 0 to 10 | -7 to -5 | 0 to 4 | on leg_hl |
+| leg_fl | 9 to 10 | -4 to -3 | 17 to 21 | turned ry -30°; on torso |
+| head | 3 to 10 | -4 to 4 | 24 to 31 | turned rx +3°, ry -4°, rz -14°; on torso |
+| muzzle | 10 to 13 | -2 to 2 | 25 to 27 | on head |
+| ear_l | 5 to 6 | -4 to -3 | 31 to 36 | turned rx +6°, ry -4°; on head |
+| tail | -7 to 0 | -2 to 2 | 6 to 10 | turned ry -18°; on body |
+| tail_tip | -13 to -7 | -1 to 1 | 6 to 8 | turned ry -14°; on tail |
+| leg_hr | 0 to 7 | 5 to 7 | 5 to 13 | on body |
+| shin_hr | 0 to 10 | 5 to 7 | 0 to 4 | on leg_hr |
+| leg_fr | 9 to 10 | 3 to 4 | 17 to 21 | turned ry -12°; on torso |
+| ear_r | 5 to 6 | 3 to 4 | 31 to 36 | turned rx -12°, ry +14°; on head |
 
 ## Recognisable features (in order of importance)
 

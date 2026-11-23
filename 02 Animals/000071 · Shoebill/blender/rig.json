@@ -1,0 +1,48 @@
+{
+ "code": "000071",
+ "rigged": "2026-11-22T10:19:42",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T09:37:43",
+ "motion_hash": "3d5916d239017bdd",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 14,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48
+ },
+ "blend": "000071 \u00b7 Shoebill \u00b7 Rig.blend",
+ "glb": "000071 \u00b7 Shoebill \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 4.5617994686056464,
+  "box_size": [
+   2.7298473288685017,
+   3.1932596280239522
+  ]
+ },
+ "vertices": 2352,
+ "groups": [
+  "beak",
+  "body",
+  "foot_l",
+  "foot_r",
+  "head",
+  "leg_l",
+  "leg_r",
+  "neck",
+  "shin_l",
+  "shin_r",
+  "tail",
+  "wing_l",
+  "wing_r"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

@@ -1,0 +1,47 @@
+{
+ "code": "000033",
+ "rigged": "2026-11-22T09:10:05",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T01:37:44",
+ "motion_hash": "f9dbe4e16c9b9b8a",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 12,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48,
+  "sniff": 48
+ },
+ "blend": "000033 \u00b7 Raccoon \u00b7 Rig.blend",
+ "glb": "000033 \u00b7 Raccoon \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 3.765455395761706,
+  "box_size": [
+   2.635818777033194,
+   2.0280061811208725
+  ]
+ },
+ "vertices": 1654,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "muzzle",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

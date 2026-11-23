@@ -2,7 +2,7 @@
   "code": "000061",
   "common": "Sunda Pangolin",
   "scientific": "Manis javanica",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,12 +12,12 @@
       "claw": "#D6D3D1",
       "eye": "#171717"
     },
-    "background": "#B0E1CA",
+    "background": "#A6E4C7",
     "background_name": "soft mint",
     "background_oklch": [
-      0.87,
-      0.06,
-      164.3
+      0.869,
+      0.075,
+      164.7
     ],
     "accent": null,
     "why": "A lush Southeast-Asian-forest emerald pastel that sets off its overlapping olive-brown keratin scales.",
@@ -73,7 +73,7 @@
       },
       {
         "label": "Scales",
-        "value": "~20% of weight",
+        "value": "~20% weight",
         "source": [
           1
         ]
@@ -93,7 +93,7 @@
     },
     "facts": [
       {
-        "text": "The world's only truly scaly mammal—its overlapping armour scales are made of keratin, the same protein as human fingernails.",
+        "text": "The only mammal covered in scales, made of keratin, the same stuff as your fingernails.",
         "source": [
           1
         ]
@@ -104,18 +104,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Manis_javanica",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,28 +140,33 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "86a73bcc0436f87b/0c7d60039f45215c"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",
     "actions": [
       "pose",
       "idle",
-      "walk"
+      "walk",
+      "sniff"
     ],
-    "status": "planned"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {
-      "common": "Trenggiling Sunda (Sunda Pangolin)",
+      "common": "Trenggiling Sunda",
       "kicker": "Mamalia · Keluarga trenggiling",
       "stats": [
         {

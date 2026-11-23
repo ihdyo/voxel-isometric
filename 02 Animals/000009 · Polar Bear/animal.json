@@ -10,12 +10,12 @@
       "dark": "#171717",
       "shine": "#FFFFFF"
     },
-    "background": "#B4D9FA",
+    "background": "#B0D9FF",
     "background_name": "arctic-sea blue",
     "background_oklch": [
       0.87,
-      0.06,
-      245
+      0.068,
+      245.5
     ],
     "accent": null,
     "why": "The cold blue of the Arctic sea, a little darker so the white bear stands out.",
@@ -102,18 +102,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-on-ice.jpg",
-      "author": "Christopher Michel",
-      "licence": "CC BY 2.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Polar_Bear_with_its_tongue_sticking_out.jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -149,9 +138,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "f6dba3c331337db9/064d1367b2633307"
+    "preview_key": "de0352f8fc723117/6e723d16219d4763"
   },
   "notes": [
     "Example animal seeded 2026-11-16 (owner: 'generate at least 10 example animals'); facts from ADW, IUCN and cited papers."

@@ -1,11 +1,11 @@
 {
  "code": "000019",
- "built": "2026-11-21T16:56:47",
+ "built": "2026-11-21T19:48:34",
  "blender": "5.3.0",
  "model_hash": "466284a26799fd83",
- "look_hash": "734de5805dc426c8",
+ "look_hash": "bd4ed28b2ff6c0a3",
  "build_standards": {
-  "_system/studio/blender/vf_standards.py": "ece495001a07e70d",
+  "_system/studio/blender/vf_standards.py": "c878450764209479",
   "_system/studio/blender/vf_voxel.py": "3a8c897aadf8a319",
   "_system/studio/blender/vf_scene.py": "a377dedbb887c485"
  },
@@ -71,10 +71,10 @@
    ]
   },
   "INF 9x16": {
-   "ortho_scale": 7.645133274386938,
+   "ortho_scale": 7.621566178170436,
    "view": [
-    4.300387466842652,
-    7.645133274386938
+    4.287130975220871,
+    7.621566178170436
    ],
    "box_size": [
     2.384994889110935,
@@ -93,5 +93,56 @@
    ]
   }
  },
- "renders": {}
+ "renders": {
+  "LOW": {
+   "ILL 1x1": {
+    "seconds": 1.5,
+    "size": [
+     1024,
+     1024
+    ],
+    "at": "2026-11-21"
+   },
+   "ILL 9x16": {
+    "seconds": 0.3,
+    "size": [
+     576,
+     1024
+    ],
+    "at": "2026-11-21"
+   },
+   "ILL 16x9": {
+    "seconds": 0.4,
+    "size": [
+     1024,
+     576
+    ],
+    "at": "2026-11-21"
+   },
+   "INF 1x1": {
+    "seconds": 0.5,
+    "size": [
+     1024,
+     1024
+    ],
+    "at": "2026-11-21"
+   },
+   "INF 9x16": {
+    "seconds": 0.4,
+    "size": [
+     576,
+     1024
+    ],
+    "at": "2026-11-21"
+   },
+   "INF 16x9": {
+    "seconds": 0.4,
+    "size": [
+     1024,
+     576
+    ],
+    "at": "2026-11-21"
+   }
+  }
+ }
 }

@@ -11,7 +11,7 @@
 | `000024 · Red-eyed Tree Frog · Rig.glb` | the same rig and actions as glTF binary (Y up, one animation per action) |
 | `rig.json` | the rig's stamp: plan, bones, actions, the still and motion hashes |
 
-- Build: **current**, built 2026-11-21T16:57:21
-- Animation rig: **current**, hopper plan, 9 bones, rigged 2026-11-21T16:57:25
+- Build: **current**, built 2026-11-21T19:49:53
+- Animation rig: **current**, hopper plan, 9 bones, rigged 2026-11-22T09:02:36
 - Model: posed size 18.1 x 15.0 x 10.6 voxels (L x W x H), 907 voxels, colours belly, blue, green, pupil, red, toe, yellow, parts body, head, leg_fl, leg_fr, leg_hl, leg_hr, shin_hl, shin_hr; turned head
 - Standards 2.3, rig `iso_top`, geometry `mob`, Blender 5.3.0

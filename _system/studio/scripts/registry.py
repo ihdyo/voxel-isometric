@@ -6,7 +6,7 @@ excel files." So:
 
     05 Publish/Voxel Fauna · Registry.xlsx                 Read Me + Animals: one row per species with its information
                                                            (names, classification, IUCN, size, stats, habitat, diet,
-                                                           facts, colours, photo, motion, status, approvals)
+                                                           facts, colours, motion, status, approvals)
     05 Publish/Platforms/Voxel Fauna · <Platform>.xlsx     one workbook per platform: Read Me (its rules), Items (what
                                                            goes there, per animal, with the upload state) and its
                                                            Publish Log
@@ -38,7 +38,7 @@ ANIMALS = [("Code", 9, False), ("Common name", 22, False), ("Common name (ID)", 
            ("Stat 2", 22, False), ("Stat 3", 22, False), ("Stat 4", 22, False), ("Habitat", 50, False),
            ("Diet", 50, False), ("Fun fact", 60, False), ("Second fact", 60, False), ("Background", 10, False),
            ("Background name", 20, False), ("Main colour", 10, False), ("Palette", 40, False), ("Motion", 30, False),
-           ("Photo credit", 34, False), ("Sources", 8, False), ("Folder", 34, False), ("Status", 16, False),
+           ("Sources", 8, False), ("Folder", 34, False), ("Status", 16, False),
            ("Preview approved", 15, False), ("Final approved", 14, False), ("Notes", 40, True)]
 ITEMS = [("Image ID", 24, False), ("Animal code", 11, False), ("Common name", 22, False),
          ("Scientific name", 26, False), ("Item", 16, False), ("Size", 13, False), ("File", 60, False),
@@ -46,8 +46,8 @@ ITEMS = [("Image ID", 24, False), ("Animal code", 11, False), ("Common name", 22
 LOG = [("Date", 12, False), ("Image ID", 24, False), ("Animal", 22, False), ("Action", 13, False),
        ("Link or platform ID", 48, False), ("Note", 50, False)]
 
-# what goes to each platform: "stock" = the stock JPEG only (the cards carry a third-party photo, which stock sites'
-# contributor terms do not let us license as our own); "package" = the whole export package (sold as a zip)
+# what goes to each platform: "stock" = the stock JPEG only (the exports are illustrations only); "package" = the
+# whole export package (sold as a zip)
 PLATFORMS = [
     dict(name="Adobe Stock", kind="stock", use="Main stock channel",
          format="JPEG, sRGB (a separate category takes transparent PNG)", min="4 MP", max="100 MP, 45 MB",
@@ -166,7 +166,6 @@ def animal_row(folder, animal):
     facts = [_text(f) for f in info.get("facts") or []] + [None, None]
     pal = look.get("palette") or {}
     mo = animal.get("motion") or {}
-    ph = info.get("photo") or {}
     ap = animal.get("approvals") or {}
     return [animal["code"], animal["common"], ((animal.get("i18n") or {}).get("id") or {}).get("common"),
             animal["scientific"], info.get("kicker"), cl.get("class"), cl.get("order"), cl.get("family"),
@@ -175,7 +174,7 @@ def animal_row(folder, animal):
             look.get("background"), look.get("background_name"), next(iter(pal.values()), None),
             ", ".join(f"{k} {v}" for k, v in pal.items()),
             (f"{mo.get('plan')}: " + ", ".join(a for a in mo.get("actions") or [] if a != "pose")) if mo.get("plan") else None,
-            f"{ph.get('author')} · {ph.get('licence')}" if ph.get("author") else None, len(animal.get("sources") or []),
+            len(animal.get("sources") or []),
             VL.rel(folder), animal.get("status"), ap.get("preview"), ap.get("final"), None]
 
 

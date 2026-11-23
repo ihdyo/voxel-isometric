@@ -4,7 +4,7 @@
 
 ## Palette (must match `animal.json → look.palette`; the first key is the main colour)
 
-| Key | Colour (hex colour or #hex) | Where |
+| Key | Colour (#RRGGBB) | Where |
 |---|---|---|
 | `coat` | `#A6A09B` | thick woolly grey-brown winter fur across body, limbs and head |
 | `face` | `#FF637E` | iconic bare rosy-red face, ears and rump |
@@ -13,33 +13,40 @@
 | `white` | `#FAFAF9` | eye sclera highlight |
 | `eye` | `#973C00` | warm brown expressive eyes |
 
-Background (not modelled): `#F9C5CC` (soft rose).
+Background (not modelled): `#FDC3CB` (soft rose).
 
 ## Size and pose
 
-- Size: 24 × 15 × 20 voxels posed (L × W × H); longest side 24, budget 22–28 (target 24) from the real size 0.65 m (head to rump about 0.5–0.65 m plus short 8–10 cm tail (body 47–60 cm per ADW)).
+- Size: 22 × 12 × 18 voxels posed (L × W × H); longest side 22, budget 20–28 (target 24) from the real size 0.65 m (head to rump about 0.5–0.65 m plus short 8–10 cm tail (body 47–60 cm per ADW)).
 - Pose: see Personality, pose and expression. Head towards +X, feet on z = 0 in the rest pose, left flank at −Y; modelled symmetric, mirrored, then posed at the joints.
-- Parts: leg_fl, leg_fr, leg_hl, leg_hr, body, tail, head, ear_l, ear_r.
+- Parts: body, leg_hl, leg_fl, head, muzzle, ear_l, tail, leg_hr, leg_fr, ear_r.
 
 ## Personality, pose and expression
 
 - Personality: serene and sociable, cozy in a thick winter coat.
-- Pose: a compact quadrupedal winter stance with fluffy shoulders, short stubby tail and red face turned warmly toward the camera.
-- Expression: expressive brown eyes set in a bright rosy-red bare face framed by thick woolly fur.
+- Pose: a compact walk on all four stocky legs, the fluffy shoulders forward, the front left hand lifted, the bright red face turned to the camera, the stubby tail up.
+- Expression: warm brown eyes with the pupils to the inside under brows lifting to the middle, a small content smile on the rosy-red face, framed by pale cheek whiskers, painted flat.
+
+## Motion (every animal is rigged and animated; set in `animal.json → motion`)
+
+- Plan: walker; actions: `pose`, `idle`, `walk`.
+- Sections the rig drives (one bone each, named from `vf_standards.SECTION_STEMS`): leg_hl, leg_fl, head, muzzle, ear_l, tail, leg_hr, leg_fr, ear_r.
+- Done when `vf.py preview` (or `vf.py rig`) reports rig check PASS and the loops look right.
 
 ## Proportions (inclusive voxel ranges of each part in the rest pose, as built)
 
 | Part | x | y | z | Pose |
 |---|---|---|---|---|
-| leg_fl | 12 to 14 | -4 to -2 | 0 to 5 | turned ry -10°; on body |
-| leg_fr | 12 to 14 | 2 to 4 | 0 to 5 | turned ry +6°; on body |
-| leg_hl | 2 to 4 | -4 to -2 | 0 to 5 | turned ry +8°; on body |
-| leg_hr | 2 to 4 | 2 to 4 | 0 to 5 | on body |
-| body | 1 to 15 | -4 to 4 | 5 to 13 |  |
-| tail | -2 to 0 | -1 to 1 | 9 to 11 | turned ry -15°; on body |
-| head | 14 to 20 | -4 to 4 | 10 to 18 | turned rx +4°, ry +3°, rz -10°; on body |
-| ear_l | 16 to 17 | -5 to -4 | 14 to 16 | on head |
-| ear_r | 16 to 17 | 4 to 5 | 14 to 16 | on head |
+| body | 0 to 12 | -5 to 5 | 5 to 12 |  |
+| leg_hl | 1 to 3 | -4 to -2 | 0 to 4 | turned ry +14°; on body |
+| leg_fl | 9 to 11 | -4 to -2 | 0 to 4 | turned ry -24°; on body |
+| head | 12 to 17 | -4 to 4 | 9 to 16 | turned rx +3°, ry +4°, rz -14°; on body |
+| muzzle | 17 to 18 | -2 to 2 | 10 to 12 | on head |
+| ear_l | 14 to 15 | -5 to -4 | 13 to 14 | on head |
+| tail | -2 to 0 | -1 to 1 | 9 to 10 | turned ry +24°; on body |
+| leg_hr | 1 to 3 | 2 to 4 | 0 to 4 | turned ry -12°; on body |
+| leg_fr | 9 to 11 | 2 to 4 | 0 to 4 | turned ry +12°; on body |
+| ear_r | 14 to 15 | 4 to 5 | 13 to 14 | on head |
 
 ## Recognisable features (in order of importance)
 

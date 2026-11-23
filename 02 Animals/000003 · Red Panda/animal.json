@@ -12,12 +12,12 @@
       "ring": "#FFB86A",
       "eye": "#0A0A0A"
     },
-    "background": "#AFE2CD",
+    "background": "#A4E5CB",
     "background_name": "moss green",
     "background_oklch": [
-      0.87,
-      0.06,
-      168
+      0.871,
+      0.075,
+      167.8
     ],
     "accent": null,
     "why": "Moss on the Himalayan trees it lives in, the complement of its rusty red coat.",
@@ -104,18 +104,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-front.jpg",
-      "author": "Mathias Appel",
-      "licence": "CC0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Red_Panda_(25193861686).jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,9 +140,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "16a56cb8c84c11d7/32ac7db9f4f9e675"
+    "preview_key": "23f84759c74137d4/9c8f27fb5c8b2533"
   },
   "notes": [
     "Example animal seeded 2026-11-16 (owner: 'generate at least 10 example animals'); facts from ADW, IUCN and cited papers."

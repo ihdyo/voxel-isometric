@@ -2,7 +2,7 @@
   "code": "000065",
   "common": "Snowy Owl",
   "scientific": "Bubo scandiacus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,12 +12,12 @@
       "iris": "#FFB900",
       "eye": "#171717"
     },
-    "background": "#BAD7FC",
+    "background": "#B8D7FF",
     "background_name": "soft periwinkle",
     "background_oklch": [
       0.87,
-      0.06,
-      254.8
+      0.065,
+      254.6
     ],
     "accent": null,
     "why": "A crisp twilight-glacier blue that makes its snow-white plumage and golden eyes glow.",
@@ -104,18 +104,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Bubo_scandiacus",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,22 +140,26 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "0cd93c0f81100986/98e949ffdefb0252"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "flier",
+    "plan": "bird",
     "actions": [
       "pose",
       "idle",
-      "fly"
+      "flap"
     ],
     "status": "planned"
   },

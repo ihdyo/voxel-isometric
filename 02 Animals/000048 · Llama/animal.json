@@ -2,7 +2,7 @@
   "code": "000048",
   "common": "Llama",
   "scientific": "Lama glama",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,12 +13,12 @@
       "white": "#FAFAF9",
       "eye": "#1C1917"
     },
-    "background": "#C3B88C",
+    "background": "#C6B880",
     "background_name": "soft straw",
     "background_oklch": [
-      0.78,
-      0.06,
-      95.5
+      0.781,
+      0.076,
+      95.7
     ],
     "accent": null,
     "why": "A warm Andean highland golden ochre that complements the creamy-brown woolly fleece.",
@@ -42,14 +42,15 @@
       "species": "L. glama"
     },
     "conservation": {
-      "code": "DOM",
-      "status": "Domesticated",
+      "code": "NE",
+      "status": "Not Evaluated",
       "assessed": "2026",
       "trend": "stable",
       "source": [
         1,
         2
-      ]
+      ],
+      "note": "domestic: the IUCN does not assess domestic animals"
     },
     "stats": [
       {
@@ -82,7 +83,7 @@
       }
     ],
     "habitat": {
-      "text": "High-altitude Andean plateaus, puna grasslands and mountain slopes across Peru, Bolivia, Ecuador, Chile and Argentina.",
+      "text": "High Andean plateaus, puna grasslands and mountain slopes from Peru and Bolivia to Argentina.",
       "source": [
         1,
         2
@@ -103,23 +104,12 @@
         ]
       },
       {
-        "text": "Their blood carries extra hemoglobin with high oxygen affinity, letting them thrive above 4,000 meters in thin mountain air.",
+        "text": "Its blood grabs oxygen extra well, so it thrives above 4,000 m where the air is thin.",
         "source": [
           3
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Mathias Appel",
-      "licence": "CC0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Llama_(26425914541).jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -165,23 +155,26 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "3ff400587b64d952/284da25898077614"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 036-050); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",
     "actions": [
       "pose",
       "idle",
-      "walk",
-      "chew"
+      "walk"
     ],
     "status": "proposed 2026-11-20, not approved yet"
   },

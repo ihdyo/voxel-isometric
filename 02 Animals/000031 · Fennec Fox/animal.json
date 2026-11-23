@@ -2,7 +2,7 @@
   "code": "000031",
   "common": "Fennec Fox",
   "scientific": "Vulpes zerda",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,12 +13,12 @@
       "white": "#FAFAF9",
       "eye": "#1C1917"
     },
-    "background": "#D3C89C",
+    "background": "#EABE94",
     "background_name": "soft straw",
     "background_oklch": [
       0.83,
-      0.06,
-      95.5
+      0.075,
+      65.8
     ],
     "accent": null,
     "why": "A soft Sahara sand-cream pastel that harmonizes with the pale desert coat and oversized warm ears.",
@@ -66,7 +66,7 @@
         ]
       },
       {
-        "label": "Ear length",
+        "label": "Ears",
         "value": "up to 15 cm",
         "source": [
           1
@@ -88,14 +88,14 @@
       ]
     },
     "diet": {
-      "text": "Insects, scorpions, lizards, small rodents, birds, eggs, desert roots and fruits—getting almost all its water from food.",
+      "text": "Insects, scorpions, lizards, rodents, eggs, roots and fruit. Its food is nearly all its water.",
       "source": [
         1
       ]
     },
     "facts": [
       {
-        "text": "The smallest wild canid in the world, yet its ears reach 15 cm long to radiate desert heat and hear prey underground.",
+        "text": "The smallest wild dog on Earth, with ears up to 15 cm long that shed desert heat and hear prey underground.",
         "source": [
           1,
           3
@@ -107,18 +107,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Drew Avery",
-      "licence": "CC BY 2.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -164,23 +153,27 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "1d3a39e93195bf9a/4c23a225dbe075c0"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 026-035); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "quadruped",
+    "plan": "walker",
     "actions": [
       "pose",
       "idle",
       "walk",
-      "listen"
+      "sniff"
     ],
     "status": "proposed 2026-11-20, not approved yet"
   },

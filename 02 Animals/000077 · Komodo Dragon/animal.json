@@ -2,7 +2,7 @@
   "code": "000077",
   "common": "Komodo Dragon",
   "scientific": "Varanus komodoensis",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "tongue": "#FFD230",
       "eye": "#171717"
     },
-    "background": "#EECEAA",
+    "background": "#F4CC9E",
     "background_name": "soft sand",
     "background_oklch": [
       0.87,
-      0.06,
+      0.075,
       70.2
     ],
     "accent": null,
@@ -31,7 +31,7 @@
     }
   },
   "info": {
-    "kicker": "Reptile · Monitor lizard family",
+    "kicker": "Reptile · Monitor lizard",
     "classification": {
       "kingdom": "Animalia",
       "phylum": "Chordata",
@@ -81,13 +81,13 @@
       }
     ],
     "habitat": {
-      "text": "Dry tropical savannas, monsoon forests, and coastal scrublands on Komodo, Rinca, Flores, and Gili Motang in Indonesia.",
+      "text": "Dry savannas, monsoon forests and coastal scrub on Komodo, Rinca, Flores and Gili Motang.",
       "source": [
         1
       ]
     },
     "diet": {
-      "text": "Deer, wild pigs, water buffalo, carrion, and smaller reptiles, hunted with serrated teeth and venom glands.",
+      "text": "Deer, wild pigs, water buffalo and carrion, taken with jagged teeth and venom.",
       "source": [
         1
       ]
@@ -105,18 +105,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -153,15 +142,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "1a372d5a6592df2e/676223fd3c31587f"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
     "plan": "walker",
@@ -169,9 +162,9 @@
       "pose",
       "idle",
       "walk",
-      "flick"
+      "sniff"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {

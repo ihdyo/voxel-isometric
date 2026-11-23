@@ -2,7 +2,7 @@
   "code": "000046",
   "common": "Malayan Tapir",
   "scientific": "Tapirus indicus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "white": "#FAFAF9",
       "eye": "#1C1917"
     },
-    "background": "#A9E2D6",
+    "background": "#9DE5D6",
     "background_name": "soft mint",
     "background_oklch": [
       0.87,
-      0.06,
+      0.075,
       180.4
     ],
     "accent": null,
@@ -74,51 +74,40 @@
       },
       {
         "label": "Pregnancy",
-        "value": "390–400 days",
+        "value": "~13 months",
         "source": [
           1
         ]
       }
     ],
     "habitat": {
-      "text": "Tropical lowland and hill rainforests across Sumatra, Peninsular Malaysia, southern Thailand and southern Myanmar.",
+      "text": "Lowland and hill rainforests of Sumatra, Peninsular Malaysia, southern Thailand and Myanmar.",
       "source": [
         1,
         2
       ]
     },
     "diet": {
-      "text": "Tender shoots, leaves, twigs, aquatic plants and fallen forest fruits gathered with its flexible trunk-like snout.",
+      "text": "Shoots, leaves, twigs, water plants and fallen fruit, grabbed with its bendy, trunk-like snout.",
       "source": [
         1
       ]
     },
     "facts": [
       {
-        "text": "Its bold black-and-white saddle looks striking in daylight, yet breaks up its outline like boulders in moonlit jungle shadows.",
+        "text": "Its black-and-white coat looks bold by day, but in moonlit shadows it breaks up its outline.",
         "source": [
           1
         ]
       },
       {
-        "text": "The largest of the four tapir species and the only one native to Asia, closely related to horses and rhinoceroses.",
+        "text": "The biggest of the four tapirs and the only one in Asia. Its cousins are horses and rhinos.",
         "source": [
           1,
           2
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Charles J. Sharp",
-      "licence": "CC BY 4.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Malayan_tapir_(Tapirus_indicus)_2.jpg",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -164,15 +153,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "608939ef5cfabf8e/4d9f7cd626e4d439"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 036-050); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",

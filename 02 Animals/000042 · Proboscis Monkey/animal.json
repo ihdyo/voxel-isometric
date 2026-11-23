@@ -2,7 +2,7 @@
   "code": "000042",
   "common": "Proboscis Monkey",
   "scientific": "Nasalis larvatus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "white": "#FAFAF9",
       "eye": "#1C1917"
     },
-    "background": "#A9E2D6",
+    "background": "#9DE5D6",
     "background_name": "soft mint",
     "background_oklch": [
       0.87,
-      0.06,
+      0.075,
       180.4
     ],
     "accent": null,
@@ -31,7 +31,7 @@
     }
   },
   "info": {
-    "kicker": "Mammal · Old World monkey family",
+    "kicker": "Mammal · Monkey family",
     "classification": {
       "kingdom": "Animalia",
       "phylum": "Chordata",
@@ -81,14 +81,14 @@
       }
     ],
     "habitat": {
-      "text": "Coastal mangrove forests, peat swamps and riverine forests strictly near water on the island of Borneo.",
+      "text": "Mangroves, peat swamps and riverside forests on Borneo, never far from the water.",
       "source": [
         1,
         2
       ]
     },
     "diet": {
-      "text": "Young mangrove leaves, unripe fruits, seeds and shoots digested in a specialized multi-chambered stomach.",
+      "text": "Young mangrove leaves, unripe fruit and seeds, digested in a stomach with several chambers.",
       "source": [
         1
       ]
@@ -102,23 +102,12 @@
         ]
       },
       {
-        "text": "They are the finest swimmers among all primates, with partially webbed toes and leaps straight into rivers from 15 meters up.",
+        "text": "A top swimmer among primates, with webbed toes. It belly-flops into rivers from 15 m up!",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Charles J. Sharp",
-      "licence": "CC BY 4.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Proboscis_monkey_(Nasalis_larvatus)_male_head_02.jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -164,25 +153,29 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "454fe37bb987485b/eba0119e171cc58f"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 036-050); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "quadruped",
+    "plan": "walker",
     "actions": [
       "pose",
       "idle",
       "walk",
-      "swim"
+      "sniff"
     ],
-    "status": "proposed 2026-11-20, not approved yet"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {

@@ -9,12 +9,12 @@
       "white": "#FAFAF9",
       "black": "#171717"
     },
-    "background": "#C4DEB6",
+    "background": "#C0E0AE",
     "background_name": "bamboo green",
     "background_oklch": [
-      0.87,
-      0.06,
-      135
+      0.871,
+      0.075,
+      134.6
     ],
     "accent": null,
     "why": "The green of the bamboo it eats all day; black and white pop on it.",
@@ -101,18 +101,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-sitting.jpg",
-      "author": "Jeff Kubina",
-      "licence": "Public domain",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Giant_Panda_2004-03-2.jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -148,9 +137,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "254b5da95aff7108/945ec55a2175af0a"
+    "preview_key": "e7295fa4cced0bef/d9538316588fc5fe"
   },
   "notes": [
     "Example animal seeded 2026-11-16 (owner: 'generate at least 10 example animals'); facts from ADW, IUCN and cited papers."

@@ -11,7 +11,7 @@
 | `000021 · Bottlenose Dolphin · Rig.glb` | the same rig and actions as glTF binary (Y up, one animation per action) |
 | `rig.json` | the rig's stamp: plan, bones, actions, the still and motion hashes |
 
-- Build: **current**, built 2026-11-21T16:57:00
-- Animation rig: **current**, swimmer plan, 9 bones, rigged 2026-11-21T16:57:04
+- Build: **current**, built 2026-11-21T19:49:05
+- Animation rig: **current**, swimmer plan, 9 bones, rigged 2026-11-22T09:01:06
 - Model: posed size 40.9 x 16.4 x 13.3 voxels (L x W x H), 1986 voxels, colours back, belly, eye, grey, parts beak, body, flipper_l, flipper_r, flukes, head, tail, tail_tip; turned flipper_l, flipper_r, flukes, head, tail, tail_tip
 - Standards 2.3, rig `iso_top`, geometry `mob`, Blender 5.3.0

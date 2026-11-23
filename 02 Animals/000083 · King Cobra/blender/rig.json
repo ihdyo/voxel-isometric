@@ -1,0 +1,41 @@
+{
+ "code": "000083",
+ "rigged": "2026-11-22T10:24:51",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T09:46:02",
+ "motion_hash": "c38daccfd53e7571",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "sitter",
+ "bones": 7,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "sniff": 48
+ },
+ "blend": "000083 \u00b7 King Cobra \u00b7 Rig.blend",
+ "glb": "000083 \u00b7 King Cobra \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 6.462299774438021,
+  "box_size": [
+   4.523609842106614,
+   3.4169793725013733
+  ]
+ },
+ "vertices": 2154,
+ "groups": [
+  "body",
+  "head",
+  "neck",
+  "tail",
+  "tail_tip",
+  "tongue"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

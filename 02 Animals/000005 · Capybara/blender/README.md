@@ -11,7 +11,7 @@
 | `000005 · Capybara · Rig.glb` | the same rig and actions as glTF binary (Y up, one animation per action) |
 | `rig.json` | the rig's stamp: plan, bones, actions, the still and motion hashes |
 
-- Build: **current**, built 2026-11-21T16:55:06
-- Animation rig: **current**, walker plan, 10 bones, rigged 2026-11-21T16:55:10
+- Build: **current**, built 2026-11-21T19:44:27
+- Animation rig: **current**, walker plan, 10 bones, rigged 2026-11-22T08:51:33
 - Model: the pose moves the lowest point to z = -0.24: the engine sets the animal back on the ground; posed size 28.9 x 13.8 x 18.8 voxels (L x W x H), 3603 voxels, colours dark, eye, fur, parts body, ear_l, ear_r, head, leg_fl, leg_fr, leg_hl, leg_hr, snout; turned ear_l, ear_r, head, leg_fl, leg_fr, leg_hl, leg_hr
 - Standards 2.3, rig `iso_top`, geometry `mob`, Blender 5.3.0

@@ -1,0 +1,147 @@
+{
+ "code": "000065",
+ "built": "2026-11-22T02:29:47",
+ "blender": "5.3.0",
+ "model_hash": "0cd93c0f81100986",
+ "look_hash": "98e949ffdefb0252",
+ "build_standards": {
+  "_system/studio/blender/vf_standards.py": "c878450764209479",
+  "_system/studio/blender/vf_voxel.py": "3a8c897aadf8a319",
+  "_system/studio/blender/vf_scene.py": "a377dedbb887c485"
+ },
+ "standards_version": "2.3",
+ "rig": "iso_top",
+ "geometry": "mob",
+ "model": {
+  "errors": [],
+  "notes": [
+   "posed size 14.5 x 14.2 x 23.6 voxels (L x W x H), 2489 voxels, colours bar, beak, eye, iris, plumage, parts beak, body, foot_l, foot_r, head, leg_l, leg_r, tail, wing_l, wing_r; turned head, tail"
+  ],
+  "size": [
+   14,
+   13,
+   23
+  ],
+  "voxels": 2489
+ },
+ "frames": {
+  "ILL 1x1": {
+   "ortho_scale": 3.701059371232987,
+   "view": [
+    3.701059371232987,
+    3.701059371232987
+   ],
+   "box_size": [
+    1.5609073636445245,
+    2.5907415598630905
+   ]
+  },
+  "ILL 9x16": {
+   "ortho_scale": 3.3840810051913817,
+   "view": [
+    1.9035455654201523,
+    3.3840810051913817
+   ],
+   "box_size": [
+    1.5609073636445245,
+    2.5907415598630905
+   ]
+  },
+  "ILL 16x9": {
+   "ortho_scale": 6.773180548661673,
+   "view": [
+    6.773180548661673,
+    3.8099140586221916
+   ],
+   "box_size": [
+    1.5609073636445245,
+    2.5907415598630905
+   ]
+  },
+  "INF 1x1": {
+   "ortho_scale": 7.066943698480881,
+   "view": [
+    7.066943698480881,
+    7.066943698480881
+   ],
+   "box_size": [
+    1.5609073636445245,
+    2.5907415598630905
+   ]
+  },
+  "INF 9x16": {
+   "ortho_scale": 10.600415547721319,
+   "view": [
+    5.962733745593242,
+    10.600415547721319
+   ],
+   "box_size": [
+    1.5609073636445245,
+    2.5907415598630905
+   ]
+  },
+  "INF 16x9": {
+   "ortho_scale": 5.882200221059947,
+   "view": [
+    5.882200221059947,
+    3.3087376243462208
+   ],
+   "box_size": [
+    1.5609073636445245,
+    2.5907415598630905
+   ]
+  }
+ },
+ "renders": {
+  "LOW": {
+   "ILL 1x1": {
+    "seconds": 1.9,
+    "size": [
+     1024,
+     1024
+    ],
+    "at": "2026-11-22"
+   },
+   "ILL 9x16": {
+    "seconds": 0.5,
+    "size": [
+     576,
+     1024
+    ],
+    "at": "2026-11-22"
+   },
+   "ILL 16x9": {
+    "seconds": 0.4,
+    "size": [
+     1024,
+     576
+    ],
+    "at": "2026-11-22"
+   },
+   "INF 1x1": {
+    "seconds": 0.6,
+    "size": [
+     1024,
+     1024
+    ],
+    "at": "2026-11-22"
+   },
+   "INF 9x16": {
+    "seconds": 0.4,
+    "size": [
+     576,
+     1024
+    ],
+    "at": "2026-11-22"
+   },
+   "INF 16x9": {
+    "seconds": 0.4,
+    "size": [
+     1024,
+     576
+    ],
+    "at": "2026-11-22"
+   }
+  }
+ }
+}

@@ -3,8 +3,14 @@
 # previews, information plates, selftest renders, Blender job logs
 _system/cache/
 
-# this PC's Blender path
-_system/studio/blender_path.txt
+# this PC's settings, remembered choices and Python (_for human_/module: header.txt is tracked, it is the shared ASCII art)
+_for human_/module/settings.json
+_for human_/module/options.json
+_for human_/module/python_path.txt
+_for human_/module/blender_path.txt
+
+# the export copy's fallback folder (voxel.bat > E copies finished files here when no folder is set)
+_temp/
 
 # Python
 __pycache__/
@@ -18,10 +24,3 @@ __pycache__/
 Thumbs.db
 desktop.ini
 .DS_Store
-
-# render.bat remembers this PC's Python (the Blender path is _system/studio/blender_path.txt above)
-_system/studio/render/python_path.txt
-
-# render.bat remembers where this PC keeps the 02 Animals folder
-_system/studio/render/animal_path.txt
-_system/studio/render/render_options.json

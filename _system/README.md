@@ -12,7 +12,7 @@
 | `studio/scripts/infographic.py` | the information artwork composer (Pillow) |
 | `studio/scripts/registry.py` | the registry workbook |
 | `studio/scripts/stock.py` | stock JPEGs, upload CSVs, Gumroad zips |
-| `studio/blender_path.txt` | optional, git-ignored: this PC's `blender.exe` |
+| `../_for human_/module/` | this PC's settings (`blender.exe`, the animals folder, the export folder), remembered choices and the ASCII header: set from `voxel.bat` > S |
 | `data/standards.lock.json` | fingerprint of the approved engine (`vf.py lock`, checked by `vf.py verify`) |
 | `data/brand.json` | the collection's names and the owner's publishing identity |
 | `log/` | `WORKLOG.md` (what happened), `DECISIONS.md` (what was decided, newest wins), `PLAN.md` (what is open) |

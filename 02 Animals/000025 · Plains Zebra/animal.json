@@ -10,12 +10,12 @@
       "stripe": "#171717",
       "muzzle": "#44403B"
     },
-    "background": "#EDCFAA",
+    "background": "#F3CD9E",
     "background_name": "savanna gold",
     "background_oklch": [
-      0.87,
-      0.06,
-      72
+      0.871,
+      0.075,
+      72.7
     ],
     "accent": null,
     "why": "Golden savanna grass, so the black-and-white stripes pop.",
@@ -102,18 +102,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-kenya.jpg",
-      "author": "CT Cooper",
-      "licence": "Public domain",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Equus_quagga_boehmi_pair_by_the_A109_road,_Kenya.jpg",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -159,9 +148,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "cece3dc7f3eadc8c/6f760c4949ce9a9e"
+    "preview_key": "3f5c76fe5aca7e78/43c9d8f359df8e10"
   },
   "notes": [
     "Seeded 2026-11-16 (owner: 'create another 10 animals', chose the mixed set incl. game mobs); facts from ADW, the IUCN assessment and cited papers; photos approved by the owner as a batch."

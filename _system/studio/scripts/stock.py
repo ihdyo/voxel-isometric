@@ -91,9 +91,10 @@ def zip_file(folder, animal):
 
 def package(folder, animal, only=None, parts=None):
     """The stock JPEG (the whole dynamic master, no crop, in export/ beside the package; owner 2026-11-17: "keep stock
-    but dont crop it from master") and its upload CSVs; the cards carry a third-party photograph, so stock sites get
-    the stock image only. The Gumroad zip holds the export package (the two masters, the loop GIF and the English and
-    Indonesian cards). `only` is kept for the command line and ignored: there is one stock image per animal.
+    but dont crop it from master") and its upload CSVs. The exports are illustrations only (the real photograph left
+    the information artworks 2026-11-21), so stock sites get the stock image only. The Gumroad zip holds the export
+    package (the two masters, the loop GIF and the English and Indonesian cards). `only` is kept for the command line
+    and ignored: there is one stock image per animal.
     `parts` (a subset of STOCK_PARTS, default all) builds only those: the render menu's choice (the CSVs need the JPEG's
     title and keywords, which come from animal.json, so they do not need the JPEG to be rebuilt)."""
     import package as PK
@@ -106,7 +107,7 @@ def package(folder, animal, only=None, parts=None):
     masters = [PK.export_file(folder, code, s) for s, _, _ in PK.EXPORT["items"]]
     src = PK.export_file(folder, code, "MASTER-DYN")
     if not os.path.exists(src):
-        lines.append(f"skip the stock image: no dynamic master yet ({VL.rel(src)}; render.bat, 3)")
+        lines.append(f"skip the stock image: no dynamic master yet ({VL.rel(src)}; voxel.bat, U)")
     else:
         iid = PK.export_id(code, STOCK)
         dst = stock_file(folder, code)

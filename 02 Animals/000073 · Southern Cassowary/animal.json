@@ -2,7 +2,7 @@
   "code": "000073",
   "common": "Southern Cassowary",
   "scientific": "Casuarius casuarius",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,11 +12,11 @@
       "casque": "#44403B",
       "leg": "#A6A09B"
     },
-    "background": "#D5CEF9",
+    "background": "#D5CDFE",
     "background_name": "soft lilac",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.871,
+      0.068,
       292.6
     ],
     "accent": null,
@@ -80,42 +80,31 @@
       }
     ],
     "habitat": {
-      "text": "Dense tropical rainforests and swamp forests of New Guinea, nearby islands and northeastern Australia.",
+      "text": "Dense tropical rainforests and swamp forests of New Guinea and north-east Australia.",
       "source": [
         1
       ]
     },
     "diet": {
-      "text": "Hundreds of species of fallen rainforest fruits swallowed whole, plus fungi, insects and snails.",
+      "text": "Hundreds of kinds of fallen fruit swallowed whole, plus fungi, insects and snails.",
       "source": [
         1
       ]
     },
     "facts": [
       {
-        "text": "The world's third-tallest and second-heaviest living bird—each three-toed foot sports a 12-centimetre dagger-like inner claw!",
+        "text": "The third-tallest bird alive, and each foot has a 12 cm dagger-like inner claw!",
         "source": [
           1
         ]
       },
       {
-        "text": "As a 'rainforest gardener', over 200 tropical tree species depend on cassowaries to swallow and disperse their large seeds.",
+        "text": "A rainforest gardener: over 200 kinds of trees rely on it to swallow and spread their seeds.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Casuarius_casuarius",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,15 +140,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "b0594e39cd7e6754/bf4e36857115e068"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",
@@ -172,7 +165,7 @@
   },
   "i18n": {
     "id": {
-      "common": "Kasuari Gelambir Ganda (Southern Cassowary)",
+      "common": "Kasuari Gelambir Ganda",
       "kicker": "Burung · Keluarga kasuari",
       "stats": [
         {

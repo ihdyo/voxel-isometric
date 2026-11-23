@@ -4,7 +4,7 @@
 
 ## Palette (must match `animal.json → look.palette`; the first key is the main colour)
 
-| Key | Colour (hex colour or #hex) | Where |
+| Key | Colour (#RRGGBB) | Where |
 |---|---|---|
 | `coat` | `#292524` | body, neck, head and humped shoulders |
 | `antler` | `#FEF3C6` | broad palmate antlers |
@@ -13,35 +13,46 @@
 | `white` | `#FAFAF9` | the white of each eye |
 | `eye` | `#171717` | the pupils and nostrils |
 
-Background (not modelled): `#ADDCF5` (soft sky blue).
+Background (not modelled): `#A2DEFD` (soft sky blue).
 
 ## Size and pose
 
-- Size: 43 × 31 × 43 voxels rest (L × W × H); longest side 43, budget 48–56 (target 56) from the real size 2.9 m (head-and-body length, 2.4–3.1 m).
+- Size: 39 × 26 × 37 voxels posed (L × W × H); longest side 39, budget 37–49 (target 43) from the real size 2.9 m (head-and-body length, 2.4–3.1 m).
 - Pose: see Personality, pose and expression. Head towards +X, feet on z = 0 in the rest pose, left flank at −Y; modelled symmetric, mirrored, then posed at the joints.
-- Parts: body, leg_hl, shin_hl, leg_fl, shin_fl, tail, head, ear_l, antler_l, ear_r, antler_r.
+- Parts: body, leg_hl, shin_hl, leg_fl, shin_fl, head, muzzle, ear_l, horn_l, tail, leg_hr, shin_hr, leg_fr, shin_fr, ear_r, horn_r.
 
 ## Personality, pose and expression
 
 - Personality: dignified and tranquil, lord of the misty northern marsh.
-- Pose: a high-stepping wade, broad palmate antlers tilted slightly forward, throat bell swaying.
-- Expression: steady dark eyes under thick brow ridges and a long overhanging muzzle.
+- Pose: a high-stepping wade on very long pale legs with knees, the front left hoof lifted high with its knee folding, the tall humped shoulders, the head turned to the camera under the huge palmate antlers tilted forward, the throat bell hanging.
+- Expression: steady dark eyes with the pupils to the inside under thick level brows, a mild closed mouth under the big overhanging muzzle, painted flat.
+
+## Motion (every animal is rigged and animated; set in `animal.json → motion`)
+
+- Plan: walker; actions: `pose`, `idle`, `walk`.
+- Sections the rig drives (one bone each, named from `vf_standards.SECTION_STEMS`): leg_hl, shin_hl, leg_fl, shin_fl, head, muzzle, ear_l, horn_l, tail, leg_hr, shin_hr, leg_fr, shin_fr, ear_r, horn_r.
+- Done when `vf.py preview` (or `vf.py rig`) reports rig check PASS and the loops look right.
 
 ## Proportions (inclusive voxel ranges of each part in the rest pose, as built)
 
 | Part | x | y | z | Pose |
 |---|---|---|---|---|
-| body | 2 to 26 | -7 to 7 | 17 to 33 |  |
-| leg_hl | 3 to 6 | -6 to -3 | 9 to 16 | turned ry +8°; on body |
-| shin_hl | 3 to 6 | -6 to -3 | 0 to 8 | on leg_hl |
-| leg_fl | 21 to 24 | -6 to -3 | 9 to 16 | turned ry -10°; on body |
-| shin_fl | 21 to 24 | -6 to -3 | 0 to 8 | on leg_fl |
-| tail | 0 to 1 | -1 to 1 | 25 to 28 | turned rx -8°; on body |
-| head | 26 to 42 | -5 to 5 | 17 to 33 | turned rx +4°, ry +5°, rz -8°; on body |
-| ear_l | 27 to 29 | -7 to -5 | 33 to 37 | turned rz +18°; on head |
-| antler_l | 28 to 36 | -15 to -4 | 34 to 42 | turned ry -6°, rz +10°; on head |
-| ear_r | 27 to 29 | 5 to 7 | 33 to 37 | turned rz -18°; on head |
-| antler_r | 28 to 36 | 4 to 15 | 34 to 42 | turned ry -6°, rz -10°; on head |
+| body | 0 to 23 | -7 to 7 | 18 to 30 |  |
+| leg_hl | 1 to 4 | -7 to -4 | 10 to 17 | turned ry +12°; on body |
+| shin_hl | 1 to 4 | -7 to -4 | 0 to 9 | turned ry -8°; on leg_hl |
+| leg_fl | 18 to 21 | -7 to -4 | 10 to 17 | turned ry -22°; on body |
+| shin_fl | 18 to 21 | -7 to -4 | 0 to 9 | turned ry +34°; on leg_fl |
+| head | 23 to 30 | -4 to 4 | 17 to 28 | turned rx +3°, ry +8°, rz -14°; on body |
+| muzzle | 30 to 35 | -3 to 3 | 20 to 25 | turned ry +6°; on head |
+| ear_l | 25 to 26 | -6 to -4 | 28 to 29 | turned rx +10°; on head |
+| horn_l | 24 to 26 | -11 to -3 | 28 to 36 | turned rx +12°, ry +8°; on head |
+| tail | -2 to 0 | -1 to 1 | 23 to 25 | turned ry -20°; on body |
+| leg_hr | 1 to 4 | 4 to 7 | 10 to 17 | turned ry -12°; on body |
+| shin_hr | 1 to 4 | 4 to 7 | 0 to 9 | on leg_hr |
+| leg_fr | 18 to 21 | 4 to 7 | 10 to 17 | turned ry +10°; on body |
+| shin_fr | 18 to 21 | 4 to 7 | 0 to 9 | on leg_fr |
+| ear_r | 25 to 26 | 4 to 6 | 28 to 29 | turned rx -10°; on head |
+| horn_r | 24 to 26 | 3 to 11 | 28 to 36 | turned rx -12°, ry +8°; on head |
 
 ## Recognisable features (in order of importance)
 

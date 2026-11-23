@@ -11,12 +11,12 @@
       "dark": "#292524",
       "eye": "#0A0A0A"
     },
-    "background": "#ACDCF5",
+    "background": "#A1DEFD",
     "background_name": "sky blue",
     "background_oklch": [
-      0.87,
-      0.06,
-      230.0
+      0.869,
+      0.075,
+      231.0
     ],
     "accent": null,
     "why": "Why this background suits the species: its habitat's colour, or the complement of its main coat colour (one chroma for every animal, the hue is the choice).",
@@ -88,18 +88,7 @@
         "text": "",
         "source": []
       }
-    ],
-    "photo": {
-      "file": "",
-      "author": "",
-      "licence": "",
-      "source": "Wikimedia Commons",
-      "url": "",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {

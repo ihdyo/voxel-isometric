@@ -1,0 +1,52 @@
+{
+ "code": "000045",
+ "rigged": "2026-11-22T09:22:21",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T06:06:49",
+ "motion_hash": "45c87043fe9dd5b4",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 17,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 64,
+  "reach": 48
+ },
+ "blend": "000045 \u00b7 Javan Rhinoceros \u00b7 Rig.blend",
+ "glb": "000045 \u00b7 Javan Rhinoceros \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 5.185539920160911,
+  "box_size": [
+   3.6298779441126374,
+   3.4319341043010354
+  ]
+ },
+ "vertices": 4166,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "horn",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "muzzle",
+  "shin_fl",
+  "shin_fr",
+  "shin_hl",
+  "shin_hr",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

@@ -15,12 +15,12 @@
       "vent": "#E7000B",
       "feet": "#90A1B9"
     },
-    "background": "#BAD7FC",
+    "background": "#B8D7FF",
     "background_name": "tropical-sky blue",
     "background_oklch": [
       0.87,
-      0.06,
-      255
+      0.065,
+      254.6
     ],
     "accent": null,
     "why": "A tropical sky, opposite the toucan's yellow bill.",
@@ -107,18 +107,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pablo",
-      "licence": "CC BY 4.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Ramphastos_toco_407212656.jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -164,9 +153,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "4761eb159a03685e/4baaad353bc6e5b8"
+    "preview_key": "36531dda4995cfbd/0200778627d3f666"
   },
   "notes": [
     "Seeded 2026-11-16 (owner: 'create another 5 animals'); facts from ADW, the IUCN assessment and cited papers; photos approved by the owner as a batch."

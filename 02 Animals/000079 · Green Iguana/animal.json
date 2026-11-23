@@ -2,7 +2,7 @@
   "code": "000079",
   "common": "Green Iguana",
   "scientific": "Iguana iguana",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,12 +13,12 @@
       "claw": "#44403B",
       "eye": "#171717"
     },
-    "background": "#B0E1CA",
+    "background": "#A6E4C7",
     "background_name": "soft mint",
     "background_oklch": [
-      0.87,
-      0.06,
-      164.3
+      0.869,
+      0.075,
+      164.7
     ],
     "accent": null,
     "why": "A fresh emerald-mint backdrop that echoes sunlit tropical foliage while keeping the bright green scales distinct.",
@@ -105,18 +105,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -153,25 +142,28 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "0cbb712b54667beb/1cd3889de28b8096"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
     "plan": "walker",
     "actions": [
       "pose",
       "idle",
-      "walk",
-      "nod"
+      "walk"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "2026-11-21: model written; rigged and looped at LOW"
   },
   "i18n": {
     "id": {

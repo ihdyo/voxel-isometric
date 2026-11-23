@@ -2,7 +2,7 @@
   "code": "000028",
   "common": "Jaguar",
   "scientific": "Panthera onca",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "white": "#FAFAF9",
       "eye": "#FE9A00"
     },
-    "background": "#EECEAA",
+    "background": "#F4CC9E",
     "background_name": "soft sand",
     "background_oklch": [
       0.87,
-      0.06,
+      0.075,
       70.2
     ],
     "accent": null,
@@ -81,14 +81,14 @@
       }
     ],
     "habitat": {
-      "text": "Tropical rainforests, flooded wetlands, mangroves and dry forests from Mexico through the Amazon to northern Argentina.",
+      "text": "Rainforests, flooded wetlands, mangroves and dry forests from Mexico to northern Argentina.",
       "source": [
         1,
         2
       ]
     },
     "diet": {
-      "text": "Capybaras, peccaries, caimans, river turtles, tapirs and fish—an opportunistic apex ambush predator.",
+      "text": "Capybaras, peccaries, caimans, turtles and fish. A bite strong enough to crack a shell!",
       "source": [
         1
       ]
@@ -107,18 +107,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Charles J. Sharp",
-      "licence": "CC BY-SA 4.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_male_Three_Brothers_River_2.jpg",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -164,25 +153,28 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "64cc9f3f5b4076e9/0e6ac5edf2b74aa3"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 026-035); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "quadruped",
+    "plan": "walker",
     "actions": [
       "pose",
       "idle",
-      "walk",
-      "stalk"
+      "walk"
     ],
-    "status": "proposed 2026-11-20, not approved yet"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {

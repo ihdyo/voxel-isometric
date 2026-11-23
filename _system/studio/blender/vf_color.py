@@ -123,6 +123,21 @@ def background(hue, lightness, chroma):
     return from_oklch(lightness, chroma, hue)
 
 
+def gamut_max(L, h):
+    """The biggest OKLCH chroma that fits sRGB at this lightness and hue (the rule's chroma may exceed it for
+    deep blues and reds; from_oklch then clamps to this, and the rule check accepts it)."""
+    lo, hi = 0.0, 0.37
+    for _ in range(40):
+        mid = (lo + hi) / 2
+        a, b = mid * math.cos(math.radians(h)), mid * math.sin(math.radians(h))
+        rgb = _linear_of_oklab(L, a, b)
+        if all(-1e-4 <= v <= 1 + 1e-4 for v in rgb):
+            lo = mid
+        else:
+            hi = mid
+    return lo
+
+
 def ramp(base, shade):
     """The base colour's hue at one shade of RAMP: '#RRGGBB'. A grey base (chroma under 0.01) keeps a grey ramp."""
     shade = min(SHADES, key=lambda s: abs(s - int(shade)))

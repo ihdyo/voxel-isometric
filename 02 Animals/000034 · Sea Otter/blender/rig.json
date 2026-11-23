@@ -1,0 +1,47 @@
+{
+ "code": "000034",
+ "rigged": "2026-11-22T09:11:20",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T01:37:44",
+ "motion_hash": "8123d20e686afb47",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 12,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48,
+  "swim": 32
+ },
+ "blend": "000034 \u00b7 Sea Otter \u00b7 Rig.blend",
+ "glb": "000034 \u00b7 Sea Otter \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 3.967627549418157,
+  "box_size": [
+   2.77733928459271,
+   2.0469562355428934
+  ]
+ },
+ "vertices": 1590,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "muzzle",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

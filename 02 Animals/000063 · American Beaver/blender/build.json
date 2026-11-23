@@ -1,0 +1,148 @@
+{
+ "code": "000063",
+ "built": "2026-11-22T02:29:06",
+ "blender": "5.3.0",
+ "model_hash": "869b0b543871d3a5",
+ "look_hash": "07402287da747943",
+ "build_standards": {
+  "_system/studio/blender/vf_standards.py": "c878450764209479",
+  "_system/studio/blender/vf_voxel.py": "3a8c897aadf8a319",
+  "_system/studio/blender/vf_scene.py": "a377dedbb887c485"
+ },
+ "standards_version": "2.3",
+ "rig": "iso_top",
+ "geometry": "mob",
+ "model": {
+  "errors": [],
+  "notes": [
+   "the pose moves the lowest point to z = -0.45: the engine sets the animal back on the ground",
+   "posed size 31.8 x 13.0 x 13.7 voxels (L x W x H), 2015 voxels, colours belly, coat, eye, tail, tooth, white, parts body, ear_l, ear_r, head, leg_fl, leg_fr, leg_hl, leg_hr, muzzle, tail, tail_tip; turned ear_l, ear_r, head, leg_fl, leg_fr, leg_hl, leg_hr, tail, tail_tip"
+  ],
+  "size": [
+   31,
+   13,
+   13
+  ],
+  "voxels": 2015
+ },
+ "frames": {
+  "ILL 1x1": {
+   "ortho_scale": 3.774318381069331,
+   "view": [
+    3.774318381069331,
+    3.774318381069331
+   ],
+   "box_size": [
+    2.6420228667485315,
+    1.9411212652921677
+   ]
+  },
+  "ILL 9x16": {
+   "ortho_scale": 5.7279628547393635,
+   "view": [
+    3.2219791057908918,
+    5.7279628547393635
+   ],
+   "box_size": [
+    2.6420228667485315,
+    1.9411212652921677
+   ]
+  },
+  "ILL 16x9": {
+   "ortho_scale": 5.074826837365144,
+   "view": [
+    5.074826837365144,
+    2.8545900960178936
+   ],
+   "box_size": [
+    2.6420228667485315,
+    1.9411212652921677
+   ]
+  },
+  "INF 1x1": {
+   "ortho_scale": 5.294929801669853,
+   "view": [
+    5.294929801669853,
+    5.294929801669853
+   ],
+   "box_size": [
+    2.6420228667485315,
+    1.9411212652921677
+   ]
+  },
+  "INF 9x16": {
+   "ortho_scale": 7.942394702504777,
+   "view": [
+    4.467597020158937,
+    7.942394702504777
+   ],
+   "box_size": [
+    2.6420228667485315,
+    1.9411212652921677
+   ]
+  },
+  "INF 16x9": {
+   "ortho_scale": 6.3816977457694,
+   "view": [
+    6.3816977457694,
+    3.5897049819952875
+   ],
+   "box_size": [
+    2.6420228667485315,
+    1.9411212652921677
+   ]
+  }
+ },
+ "renders": {
+  "LOW": {
+   "ILL 1x1": {
+    "seconds": 1.8,
+    "size": [
+     1024,
+     1024
+    ],
+    "at": "2026-11-22"
+   },
+   "ILL 9x16": {
+    "seconds": 0.4,
+    "size": [
+     576,
+     1024
+    ],
+    "at": "2026-11-22"
+   },
+   "ILL 16x9": {
+    "seconds": 0.4,
+    "size": [
+     1024,
+     576
+    ],
+    "at": "2026-11-22"
+   },
+   "INF 1x1": {
+    "seconds": 0.6,
+    "size": [
+     1024,
+     1024
+    ],
+    "at": "2026-11-22"
+   },
+   "INF 9x16": {
+    "seconds": 0.4,
+    "size": [
+     576,
+     1024
+    ],
+    "at": "2026-11-22"
+   },
+   "INF 16x9": {
+    "seconds": 0.4,
+    "size": [
+     1024,
+     576
+    ],
+    "at": "2026-11-22"
+   }
+  }
+ }
+}

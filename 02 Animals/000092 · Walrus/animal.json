@@ -2,7 +2,7 @@
   "code": "000092",
   "common": "Walrus",
   "scientific": "Odobenus rosmarus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,11 +12,11 @@
       "tusk": "#FFFBEB",
       "eye": "#171717"
     },
-    "background": "#EBD0A9",
+    "background": "#F1CF9D",
     "background_name": "soft sand",
     "background_oklch": [
       0.87,
-      0.06,
+      0.075,
       76.9
     ],
     "accent": null,
@@ -59,7 +59,7 @@
       },
       {
         "label": "Weight",
-        "value": "800–1,700 kg",
+        "value": "800–1,700kg",
         "source": [
           1
         ]
@@ -73,14 +73,14 @@
       },
       {
         "label": "Pregnancy",
-        "value": "15–16 months",
+        "value": "15–16 mo",
         "source": [
           1
         ]
       }
     ],
     "habitat": {
-      "text": "Shallow Arctic continental shelves, sea ice floes, and rocky coastal haul-outs across the Arctic Ocean.",
+      "text": "Shallow Arctic shelves, sea-ice floes and rocky beaches all around the Arctic Ocean.",
       "source": [
         1
       ]
@@ -104,18 +104,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -152,25 +141,29 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "5655b58563538e05/0b06d5d47bdac665"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
-    "plan": "walker",
+    "plan": "swimmer",
     "actions": [
       "pose",
       "idle",
       "waddle",
-      "bellow"
+      "yawn"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {

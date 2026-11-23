@@ -11,12 +11,12 @@
       "skin": "#D6D3D1",
       "eye": "#0A0A0A"
     },
-    "background": "#D5D9AC",
+    "background": "#D5DAA1",
     "background_name": "prairie lime",
     "background_oklch": [
-      0.87,
-      0.06,
-      112
+      0.871,
+      0.075,
+      111.8
     ],
     "accent": null,
     "why": "Grassland and scrub, the complement of the armadillo's pinkish tan.",
@@ -103,18 +103,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-uruguay.jpg",
-      "author": "Enrique González",
-      "licence": "CC BY 4.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Tatu_(dasypus_novemcinctus),_Uruguay,_2020.jpg",
-      "centre": [
-        0.45,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,9 +140,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "86aaff851260fadd/9d2f25abea7bb376"
+    "preview_key": "466284a26799fd83/bd4ed28b2ff6c0a3"
   },
   "notes": [
     "Seeded 2026-11-16 (owner: 'create another 10 animals', chose the mixed set incl. game mobs); facts from ADW, the IUCN assessment and cited papers; photos approved by the owner as a batch."

@@ -4,7 +4,7 @@
 
 ## Palette (must match `animal.json → look.palette`; the first key is the main colour)
 
-| Key | Colour (hex colour or #hex) | Where |
+| Key | Colour (#RRGGBB) | Where |
 |---|---|---|
 | `scales` | `#474739` | primary body / main colour |
 | `ridge` | `#44403B` | ridge |
@@ -13,19 +13,40 @@
 | `iris` | `#FFD230` | iris |
 | `eye` | `#171717` | eye |
 
-Background (not modelled): `#B5E1C4` (soft leaf green).
+Background (not modelled): `#ADE4C0` (soft leaf green).
 
 ## Size and pose
 
-- Size: longest side budget 48–56 voxels (target 56) calibrated from the real size 5.5 m (total length 4.3–5.2 m in adult males, up to 6+ m (largest living reptile)).
+- Size: 54 × 19 × 12 voxels posed (L × W × H); longest side 54, budget 47–56 (target 55) from the real size 5.5 m (total length 4.3–5.2 m in adult males, up to 6+ m (largest living reptile)).
 - Pose: see Personality, pose and expression. Head towards +X, base/feet on z = 0 in the rest pose, left flank at −Y; modelled symmetric, mirrored, then posed at the joints.
-- Rig plan: `walker` (pose, idle, walk, snap).
+- Rig plan: `walker` (pose, idle, walk, yawn).
 
 ## Personality, pose and expression
 
 - Personality: patient and sovereign, ruler of tidal estuaries.
-- Pose: prowling low with jaws slightly parted showing interlocking teeth and tail sweeping to one side.
-- Expression: amber eyes peering forward above a toothy crocodile grin.
+- Pose: prowling low on short muscular legs, the front left foot forward, the head turned to the camera with the jaws slightly parted to show the interlocking teeth, the long flattened tail sweeping to one side.
+- Expression: amber eyes with slit pupils peering from the high-set eye bumps above the toothy crocodile grin, painted flat.
+
+## Motion (every animal is rigged and animated; set in `animal.json → motion`)
+
+- Plan: walker; actions: `pose`, `idle`, `walk`, `yawn`.
+- Sections the rig drives (one bone each, named from `vf_standards.SECTION_STEMS`): leg_hl, leg_fl, head, snout, jaw, tail, tail_tip, leg_hr, leg_fr.
+- Done when `vf.py preview` (or `vf.py rig`) reports rig check PASS and the loops look right.
+
+## Proportions (inclusive voxel ranges of each part in the rest pose, as built)
+
+| Part | x | y | z | Pose |
+|---|---|---|---|---|
+| body | 0 to 18 | -6 to 6 | 3 to 9 |  |
+| leg_hl | 1 to 5 | -9 to -6 | 0 to 3 | turned ry +12°; on body |
+| leg_fl | 13 to 17 | -9 to -6 | 0 to 3 | turned ry -16°; on body |
+| head | 18 to 24 | -5 to 5 | 3 to 10 | turned rx +2°, ry -2°, rz -14°; on body |
+| snout | 24 to 33 | -3 to 3 | 5 to 8 | on head |
+| jaw | 24 to 33 | -3 to 3 | 3 to 4 | turned ry +6°; on head |
+| tail | -10 to 0 | -3 to 3 | 3 to 8 | turned ry -2°, rz +14°; on body |
+| tail_tip | -20 to -10 | -2 to 2 | 3 to 7 | turned ry -2°, rz +18°; on tail |
+| leg_hr | 1 to 5 | 6 to 9 | 0 to 3 | turned ry -12°; on body |
+| leg_fr | 13 to 17 | 6 to 9 | 0 to 3 | turned ry +10°; on body |
 
 ## Recognisable features (in order of importance)
 
@@ -37,12 +58,12 @@ Background (not modelled): `#B5E1C4` (soft leaf green).
 
 ## Colour map
 
-- `scales`: `olive-700`
-- `ridge`: `stone-700`
-- `belly`: `amber-100`
-- `tooth`: `stone-50`
-- `iris`: `amber-300`
-- `eye`: `neutral-900`
+- `scales`: `#474739`
+- `ridge`: `#44403B`
+- `belly`: `#FEF3C6`
+- `tooth`: `#FAFAF9`
+- `iris`: `#FFD230`
+- `eye`: `#171717`
 
 ## Photos used
 

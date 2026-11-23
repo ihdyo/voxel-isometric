@@ -1,42 +1,63 @@
 """000050 · Bactrian Camel (Camelus bactrianus) · voxel model, bulky blocky-mob style.
-Built from docs/voxel-model.md. Palette keys: coat, shag, muzzle, white, eye. Size: 43 x 16 x 40 voxels.
-Personality: steadfast and unhurried, a seasoned desert navigator. Pose: a measured desert stride, neck dipped and raised proudly, twin humps standing tall. Expression: calm half-lidded eyes with long lashes and a gentle closed-mouth smile."""
+Built from docs/voxel-model.md. Palette keys: coat, shag, muzzle, white, eye. Size: 44 x 15 x 31 voxels posed.
+Personality: steadfast and unhurried, a seasoned desert navigator. Pose: a measured desert stride on long legs with
+knees and broad padded feet, the front left foot forward with its knee folding, the two tall humps standing up, the
+neck dipping forward in an S and the head raised proudly and turned to the camera, the tufted tail hanging.
+Expression: calm half-lidded eyes under long dark lashes, a gentle closed smile on the split lip, painted flat."""
 
 
 def build(g):
-    # body: sturdy desert torso with twin dorsal humps
-    g.box((2, -7, 16), (26, 7, 29), "coat", part="body")
-    g.box((5, -5, 30), (11, 5, 37), "coat", part="body")
-    g.box((16, -5, 30), (22, 5, 37), "coat", part="body")
-    g.box((6, -4, 38), (10, 4, 39), "shag", part="body")
-    g.box((17, -4, 38), (21, 4, 39), "shag", part="body")
-    # legs: four long slender pillars with broad two-toed foot pads
-    for leg, shin, x in (("leg_hl", "shin_hl", 3), ("leg_fl", "shin_fl", 21)):
-        g.box((x, -7, 8), (x + 3, -4, 15), "coat", part=leg)
-        g.box((x, -7, 1), (x + 3, -4, 7), "coat", part=shin)
-        g.box((x, -8, 0), (x + 4, -3, 0), "muzzle", part=shin)
-        g.joint(leg, pivot=(x + 1.5, -5.5, 16), parent="body")
-        g.joint(shin, pivot=(x + 1.5, -5.5, 8), parent=leg)
-    # tail: slender tail with dark tuft
-    g.box((0, -1, 18), (1, 1, 26), "coat", part="tail")
-    g.box((0, -1, 15), (1, 1, 17), "shag", part="tail")
-    g.joint("tail", pivot=(1, 0, 26), rotate=(-10, 0, 0), parent="body")
-    # neck and shaggy throat mane
-    g.box((25, -4, 15), (32, 4, 29), "coat", part="neck")
-    g.box((26, -5, 13), (31, 5, 22), "shag", part="neck")
-    g.joint("neck", pivot=(26, 0, 22), rotate=(0, -14, 0), parent="body")
-    # head: elongated camel head with split upper lip and small ears
-    g.box((29, -4, 28), (40, 4, 35), "coat", part="head")
-    g.box((38, -3, 28), (42, 3, 32), "muzzle", part="head")
-    g.box((30, -5, 35), (32, -4, 37), "coat", part="ear_l")
-    g.joint("ear_l", pivot=(31, -4.5, 35), rotate=(0, 0, 12), parent="head")
-    g.joint("head", pivot=(30, 0, 29), rotate=(4, 6, -8), parent="neck")
-    # face: calm eyes with long lashes and nostrils
-    g.box((36, -4, 32), (37, -4, 33), "white", part="head")
-    g.box((37, -4, 32), (37, -4, 33), "eye", part="head")
-    g.box((36, -4, 34), (38, -4, 34), "eye", part="head")
-    g.set(42, -2, 31, "eye", part="head")
+    # body: one long box, the two tall humps on top with shaggy crowns
+    g.box((0, -6, 15), (22, 6, 24), "coat", part="body")
+    for x in (2, 13):                     # each hump in two steps, rounded (a dark crown on top read as a hollow box)
+        g.box((x, -5, 25), (x + 7, 5, 27), "coat", part="body")
+        g.box((x + 1, -4, 28), (x + 6, 4, 30), "coat", part="body")
+    # legs: an upper leg and a shin each, the shaggy upper front legs, broad padded feet
+    for leg, shin, x in (("leg_hl", "shin_hl", 1), ("leg_fl", "shin_fl", 17)):
+        g.box((x, -6, 7), (x + 3, -3, 14), "coat", part=leg)
+        g.box((x, -6, 0), (x + 3, -3, 6), "coat", part=shin)
+        g.box((x, -7, 0), (x + 4, -3, 1), "coat", part=shin)
+        g.paint((x, -7, 0), (x + 4, -3, 0), "muzzle", of=shin)
+        g.joint(leg, pivot=(x + 2, -4.5, 15), parent="body")
+        g.joint(shin, pivot=(x + 2, -4.5, 7), parent=leg)
+    g.paint((17, -6, 10), (20, -3, 14), "shag", of="leg_fl")
+    # neck: dipping forward from the chest, the shaggy mane hanging under the throat
+    g.box((20, -4, 18), (27, 4, 23), "coat", part="neck")
+    g.box((21, -3, 15), (26, 3, 17), "shag", part="neck")
+    g.joint("neck", pivot=(21, 0.5, 21), rotate=(0, 18, 0), parent="body")
+    # head: a big box raised proudly on the end of the neck
+    g.box((26, -4, 20), (33, 4, 27), "coat", part="head")
+    g.joint("head", pivot=(27, 0.5, 23), rotate=(3, -30, -14), parent="neck")
+    # face, painted flat: calm half-lidded eyes (a white eye with the pupil to the inside under a dark lid) and the
+    # long dark lashes reaching out past them
+    g.set(33, -4, 25, "white", part="head")
+    g.set(33, -3, 25, "eye", part="head")
+    g.box((33, -4, 26), (33, -3, 26), "eye", part="head")
+    g.set(33, -4, 27, "eye", part="head")
+    # muzzle: the pale split lip, the nostrils, a gentle closed smile
+    g.box((34, -3, 20), (36, 3, 24), "muzzle", part="muzzle")
+    g.box((36, -1, 20), (36, 1, 20), "eye", part="muzzle")
+    g.set(36, -2, 21, "eye", part="muzzle")
+    g.set(36, 0, 21, "eye", part="muzzle")
+    g.set(36, -2, 24, "eye", part="muzzle")
+    g.joint("muzzle", pivot=(34, 0.5, 22), parent="head")
+    # ears: small, pale inside
+    g.box((27, -4, 28), (28, -4, 29), "coat", part="ear_l")
+    g.set(28, -4, 28, "muzzle", part="ear_l")
+    g.joint("ear_l", pivot=(27.5, -3.5, 28), rotate=(10, 0, 0), parent="head")
+    # the tail with its dark tuft, hanging
+    g.box((-4, 0, 21), (-1, 0, 22), "coat", part="tail")
+    g.joint("tail", pivot=(0, 0.5, 22), rotate=(0, -36, 8), parent="body")
+    g.box((-6, -1, 20), (-5, 1, 22), "shag", part="tail_tip")
+    g.joint("tail_tip", pivot=(-4.5, 0.5, 21), rotate=(0, -8, 0), parent="tail")
     g.mirror()
-    g.joint("leg_fl", pivot=(22.5, -5.5, 16), rotate=(0, -12, 0), parent="body")
-    g.joint("leg_hl", pivot=(4.5, -5.5, 16), rotate=(0, 10, 0), parent="body")
-    g.joint("shin_fl", pivot=(22.5, -5.5, 8), rotate=(0, 14, 0), parent="leg_fl")
+    g.set(36, 2, 21, "eye", part="muzzle")
+    g.set(36, 2, 24, "eye", part="muzzle")
+    # the measured stride: the front left foot forward with its knee folding, the hind left back
+    g.joint("leg_fl", pivot=(19, -4.5, 15), rotate=(0, -14, 0), parent="body")
+    g.joint("shin_fl", pivot=(19, -4.5, 7), rotate=(0, 22, 0), parent="leg_fl")
+    g.joint("leg_fr", pivot=(19, 5.5, 15), rotate=(0, 10, 0), parent="body")
+    g.joint("leg_hl", pivot=(3, -4.5, 15), rotate=(0, 12, 0), parent="body")
+    g.joint("shin_hl", pivot=(3, -4.5, 7), rotate=(0, -8, 0), parent="leg_hl")
+    g.joint("leg_hr", pivot=(3, 5.5, 15), rotate=(0, -10, 0), parent="body")
+    g.joint("ear_r", pivot=(27.5, 4.5, 28), rotate=(-12, 0, 0), parent="head")

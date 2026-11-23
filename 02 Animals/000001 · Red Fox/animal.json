@@ -11,12 +11,12 @@
       "dark": "#292524",
       "eye": "#0A0A0A"
     },
-    "background": "#A7E1DD",
+    "background": "#99E4DF",
     "background_name": "forest-mist teal",
     "background_oklch": [
-      0.87,
-      0.06,
-      190
+      0.869,
+      0.075,
+      190.8
     ],
     "accent": null,
     "why": "A misty teal from the woods it hunts in, opposite the fox's rusty orange coat.",
@@ -103,18 +103,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-standing.jpg",
-      "author": "Alexis Lours",
-      "licence": "CC BY 4.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Red_Fox_2025_09_28_05.jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -159,9 +148,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "1a36e768f217c106/db11742cd08de77b"
+    "preview_key": "7c59f1681a74d97f/25b74f8e4afcc8bd"
   },
   "notes": [
     "Example animal seeded 2026-11-16 (owner: 'generate at least 10 example animals'); facts from ADW, IUCN and cited papers."

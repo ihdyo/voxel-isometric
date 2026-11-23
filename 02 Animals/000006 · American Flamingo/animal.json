@@ -14,12 +14,12 @@
       "feet": "#C70036",
       "eye": "#FFD230"
     },
-    "background": "#B3E1C7",
+    "background": "#A9E4C4",
     "background_name": "lagoon mint",
     "background_oklch": [
       0.87,
-      0.06,
-      160
+      0.075,
+      160.1
     ],
     "accent": null,
     "why": "The mint of a salt lagoon, the complement of flamingo pink.",
@@ -106,18 +106,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-head.jpg",
-      "author": "Wilfredor",
-      "licence": "CC0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -153,9 +142,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "8d89676912b95353/43988ac604115d51"
+    "preview_key": "a34e4133436948dd/d8ce554bfaa39a6c"
   },
   "notes": [
     "Example animal seeded 2026-11-16 (owner: 'generate at least 10 example animals'); facts from ADW, IUCN and cited papers."

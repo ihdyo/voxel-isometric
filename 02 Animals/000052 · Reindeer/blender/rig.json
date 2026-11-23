@@ -1,0 +1,52 @@
+{
+ "code": "000052",
+ "rigged": "2026-11-22T09:27:17",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T06:09:45",
+ "motion_hash": "59e375640e98d4eb",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 18,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48
+ },
+ "blend": "000052 \u00b7 Reindeer \u00b7 Rig.blend",
+ "glb": "000052 \u00b7 Reindeer \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 5.500991301877159,
+  "box_size": [
+   2.952511446056109,
+   3.8506939113140106
+  ]
+ },
+ "vertices": 2840,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "horn_l",
+  "horn_r",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "muzzle",
+  "neck",
+  "shin_fl",
+  "shin_fr",
+  "shin_hl",
+  "shin_hr",
+  "tail"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

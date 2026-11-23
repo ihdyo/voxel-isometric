@@ -13,12 +13,12 @@
       "eye": "#0A0A0A",
       "feet": "#79716B"
     },
-    "background": "#CBDCB1",
+    "background": "#C9DEA8",
     "background_name": "garden green",
     "background_oklch": [
-      0.87,
-      0.06,
-      125
+      0.871,
+      0.075,
+      125.2
     ],
     "accent": null,
     "why": "Garden leaves and hedges, where hedgehogs hunt beetles at night.",
@@ -105,18 +105,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-walking.jpg",
-      "author": "Christian Kahle",
-      "licence": "CC0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_5.jpg",
-      "centre": [
-        0.5,
-        0.55
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -153,9 +142,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "7893bf5668505ed0/95d175c223b942de"
+    "preview_key": "d968517f9adbbea1/46e32373ee069f74"
   },
   "notes": [
     "Seeded 2026-11-16 (owner: 'create another 5 animals'); facts from ADW, the IUCN assessment and cited papers; photos approved by the owner as a batch."

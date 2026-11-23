@@ -1,0 +1,49 @@
+{
+ "code": "000030",
+ "rigged": "2026-11-22T09:06:29",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T01:36:21",
+ "motion_hash": "07934388a071472f",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 15,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48
+ },
+ "blend": "000030 \u00b7 Eurasian Lynx \u00b7 Rig.blend",
+ "glb": "000030 \u00b7 Eurasian Lynx \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 3.928824245397534,
+  "box_size": [
+   2.6728966466839967,
+   2.7501769717782736
+  ]
+ },
+ "vertices": 2088,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "muzzle",
+  "shin_fl",
+  "shin_fr",
+  "shin_hl",
+  "shin_hr",
+  "tail"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

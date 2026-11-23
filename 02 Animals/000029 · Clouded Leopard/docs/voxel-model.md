@@ -4,7 +4,7 @@
 
 ## Palette (must match `animal.json → look.palette`; the first key is the main colour)
 
-| Key | Colour (hex colour or #hex) | Where |
+| Key | Colour (#RRGGBB) | Where |
 |---|---|---|
 | `coat` | `#A6A09B` | supple body, head, short stout legs and long thick tail |
 | `cloud` | `#44403B` | large cloud-shaped dark-edged blotches on flanks and tail rings |
@@ -12,38 +12,43 @@
 | `muzzle` | `#E7E5E4` | pale muzzle and whisker area |
 | `white` | `#FAFAF9` | the white of each eye |
 | `eye` | `#FE9A00` | amber-green pupils |
+| `cloud_in` | `#79716B` | the darker insides of the clouds |
 
-Background (not modelled): `#B0E1CA` (soft mint).
+Background (not modelled): `#A6E4C7` (soft mint).
 
 ## Size and pose
 
-- Size: 44 × 14 × 20 voxels posed (L × W × H); longest side 44, budget 40–48 (target 44) from the real size 1.8 m (nose to tail tip, about 1.8 m (body 0.69–1.08 m plus 0.61–0.91 m tail per ADW)).
+- Size: 39 × 11 × 19 voxels posed (L × W × H); longest side 39, budget 30–40 (target 35) from the real size 1.8 m (nose to tail tip, about 1.8 m (body 0.69–1.08 m plus 0.61–0.91 m tail per ADW)).
 - Pose: see Personality, pose and expression. Head towards +X, feet on z = 0 in the rest pose, left flank at −Y; modelled symmetric, mirrored, then posed at the joints.
-- Parts: shin_fl, shin_fr, shin_hl, shin_hr, leg_fl, leg_fr, leg_hl, leg_hr, body, tail, head, ear_l, ear_r.
+- Parts: body, leg_hl, leg_fl, head, muzzle, ear_l, tail, tail_tip, leg_hr, leg_fr, ear_r.
 
 ## Personality, pose and expression
 
 - Personality: acrobatic and secretive, master of the forest canopy.
-- Pose: a low, agile branch-walking crouch on short sturdy legs, long thick tail trailing for balance, head turned toward the viewer.
-- Expression: wide amber eyes with subtle facial stripes and rounded ears.
+- Pose: a low, agile crouch on short stout legs, the front left paw reaching, the long head low and turned to the camera, the very long thick tail trailing low for balance and curving up at the end.
+- Expression: wide amber eyes with the pupils to the inside under brows lifting to the middle (curious), dark cheek stripes, painted flat.
+
+## Motion (every animal is rigged and animated; set in `animal.json → motion`)
+
+- Plan: walker; actions: `pose`, `idle`, `walk`.
+- Sections the rig drives (one bone each, named from `vf_standards.SECTION_STEMS`): leg_hl, leg_fl, head, muzzle, ear_l, tail, tail_tip, leg_hr, leg_fr, ear_r.
+- Done when `vf.py preview` (or `vf.py rig`) reports rig check PASS and the loops look right.
 
 ## Proportions (inclusive voxel ranges of each part in the rest pose, as built)
 
 | Part | x | y | z | Pose |
 |---|---|---|---|---|
-| shin_fl | 17 to 19 | -4 to -2 | 0 to 3 | turned ry +12°; on leg_fl |
-| shin_fr | 17 to 19 | 2 to 4 | 0 to 3 | on leg_fr |
-| shin_hl | 2 to 4 | -4 to -2 | 0 to 3 | turned ry -8°; on leg_hl |
-| shin_hr | 2 to 4 | 2 to 4 | 0 to 3 | on leg_hr |
-| leg_fl | 17 to 19 | -4 to -2 | 4 to 7 | turned ry -10°; on body |
-| leg_fr | 17 to 19 | 2 to 4 | 4 to 7 | turned ry +5°; on body |
-| leg_hl | 2 to 4 | -4 to -2 | 4 to 7 | turned ry +8°; on body |
-| leg_hr | 2 to 4 | 2 to 4 | 4 to 7 | on body |
-| body | 1 to 21 | -4 to 4 | 7 to 14 |  |
-| tail | -15 to 0 | -1 to 1 | 10 to 12 | turned ry +6°, rz -8°; on body |
-| head | 20 to 27 | -4 to 4 | 11 to 19 | turned rx +4°, ry +3°, rz -10°; on body |
-| ear_l | 22 to 23 | -4 to -3 | 19 to 20 | on head |
-| ear_r | 22 to 23 | 3 to 4 | 19 to 20 | on head |
+| body | 0 to 15 | -4 to 4 | 6 to 12 |  |
+| leg_hl | 1 to 4 | -4 to -1 | 0 to 5 | turned ry +14°; on body |
+| leg_fl | 11 to 14 | -4 to -1 | 0 to 5 | turned ry -18°; on body |
+| head | 15 to 22 | -4 to 4 | 9 to 16 | turned rx +3°, ry +8°, rz -14°; on body |
+| muzzle | 22 to 24 | -2 to 2 | 9 to 12 | on head |
+| ear_l | 17 to 18 | -4 to -3 | 16 to 18 | turned rx +10°; on head |
+| tail | -7 to 0 | -2 to 2 | 8 to 11 | turned ry -8°, rz +12°; on body |
+| tail_tip | -13 to -7 | -2 to 2 | 8 to 11 | turned ry +22°, rz +12°; on tail |
+| leg_hr | 1 to 4 | 1 to 4 | 0 to 5 | turned ry -12°; on body |
+| leg_fr | 11 to 14 | 1 to 4 | 0 to 5 | turned ry +12°; on body |
+| ear_r | 17 to 18 | 3 to 4 | 16 to 18 | turned rx -14°, ry +8°; on head |
 
 ## Recognisable features (in order of importance)
 
@@ -61,6 +66,7 @@ Background (not modelled): `#B0E1CA` (soft mint).
 - `muzzle`: pale muzzle and whisker area
 - `white`: the white of each eye
 - `eye`: amber-green pupils
+- `cloud_in`: the darker insides of the clouds
 
 ## Photos used
 

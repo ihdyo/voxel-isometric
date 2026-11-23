@@ -2,7 +2,7 @@
   "code": "000054",
   "common": "Highland Cattle",
   "scientific": "Bos taurus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "white": "#FAFAF9",
       "eye": "#171717"
     },
-    "background": "#F0CDAB",
+    "background": "#F7CBA0",
     "background_name": "soft sand",
     "background_oklch": [
       0.87,
-      0.06,
+      0.075,
       66.1
     ],
     "accent": null,
@@ -42,13 +42,14 @@
       "species": "B. taurus"
     },
     "conservation": {
-      "code": "DOM",
-      "status": "Domesticated (not evaluated)",
+      "code": "NE",
+      "status": "Not Evaluated",
       "assessed": "2026",
       "trend": "stable",
       "source": [
         2
-      ]
+      ],
+      "note": "domestic: the IUCN does not assess domestic animals"
     },
     "stats": [
       {
@@ -105,18 +106,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Bos_taurus",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -152,15 +142,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "4da7b9916dafe867/812e97ddd390d7c0"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",
@@ -173,7 +167,7 @@
   },
   "i18n": {
     "id": {
-      "common": "Sapi Dataran Tinggi (Highland Cattle)",
+      "common": "Sapi Highland",
       "kicker": "Mamalia · Keluarga sapi",
       "stats": [
         {

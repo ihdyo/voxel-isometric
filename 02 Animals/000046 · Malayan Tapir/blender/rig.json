@@ -1,0 +1,47 @@
+{
+ "code": "000046",
+ "rigged": "2026-11-22T09:22:20",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T06:07:16",
+ "motion_hash": "f9dbe4e16c9b9b8a",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 12,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48,
+  "sniff": 48
+ },
+ "blend": "000046 \u00b7 Malayan Tapir \u00b7 Rig.blend",
+ "glb": "000046 \u00b7 Malayan Tapir \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 4.726321624668384,
+  "box_size": [
+   3.308425137267869,
+   3.0837587397545576
+  ]
+ },
+ "vertices": 3198,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "tail",
+  "trunk_1",
+  "trunk_2"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

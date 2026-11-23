@@ -2,7 +2,7 @@
   "code": "000032",
   "common": "Arctic Fox",
   "scientific": "Vulpes lagopus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "white": "#DFF2FE",
       "eye": "#FE9A00"
     },
-    "background": "#A6E0E6",
+    "background": "#98E3EB",
     "background_name": "soft teal",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.869,
+      0.075,
       204.1
     ],
     "accent": null,
@@ -81,14 +81,14 @@
       }
     ],
     "habitat": {
-      "text": "Treeless Arctic tundra, coastal pack ice and alpine fell across North America, Greenland, Iceland and Eurasia.",
+      "text": "Treeless Arctic tundra, coastal sea ice and alpine fells around the top of the world.",
       "source": [
         1,
         2
       ]
     },
     "diet": {
-      "text": "Lemmings, voles, seabirds, eggs, berries, carrion and leftovers from polar bear kills on sea ice.",
+      "text": "Lemmings, voles, seabirds, eggs, berries and leftovers from polar bear kills.",
       "source": [
         1
       ]
@@ -106,18 +106,7 @@
           3
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Ómar Runólfsson",
-      "licence": "CC BY 2.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Vulpes_lagopus_-_Iceland.jpg",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -163,23 +152,27 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "816375d0e9268727/071cf4a2c243241e"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 026-035); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "quadruped",
+    "plan": "walker",
     "actions": [
       "pose",
       "idle",
       "walk",
-      "pounce"
+      "hop"
     ],
     "status": "proposed 2026-11-20, not approved yet"
   },

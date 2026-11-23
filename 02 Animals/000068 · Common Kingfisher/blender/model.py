@@ -1,21 +1,39 @@
 """000068 · Common Kingfisher (Alcedo atthis) · voxel model, bulky blocky-mob style.
-Built from docs/voxel-model.md. Palette keys: back, belly, throat, beak, foot. Size: 20 x 7 x 18 voxels.
-Personality: focused and vibrant, a living sapphire darting over the stream. Pose: perched intently on an overhanging twig, body compact, long dagger beak aimed slightly down. Expression: sharp dark eyes locked onto the water surface below."""
+Built from docs/voxel-model.md. Palette keys: back, belly, throat, beak, foot, eye. Size: 18 x 9 x 14 voxels posed.
+Personality: focused and vibrant, a living sapphire darting over the stream. Pose: perched intently on its tiny coral
+feet, the body compact, the turquoise wings folded, the head turned to the camera with the long dagger beak aimed a
+little down. Expression: sharp dark eyes with a white glint under a focused brow slanting down to the middle, the
+orange cheek patch and the white throat, painted flat."""
 
 
 def build(g):
-    # body: compact jewel-toned torso with vivid rufous belly
-    g.box((3, -3, 3), (11, 3, 11), "back", part="body")
-    g.box((7, -3, 3), (12, 3, 9), "belly", part="body")
-    g.box((9, -3, 9), (12, 3, 11), "throat", part="body")
-    g.box((1, -2, 2), (4, 2, 4), "back", part="tail")
-    g.joint("tail", pivot=(4, 0, 4), rotate=(0, 16, 0), parent="body")
-    g.box((6, -2, 0), (8, -1, 3), "foot", part="leg_l")
-    g.joint("leg_l", pivot=(7, -1.5, 3), parent="body")
-    # large head and long straight dagger bill
-    g.box((5, -3, 11), (12, 3, 17), "back", part="head")
-    g.box((8, -3, 12), (11, -3, 14), "belly", part="head")
-    g.box((12, -1, 13), (20, 1, 14), "beak", part="head")
-    g.set(10, -3, 15, "eye", part="head")
-    g.joint("head", pivot=(8.5, 0, 11), rotate=(3, 12, -10), parent="body")
+    # legs: tiny coral-red legs and feet
+    g.box((3, -1, 1), (3, -1, 1), "foot", part="leg_l")
+    g.joint("leg_l", pivot=(3.5, -0.5, 2), parent="body")
+    g.box((2, -2, 0), (4, -1, 0), "foot", part="foot_l")
+    g.joint("foot_l", pivot=(3.5, -0.5, 1), parent="leg_l")
+    # body: compact, the electric turquoise back, the rufous-orange chest and belly
+    g.box((0, -3, 2), (6, 3, 9), "back", part="body")
+    g.paint((5, -3, 2), (6, 3, 7), "belly", of="body")
+    g.paint((1, -3, 2), (6, -3, 4), "belly", of="body")
+    g.paint((1, -2, 2), (5, 2, 2), "belly", of="body")
+    # wings: folded turquoise slabs
+    g.box((0, -4, 4), (5, -4, 8), "back", part="wing_l")
+    g.joint("wing_l", pivot=(5, -3.5, 8), parent="body")
+    # tail: short and blue
+    g.box((-3, -1, 3), (-1, 1, 4), "back", part="tail")
+    g.joint("tail", pivot=(0, 0.5, 3.5), rotate=(0, -10, 0), parent="body")
+    # head: turquoise crown, the orange cheek patch, the white throat and neck spot
+    g.box((4, -3, 9), (9, 3, 13), "back", part="head")
+    g.paint((6, -3, 10), (8, -3, 11), "belly", of="head")
+    g.paint((9, -2, 9), (9, 2, 10), "throat", of="head")
+    g.set(5, -3, 10, "throat", part="head")
+    g.joint("head", pivot=(5, 0.5, 10), rotate=(3, 4, -14), parent="body")
+    # face, painted flat: sharp dark eyes with a white glint, a focused brow slanting down to the middle
+    g.set(9, -2, 12, "eye", part="head")
+    g.set(9, -2, 11, "throat", part="head")
+    g.set(9, -3, 13, "beak", part="head")
+    # beak: the long straight dagger, aimed a little down
+    g.box((10, -1, 10), (13, 0, 11), "beak", part="beak")
+    g.joint("beak", pivot=(10, 0.5, 10.5), rotate=(0, 10, 0), parent="head")
     g.mirror()

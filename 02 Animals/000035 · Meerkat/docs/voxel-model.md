@@ -4,7 +4,7 @@
 
 ## Palette (must match `animal.json → look.palette`; the first key is the main colour)
 
-| Key | Colour (hex colour or #hex) | Where |
+| Key | Colour (#RRGGBB) | Where |
 |---|---|---|
 | `coat` | `#FEE685` | slender upright torso, head, limbs and tail |
 | `stripe` | `#57534D` | dark horizontal bands across the lower back and tail tip |
@@ -13,33 +13,43 @@
 | `white` | `#FAFAF9` | the white of each eye |
 | `eye` | `#171717` | dark alert sentry eyes |
 
-Background (not modelled): `#ECCFA9` (soft sand).
+Background (not modelled): `#F8CAA1` (soft sand).
 
 ## Size and pose
 
-- Size: 16 × 11 × 26 voxels posed (L × W × H); longest side 26, budget 24–30 (target 26) from the real size 0.5 m (nose to tail tip, about 0.5 m (body 25–35 cm plus 17–25 cm slender tail per ADW)).
+- Size: 20 × 9 × 22 voxels posed (L × W × H); longest side 22, budget 18–24 (target 21) from the real size 0.5 m (nose to tail tip, about 0.5 m (body 25–35 cm plus 17–25 cm slender tail per ADW)).
 - Pose: see Personality, pose and expression. Head towards +X, feet on z = 0 in the rest pose, left flank at −Y; modelled symmetric, mirrored, then posed at the joints.
-- Parts: leg_hl, leg_hr, tail, body, arm_l, arm_r, head, ear_l, ear_r.
+- Parts: body, leg_hl, shin_hl, arm_l, head, snout, ear_l, tail, tail_tip, leg_hr, shin_hr, arm_r, ear_r.
 
 ## Personality, pose and expression
 
 - Personality: vigilant and loyal, ever on lookout for the clan.
-- Pose: classic upright sentry stance balanced on hind feet and slender tail tripod, short arms tucked against the belly and head scanning the sky.
-- Expression: wide alert eyes ringed by dark sun-glare patches, pointed snout and tiny dark crescent ears.
+- Pose: the classic upright sentry (owner, 2026-11-22: "it should be standing like the previous pose"): standing on the hind feet with the slender tail as the third leg of the tripod, the body a single upright block (owner, 2026-11-22: "meerkat body should just single block") with the thighs on its flanks, the short arms tucked against the belly, the head up on top and turned to the camera scanning the sky.
+- Expression: wide alert eyes in their dark sun-glare patches, brows lifting to the middle, a small round mouth under the dark nose at the tip of the long snout, painted flat.
+
+## Motion (every animal is rigged and animated; set in `animal.json → motion`)
+
+- Plan: sitter; actions: `pose`, `idle`, `hop`, `sniff`.
+- Sections the rig drives (one bone each, named from `vf_standards.SECTION_STEMS`): leg_hl, shin_hl, arm_l, head, snout, ear_l, tail, tail_tip, leg_hr, shin_hr, arm_r, ear_r.
+- Done when `vf.py preview` (or `vf.py rig`) reports rig check PASS and the loops look right.
 
 ## Proportions (inclusive voxel ranges of each part in the rest pose, as built)
 
 | Part | x | y | z | Pose |
 |---|---|---|---|---|
-| leg_hl | 1 to 4 | -3 to -1 | 0 to 3 | on body |
-| leg_hr | 1 to 4 | 1 to 3 | 0 to 3 | on body |
-| tail | -7 to 0 | -1 to 1 | 0 to 2 | turned ry +8°; on body |
-| body | 0 to 6 | -3 to 3 | 3 to 18 |  |
-| arm_l | 5 to 7 | -4 to -3 | 11 to 16 | turned rx +10°; on body |
-| arm_r | 5 to 7 | 3 to 4 | 11 to 16 | turned rx -10°; on body |
-| head | 0 to 7 | -3 to 3 | 18 to 25 | turned rx +4°, ry -6°, rz -12°; on body |
-| ear_l | 2 to 3 | -4 to -3 | 21 to 23 | on head |
-| ear_r | 2 to 3 | 3 to 4 | 21 to 23 | on head |
+| body | 0 to 6 | -3 to 3 | 3 to 15 |  |
+| leg_hl | 1 to 4 | -4 to -3 | 2 to 6 | on body |
+| shin_hl | 1 to 6 | -4 to -3 | 0 to 1 | on leg_hl |
+| arm_l | 6 to 7 | -2 to -1 | 9 to 12 | turned ry -10°; on body |
+| head | 1 to 6 | -3 to 3 | 15 to 20 | turned rx +3°, ry -8°, rz -14°; on body |
+| snout | 6 to 11 | -2 to 2 | 16 to 18 | on head |
+| ear_l | 2 to 3 | -3 to -3 | 20 to 21 | turned rx +10°; on head |
+| tail | -5 to 0 | 0 to 0 | 3 to 4 | turned ry -22°, rz +8°; on body |
+| tail_tip | -8 to -5 | 0 to 0 | 3 to 4 | turned ry -6°; on tail |
+| leg_hr | 1 to 4 | 3 to 4 | 2 to 6 | on body |
+| shin_hr | 1 to 6 | 3 to 4 | 0 to 1 | on leg_hr |
+| arm_r | 6 to 7 | 1 to 2 | 9 to 12 | turned ry +4°; on body |
+| ear_r | 2 to 3 | 3 to 3 | 20 to 21 | turned rx -14°, ry +10°; on head |
 
 ## Recognisable features (in order of importance)
 

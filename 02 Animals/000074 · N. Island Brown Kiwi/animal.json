@@ -1,0 +1,199 @@
+{
+  "code": "000074",
+  "common": "N. Island Brown Kiwi",
+  "scientific": "Apteryx mantelli",
+  "status": "Final",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "plumage": "#7B3306",
+      "shade": "#44403B",
+      "beak": "#FEF3C6",
+      "leg": "#79716B",
+      "eye": "#171717"
+    },
+    "background": "#CADEA8",
+    "background_name": "soft lime green",
+    "background_oklch": [
+      0.871,
+      0.075,
+      124.2
+    ],
+    "accent": null,
+    "why": "A fresh New-Zealand-fern lime pastel that complements its warm streaked chestnut-brown plumage and ivory bill.",
+    "size": {
+      "real_m": 0.4,
+      "measure": "body length 35–45 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "info": {
+    "kicker": "Bird · Kiwi family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Aves",
+      "order": "Apterygiformes",
+      "family": "Apterygidae",
+      "genus": "Apteryx",
+      "species": "A. mantelli"
+    },
+    "conservation": {
+      "code": "VU",
+      "status": "Vulnerable",
+      "assessed": "2017",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "35–45 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "1.4–4 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "25–50 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Egg",
+        "value": "~20% body",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Native forests, scrub and even pine plantations of New Zealand's North Island.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Earthworms, beetle larvae, cicadas, spiders and fallen berries sniffed out underground.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "The only bird with nostrils at the tip of its beak, to sniff out earthworms underground!",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its egg is one of the biggest for any bird's size, up to 20% of the mother's weight.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Apteryx mantelli: Animal Diversity Web species account",
+      "publisher": "University of Michigan Museum of Zoology",
+      "url": "https://animaldiversity.org/accounts/Apteryx_mantelli/",
+      "accessed": "2026-11-20",
+      "peer_reviewed": "no (edited species account with cited literature)"
+    },
+    {
+      "id": 2,
+      "title": "Apteryx mantelli. The IUCN Red List of Threatened Species",
+      "publisher": "IUCN",
+      "url": "https://www.iucnredlist.org/search?query=Apteryx_mantelli",
+      "accessed": "2026-11-20",
+      "peer_reviewed": "yes (IUCN Red List assessment)"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "kiwi",
+      "north island brown kiwi",
+      "apteryx mantelli",
+      "new zealand",
+      "flightless bird",
+      "nocturnal",
+      "cute",
+      "wildlife",
+      "bird"
+    ]
+  },
+  "approvals": {
+    "preview": "2026-11-22",
+    "final": null,
+    "preview_key": "4c018492e0383d79/c7e6d75edecf5814"
+  },
+  "notes": [
+    "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List.",
+    "2026-11-21: common name shortened from 'North Island Brown Kiwi' to fit the cards"
+  ],
+  "history": [
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
+  ],
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "sniff"
+    ],
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
+  },
+  "i18n": {
+    "id": {
+      "common": "Kiwi Cokelat Pulau Utara",
+      "kicker": "Burung · Keluarga burung kiwi",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "35–45 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "1,4–4 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "25–50 tahun"
+        },
+        {
+          "label": "Ukuran telur",
+          "value": "~20% bobot tubuh"
+        }
+      ],
+      "habitat": "Hutan asli subtropis dan beriklim sedang serta semak belukar di Pulau Utara Selandia Baru.",
+      "diet": "Cacing tanah, larva kumbang, tonggeret, laba-laba, dan beri jatuh yang diendus di dalam tanah.",
+      "facts": [
+        "Satu-satunya burung di dunia dengan lubang hidung di ujung paruh panjangnya—memungkinkannya mencium cacing di dalam tanah!",
+        "Betinanya menghasilkan salah satu telur terbesar relatif terhadap ukuran tubuh di dunia burung, mencapai 20% bobot induknya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

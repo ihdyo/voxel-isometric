@@ -1,0 +1,53 @@
+{
+ "code": "000044",
+ "rigged": "2026-11-22T09:20:55",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T06:05:33",
+ "motion_hash": "f9dbe4e16c9b9b8a",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 18,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 64,
+  "sniff": 48
+ },
+ "blend": "000044 \u00b7 White Rhinoceros \u00b7 Rig.blend",
+ "glb": "000044 \u00b7 White Rhinoceros \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 5.995753970774249,
+  "box_size": [
+   4.197027779541974,
+   3.8218443924561143
+  ]
+ },
+ "vertices": 5204,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "horn",
+  "horn_2",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "muzzle",
+  "shin_fl",
+  "shin_fr",
+  "shin_hl",
+  "shin_hr",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

@@ -2,7 +2,7 @@
   "code": "000087",
   "common": "Humpback Whale",
   "scientific": "Megaptera novaeangliae",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,11 +12,11 @@
       "tubercle": "#79716B",
       "eye": "#171717"
     },
-    "background": "#BAD7FC",
+    "background": "#B8D7FF",
     "background_name": "soft periwinkle",
     "background_oklch": [
       0.87,
-      0.06,
+      0.065,
       254.6
     ],
     "accent": null,
@@ -80,7 +80,7 @@
       }
     ],
     "habitat": {
-      "text": "All major oceans, migrating up to 8,000 km between polar feeding waters and tropical breeding lagoons.",
+      "text": "All the big oceans, migrating up to 8,000 km between polar feeding and tropical breeding waters.",
       "source": [
         1
       ]
@@ -104,18 +104,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -152,25 +141,28 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "0c4de0165d084898/7e852abd7020d50d"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
     "plan": "swimmer",
     "actions": [
       "pose",
       "idle",
-      "swim",
-      "breach"
+      "swim"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {

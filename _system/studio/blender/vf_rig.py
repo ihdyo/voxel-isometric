@@ -235,7 +235,7 @@ def a_idle(C, t):
     if C.has("torso"):
         C.add(P, "torso", C.E("torso", 0, 1.2 * sn(t, N, 2), 0))
     _ears_idle(C, P, t)
-    _tail(C, P, t, 10, d=(0, 0, 1) if C.plan == "swimmer" else (0, 1, 0))
+    _tail(C, P, t, 10, d=(0, 0, 1) if C.plan == "swimmer" and not C.o("tail_side", 0) else (0, 1, 0))
     _trunk(C, P, t, curl=1.3, sway=1.0)
     if C.has("jaw"):
         C.add(P, "jaw", C.E("jaw", 0, -7 * (0.5 + 0.5 * sn(t, N, 2)), 0))
@@ -325,7 +325,11 @@ def a_walk(C, t):
         th = TAU * (S * t / N + p)
         C.abs(P, b, C.E(b, 0, -A * math.sin(th), 0))           # + forward: -Y pitch brings the foot forward
         s = f"shin_{k}"
-        if C.has(s):
+        axis = _clapper_axis(C, b, s) if k in ("hl", "hr") else None
+        if axis is not None:                                       # an L-shaped hind leg: the clapperboard opens as
+            op = 34 * max(0.0, -math.sin(th)) - 14 * max(0.0, math.sin(th))   # the leg pushes back, shuts as it
+            C.add(P, s, C.Matrix.Rotation(math.radians(-op), 3, axis))         # swings forward
+        elif C.has(s):
             C.abs(P, s, C.E(s, 0, RIG["knee_fold"] * max(0.0, math.cos(th)) ** 1.5, 0))
     th0 = TAU * S * t / N
     Lf = RIG["life"]
@@ -383,6 +387,27 @@ def a_flap(C, t):
     return P
 
 
+def _clapper_axis(C, leg, shin):
+    """An L-shaped hind leg (owner 2026-11-22: "for L shaped legs animal like (kangoroo, meerkat, frog, rabbit ...)
+    separate the leg section and make clipperboard like animation"): the thigh and the lower board (the long foot of a
+    rabbit or kangaroo, the folded lower leg of a frog) meet at an angle, hinged like a clapperboard. Returns the hinge
+    axis (rest axes) or None for a straight leg (a knee in line, like a deer's)."""
+    if not (C.has(leg) and C.has(shin)):
+        return None
+    a, b = C.info[leg]["c"], C.info[shin]["c"]
+    if a.length < 1e-6 or b.length < 1e-6 or math.degrees(a.angle(b)) < 35.0:
+        return None
+    return a.cross(b).normalized()
+
+
+def _clapper(C, P, leg, shin, axis, thigh, opening):
+    """Swing the thigh back (its far end towards back and down) by `thigh` degrees and open the hinge between the two
+    boards by `opening` degrees (negative: clap them shut). Opening turns the lower board away from the thigh: the
+    angle inside the hinge grows (the rotation about thigh x lower board by -opening)."""
+    C.add(P, leg, C.toward(leg, (-1, 0, -0.5), thigh))
+    C.add(P, shin, C.Matrix.Rotation(math.radians(-opening), 3, axis))
+
+
 def a_hop(C, t):
     P, N = Pose(C.I3), C.N
     s = 24.0 / N
@@ -392,8 +417,16 @@ def a_hop(C, t):
     air = 4 * u * (1 - u) if 0.0 <= u <= 1.0 else 0.0
     push = curve(t * s, [(0, 0), (3, -0.25), (7, 1), (13, 0.5), (18, 0), (24, 0)])
     P.hop = RIG["hop_height"] * C.length * air
+    # the clapperboard (L-shaped hind legs): squeezed shut in the crouch, snapped open at take-off, trailing open in
+    # the air, clapped shut on landing; every curve starts and ends on 0, so the loop stays seamless
+    thigh = curve(t * s, [(0, 0), (4, -10), (8, 34), (14, 26), (18, -8), (22, 0), (24, 0)])
+    opening = curve(t * s, [(0, 0), (4, -16), (8, 72), (14, 54), (18, -24), (22, 0), (24, 0)])
     for k in ("hl", "hr"):                                         # the hind legs push: the upper part swings back,
-        if C.has(f"leg_{k}"):                                       # the lower part (foot) tips onto the toes
+        axis = _clapper_axis(C, f"leg_{k}", f"shin_{k}")           # the lower part (foot) tips onto the toes
+        if axis is not None:
+            _clapper(C, P, f"leg_{k}", f"shin_{k}", axis, thigh, opening)
+            continue
+        if C.has(f"leg_{k}"):
             C.add(P, f"leg_{k}", C.E(f"leg_{k}", 0, 36 * push, 0))
         if C.has(f"shin_{k}"):
             C.add(P, f"shin_{k}", C.E(f"shin_{k}", 0, 24 * push, 0))
@@ -427,7 +460,16 @@ def a_swim(C, t):
     P, N = Pose(C.I3), C.N
     th = TAU * t / N
     chain = [b for b in ("tail", "tail_tip", "flukes") if C.has(b)]
-    if chain:                                                     # a dolphin: up-and-down strokes down the tail
+    if chain and C.o("tail_side", 0):                             # a fish or a shark (a vertical tail, owner
+        P.body = C.Eb(0, 0, 3 * math.sin(th))                     # 2026-11-22): the strokes sweep from side to side
+        for i, b in enumerate(chain):                             # down the tail, the body yawing against them
+            C.add(P, b, C.toward(b, (0, 1, 0), (12 + 6 * i) * math.sin(th - 0.8 * (i + 1))))
+        if C.has("head"):
+            C.add(P, "head", C.E("head", 0, 0, -3 * math.sin(th + 0.6)))
+        for b in C.pair("flipper"):
+            C.add(P, b, C.toward(b, (0, 0, 1), 8 * math.sin(th + 1.0)))
+        P.hop = 0.5 * (0.5 + 0.5 * math.sin(2 * th))
+    elif chain:                                                   # a dolphin: up-and-down strokes down the tail
         P.body = C.Eb(0, 3 * math.sin(th), 0)
         for i, b in enumerate(chain):
             C.add(P, b, C.toward(b, (0, 0, 1), (10 + 5 * i) * math.sin(th - 0.8 * (i + 1))))

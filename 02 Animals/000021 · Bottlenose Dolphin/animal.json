@@ -11,12 +11,12 @@
       "belly": "#F1F5F9",
       "eye": "#0A0A0A"
     },
-    "background": "#F4CBAF",
+    "background": "#FCC8A5",
     "background_name": "warm-sand peach",
     "background_oklch": [
       0.87,
-      0.06,
-      55
+      0.075,
+      56.1
     ],
     "accent": null,
     "why": "Warm sand and shallow water, the complement of the dolphin's blue-grey.",
@@ -103,18 +103,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-face.jpg",
-      "author": "NOAA Fisheries",
-      "licence": "Public domain",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Common_bottlenose_dolphin_face.jpg",
-      "centre": [
-        0.5,
-        0.42
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,9 +140,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "b26b897a9c2e7c19/3a3941e36dc4747b"
+    "preview_key": "b0b89e7679f41715/8ae97fea651924e8"
   },
   "notes": [
     "Seeded 2026-11-16 (owner: 'create another 10 animals', chose the mixed set incl. game mobs); facts from ADW, the IUCN assessment and cited papers; photos approved by the owner as a batch."

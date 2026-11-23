@@ -8,8 +8,8 @@
 
 - [x] Phase 1 · Research: `docs/animal-info.md`, `docs/references.md`, 2 photo(s) in `assets/photos/`
 - [x] Phase 2 · Modelling: `docs/voxel-model.md`, `blender/model.py`, .blend **current**
-- [x] Phase 3 · LOW preview approved by the owner (2026-11-17) · sheet `_system/cache/preview/000006/000006 · preview sheet.png`
-- [x] Phase 4 · Export package: 5 of 5 (render.bat renders the masters and the loop; render.bat, P builds the GIF, the cards and the stock JPEG)
+- [x] Phase 3 · LOW preview approved by the owner (2026-11-22) · sheet `_system/cache/preview/000006/000006 · preview sheet.png`
+- [x] Phase 4 · Export package: 5 of 5 (voxel.bat renders the masters and the loop; voxel.bat, P builds the GIF, the cards and the stock JPEG)
 - [ ] Phase 5 · Registered in `05 Publish/Voxel Fauna · Registry.xlsx`
 - [ ] Phase 6 · Approved by the owner
 
@@ -37,19 +37,18 @@
 
 ## Look
 
-- Background: `#B3E1C7` (lagoon mint): The mint of a salt lagoon, the complement of flamingo pink.
+- Background: `#A9E4C4` (lagoon mint): The mint of a salt lagoon, the complement of flamingo pink.
 - Palette: pink `#FF637E`, light `#FFCCD3`, black `#171717`, bill `#FFE4E6`, legs `#FF2056`, feet `#C70036`, eye `#FFD230`
-- Photo on the information artwork: `assets/photos/01-head.jpg` (Wilfredor, CC0)
 
 ## Files
 
 | Path | What |
 |---|---|
-| `animal.json` | source of truth: names, look, the card copy and its sources, the photo, stock metadata, approvals |
+| `animal.json` | source of truth: names, look, the card copy and its sources, stock metadata, approvals |
 | `docs/animal-info.md` | the full biological documentation, every statement sourced |
 | `docs/voxel-model.md` | the voxel brief: palette, proportions, parts, features (attach it with `key-prompt.md` to write `model.py`) |
 | `docs/references.md` | every source and every photograph with author and licence |
-| `assets/photos/` | genuine photographs: modelling references and the information artwork's photo |
+| `assets/photos/` | genuine photographs: modelling references (never on the artwork) |
 | `blender/model.py` | the voxel model (source of truth for the .blend) |
 | `blender/000006 · American Flamingo.blend` | the editable Blender project, built from model.py |
 | `blender/build.json`, `blender/README.md` | the build stamp and its summary |

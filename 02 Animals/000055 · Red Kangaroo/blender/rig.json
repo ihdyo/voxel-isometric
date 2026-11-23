@@ -1,0 +1,49 @@
+{
+ "code": "000055",
+ "rigged": "2026-11-22T09:28:27",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T06:10:50",
+ "motion_hash": "22121f9c6c30e608",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "hopper",
+ "bones": 15,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "hop": 48
+ },
+ "blend": "000055 \u00b7 Red Kangaroo \u00b7 Rig.blend",
+ "glb": "000055 \u00b7 Red Kangaroo \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 6.322945526668004,
+  "box_size": [
+   2.5701835468718883,
+   4.4260618686676025
+  ]
+ },
+ "vertices": 2920,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "muzzle",
+  "shin_hl",
+  "shin_hr",
+  "tail",
+  "tail_tip",
+  "torso"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

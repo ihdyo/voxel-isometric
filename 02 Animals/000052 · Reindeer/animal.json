@@ -2,7 +2,7 @@
   "code": "000052",
   "common": "Reindeer",
   "scientific": "Rangifer tarandus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "white": "#FAFAF9",
       "eye": "#171717"
     },
-    "background": "#A6E0E7",
+    "background": "#98E3EC",
     "background_name": "soft aqua",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.869,
+      0.075,
       205.4
     ],
     "accent": null,
@@ -74,7 +74,7 @@
       },
       {
         "label": "Migration",
-        "value": "Up to 5,000 km",
+        "value": "to 5,000 km",
         "source": [
           1
         ]
@@ -87,7 +87,7 @@
       ]
     },
     "diet": {
-      "text": "Reindeer lichen (caribou moss) dug from beneath snow in winter, plus grasses, sedges and willow leaves in summer.",
+      "text": "Lichen dug from under the snow in winter, plus grasses, sedges and willow leaves in summer.",
       "source": [
         1
       ]
@@ -105,18 +105,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Rangifer_tarandus",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -152,15 +141,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "32db4f340baf958a/60fb7b90fbaed8dc"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",

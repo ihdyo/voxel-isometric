@@ -24,14 +24,42 @@ import vf_color as VC  # noqa: E402
 ROOT = os.path.abspath(os.path.join(STUDIO, "..", ".."))
 
 
+# ---- the human's folder: the launcher, its guide and the module data (settings, remembered choices) ---------------------
+HUMAN = os.path.join(ROOT, "_for human_")
+MODULE = os.path.join(HUMAN, "module")
+SETTINGS_FILE = os.path.join(MODULE, "settings.json")
+TEMP_DIR = os.path.join(ROOT, "_temp")             # where exports are copied to when no folder is set (or it is missing)
+
+
+def read_settings():
+    """_for human_/module/settings.json: flat {"paths.animals": ..., "collect.layout": ...}, written by the settings
+    screen of voxel.bat (studio.py). Missing or unreadable = {} (every setting has a default in studio.py)."""
+    try:
+        data = json.load(open(SETTINGS_FILE, encoding="utf-8-sig"))
+        return data if isinstance(data, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def write_settings(data):
+    os.makedirs(MODULE, exist_ok=True)
+    with open(SETTINGS_FILE, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=1, ensure_ascii=False, sort_keys=True)
+
+
+def read_text(name):
+    """One line from a text file in the module folder ('' when missing): python_path.txt, blender_path.txt."""
+    try:
+        return open(os.path.join(MODULE, name), encoding="utf-8-sig").read().strip().strip('"')
+    except OSError:
+        return ""
+
+
 def _animals_dir():
-    """Where the animal folders live: VF_ANIMALS (set by render.bat), then _system/studio/render/animal_path.txt (this
-    PC's path to the 02 Animals folder), then 02 Animals beside this project. The first one that exists wins."""
-    cands = [os.environ.get("VF_ANIMALS", "")]
-    txt = os.path.join(STUDIO, "render", "animal_path.txt")
-    if os.path.exists(txt):
-        cands.append(open(txt, encoding="utf-8-sig").read().strip().strip('"'))
-    cands.append(os.path.join(ROOT, "02 Animals"))
+    """Where the animal folders live: VF_ANIMALS, then the setting paths.animals (_for human_/module/settings.json:
+    this PC's path to the 02 Animals folder), then 02 Animals beside this project. The first one that exists wins."""
+    cands = [os.environ.get("VF_ANIMALS", ""), str(read_settings().get("paths.animals") or "").strip().strip('"'),
+             os.path.join(ROOT, "02 Animals")]
     for c in cands:
         if c and os.path.isdir(c):
             return os.path.abspath(c)
@@ -92,7 +120,8 @@ def background_rule_errors(look):
     if not (isinstance(bg, str) and VC.HEX.match(bg)):
         return [f"look.background '{bg}' is not a #RRGGBB hex"]
     L, C, h = VC.oklch(bg)
-    if abs(C - R["chroma"]) > R["tolerance"] * 2.5:
+    want = min(R["chroma"], VC.gamut_max(L, h))       # deep blues and reds cannot hold the rule chroma in sRGB
+    if abs(C - want) > R["tolerance"] * 2.5:
         E.append(f"look.background {bg} has OKLCH chroma {C:.3f}; every background is {R['chroma']} "
                  f"(vf_color.background(hue, {R['lightness']}, {R['chroma']}))")
     lo, hi = R["lightness_range"]
@@ -187,16 +216,37 @@ def next_code():
 
 
 # ---- Blender --------------------------------------------------------------------------------------------------------
+def find_blender():
+    """Every blender.exe this PC offers, best first: the regular installs (the Microsoft Store one cannot run in a console)."""
+    import glob
+    pats = []
+    for base in (os.environ.get("LOCALAPPDATA", ""), ):
+        if base:
+            pats += [os.path.join(base, "Programs", "Blender*", "blender.exe"),
+                     os.path.join(base, "Programs", "Blender*", "*", "blender.exe")]
+    for base in (os.environ.get("ProgramFiles", ""), os.environ.get("ProgramFiles(x86)", "")):
+        if base:
+            pats.append(os.path.join(base, "Blender Foundation", "Blender*", "blender.exe"))
+    found = []
+    for pat in pats:
+        found += sorted(glob.glob(pat), reverse=True)
+    exe = shutil.which("blender")
+    if exe:
+        found.append(exe)
+    return list(dict.fromkeys(found))
+
+
 def blender_exe():
-    cands = [os.environ.get("BLENDER", "")]
-    p = os.path.join(STUDIO, "blender_path.txt")
-    if os.path.exists(p):
-        cands.append(open(p, encoding="utf-8").read().strip())
-    cands.append(DEFAULT_BLENDER)
+    """BLENDER, then the setting paths.blender, then _for human_/module/blender_path.txt (older PCs), then the default install, then
+    any install found on this PC."""
+    cands = [os.environ.get("BLENDER", ""), str(read_settings().get("paths.blender") or "").strip().strip('"'),
+             read_text("blender_path.txt"), DEFAULT_BLENDER]
+    cands += find_blender()
     for c in cands:
         if c and os.path.isfile(c):
             return c
-    raise SystemExit("Blender not found: set BLENDER or write its blender.exe path in _system/studio/blender_path.txt")
+    raise SystemExit("Blender not found: set BLENDER, or choose it in voxel.bat (S, settings) or write its blender.exe "
+                     "path in _for human_/module/blender_path.txt")
 
 
 # ---- live progress line (the look of Nilant's footage_cli: spinner, bar, percent, images, time left) ---------------------

@@ -1,0 +1,1 @@
+the 26-100 animal is generated with gemini hydrogen, so the model is not matching my requirements completely. so fix the models to match my requirements, also do for pose, rig, animation, facial expression, and more. separate as 3 part (26-50, 51-75, 76-100).

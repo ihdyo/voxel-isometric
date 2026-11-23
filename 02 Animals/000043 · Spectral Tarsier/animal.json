@@ -2,7 +2,7 @@
   "code": "000043",
   "common": "Spectral Tarsier",
   "scientific": "Tarsius tarsier",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -11,13 +11,14 @@
       "belly": "#E7E5E4",
       "finger": "#FFA1AD",
       "white": "#FAFAF9",
-      "eye": "#FE9A00"
+      "eye": "#FE9A00",
+      "pupil": "#1C1917"
     },
     "background": "#C7D2FD",
     "background_name": "soft lavender",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.869,
+      0.061,
       273.8
     ],
     "accent": null,
@@ -81,44 +82,33 @@
       }
     ],
     "habitat": {
-      "text": "Lowland tropical rainforests, secondary scrub, bamboo thickets and mangroves on Sulawesi and nearby islands in Indonesia.",
+      "text": "Lowland rainforests, scrub, bamboo and mangroves on Sulawesi and nearby islands, Indonesia.",
       "source": [
         1,
         2
       ]
     },
     "diet": {
-      "text": "Grasshoppers, beetles, moths, cicadas, spiders, small lizards and frogs—the only 100% carnivorous primates.",
+      "text": "Grasshoppers, beetles, moths, spiders and small lizards. It eats only animals, no plants.",
       "source": [
         1
       ]
     },
     "facts": [
       {
-        "text": "Each eyeball is as large as its entire brain; because its eyes cannot move in their sockets, it rotates its head nearly 180° like an owl.",
+        "text": "Each eye is as big as its brain. The eyes can't move, so it turns its head almost all the way round.",
         "source": [
           1,
           3
         ]
       },
       {
-        "text": "Elongated ankle bones (tarsals) give tarsiers their name and launch them across 3-meter leaps between tree trunks.",
+        "text": "Long ankle bones (tarsals) give it its name, and launch it 3 m between tree trunks.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Alfonso Diaz",
-      "licence": "CC BY 2.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Tarsius_tarsier_01.jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -163,25 +153,28 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "886dc1cefe8160a7/34c16194a3371ab7"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 036-050); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "biped_upright",
+    "plan": "hopper",
     "actions": [
       "pose",
       "idle",
-      "leap",
-      "head_turn"
+      "hop"
     ],
-    "status": "proposed 2026-11-20, not approved yet"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {

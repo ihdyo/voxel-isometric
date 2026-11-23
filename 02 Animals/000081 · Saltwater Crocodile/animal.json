@@ -2,7 +2,7 @@
   "code": "000081",
   "common": "Saltwater Crocodile",
   "scientific": "Crocodylus porosus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "iris": "#FFD230",
       "eye": "#171717"
     },
-    "background": "#B5E1C4",
+    "background": "#ADE4C0",
     "background_name": "soft leaf green",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.871,
+      0.075,
       156.1
     ],
     "accent": null,
@@ -60,7 +60,7 @@
       },
       {
         "label": "Weight",
-        "value": "200–1,000 kg",
+        "value": "200–1,000kg",
         "source": [
           1
         ]
@@ -81,7 +81,7 @@
       }
     ],
     "habitat": {
-      "text": "Brackish estuaries, mangrove swamps, coastal rivers, and open seas from eastern India through Southeast Asia to northern Australia.",
+      "text": "Estuaries, mangrove swamps, coastal rivers and open sea from India to northern Australia.",
       "source": [
         1
       ]
@@ -100,23 +100,12 @@
         ]
       },
       {
-        "text": "Special salt glands on its tongue excrete excess salt, allowing it to travel hundreds of kilometres across open ocean.",
+        "text": "Salt glands on its tongue get rid of extra salt, so it can cross hundreds of km of ocean.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -153,15 +142,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "64ce9eac5be4983a/8e14abb994427aea"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
     "plan": "walker",
@@ -169,9 +162,9 @@
       "pose",
       "idle",
       "walk",
-      "snap"
+      "yawn"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "2026-11-21: model written; rigged and looped at LOW"
   },
   "i18n": {
     "id": {

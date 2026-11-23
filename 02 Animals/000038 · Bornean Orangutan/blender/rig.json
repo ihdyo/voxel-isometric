@@ -1,0 +1,44 @@
+{
+ "code": "000038",
+ "rigged": "2026-11-22T09:14:24",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T06:05:22",
+ "motion_hash": "07934388a071472f",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 10,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48
+ },
+ "blend": "000038 \u00b7 Bornean Orangutan \u00b7 Rig.blend",
+ "glb": "000038 \u00b7 Bornean Orangutan \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 4.839681684970856,
+  "box_size": [
+   2.968994310352066,
+   3.387777179479599
+  ]
+ },
+ "vertices": 3522,
+ "groups": [
+  "body",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "shin_fl",
+  "shin_fr",
+  "torso"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

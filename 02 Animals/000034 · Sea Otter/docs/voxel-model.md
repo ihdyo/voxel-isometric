@@ -4,7 +4,7 @@
 
 ## Palette (must match `animal.json → look.palette`; the first key is the main colour)
 
-| Key | Colour (hex colour or #hex) | Where |
+| Key | Colour (#RRGGBB) | Where |
 |---|---|---|
 | `coat` | `#7B3306` | thick water-repellent dark brown body and flattened tail |
 | `head` | `#E7E5E4` | characteristic pale silver-cream head, neck and whiskers |
@@ -13,33 +13,41 @@
 | `white` | `#FAFAF9` | eye sclera highlight |
 | `eye` | `#1C1917` | dark round eyes |
 
-Background (not modelled): `#A9E2D6` (soft mint).
+Background (not modelled): `#9DE5D6` (soft mint).
 
 ## Size and pose
 
-- Size: 38 × 14 × 15 voxels posed (L × W × H); longest side 38, budget 34–42 (target 38) from the real size 1.3 m (nose to tail tip, about 1.3 m (total length 1–1.5 m including 25–35 cm tail per ADW)).
+- Size: 34 × 12 × 15 voxels posed (L × W × H); longest side 34, budget 26–36 (target 31) from the real size 1.3 m (nose to tail tip, about 1.3 m (total length 1–1.5 m including 25–35 cm tail per ADW)).
 - Pose: see Personality, pose and expression. Head towards +X, feet on z = 0 in the rest pose, left flank at −Y; modelled symmetric, mirrored, then posed at the joints.
-- Parts: leg_fl, leg_fr, flipper_hl, flipper_hr, body, tail, head, ear_l, ear_r.
+- Parts: body, leg_fl, leg_hl, head, muzzle, ear_l, tail, tail_tip, leg_fr, leg_hr, ear_r.
 
 ## Personality, pose and expression
 
 - Personality: playful and resourceful, cozy in the kelp beds.
-- Pose: a low, sleek coastal waddle, short mitten-like front paws and wide webbed hind flippers, pale creamy head turned toward the viewer.
-- Expression: round dark eyes, broad black nose and prominent cream whisker cheeks.
+- Pose: a low, sleek waddle along the shore, the black mitten front paw lifted, the wide webbed hind feet splayed, the pale head turned to the camera and lifted, the flat rudder tail a little up.
+- Expression: round dark eyes with a white glint, the broad black nose and a wide happy smile on the pale whisker cheeks, painted flat.
+
+## Motion (every animal is rigged and animated; set in `animal.json → motion`)
+
+- Plan: walker; actions: `pose`, `idle`, `walk`, `swim`.
+- Sections the rig drives (one bone each, named from `vf_standards.SECTION_STEMS`): leg_fl, leg_hl, head, muzzle, ear_l, tail, tail_tip, leg_fr, leg_hr, ear_r.
+- Done when `vf.py preview` (or `vf.py rig`) reports rig check PASS and the loops look right.
 
 ## Proportions (inclusive voxel ranges of each part in the rest pose, as built)
 
 | Part | x | y | z | Pose |
 |---|---|---|---|---|
-| leg_fl | 17 to 19 | -4 to -2 | 0 to 3 | turned ry -10°; on body |
-| leg_fr | 17 to 19 | 2 to 4 | 0 to 3 | turned ry +6°; on body |
-| flipper_hl | 0 to 4 | -5 to -2 | 0 to 2 | turned ry +8°; on body |
-| flipper_hr | 0 to 4 | 2 to 5 | 0 to 2 | on body |
-| body | 2 to 20 | -4 to 4 | 3 to 10 |  |
-| tail | -10 to 1 | -2 to 2 | 4 to 6 | turned ry +6°; on body |
-| head | 19 to 26 | -4 to 4 | 6 to 13 | turned rx +4°, ry +3°, rz -10°; on body |
-| ear_l | 20 to 21 | -4 to -3 | 13 to 14 | on head |
-| ear_r | 20 to 21 | 3 to 4 | 13 to 14 | on head |
+| body | 0 to 15 | -4 to 4 | 3 to 9 |  |
+| leg_fl | 12 to 14 | -4 to -2 | 0 to 2 | turned ry -30°; on body |
+| leg_hl | 0 to 4 | -5 to -2 | 0 to 2 | turned ry +16°, rz -14°; on body |
+| head | 15 to 21 | -4 to 4 | 6 to 12 | turned rx +3°, ry -8°, rz -14°; on body |
+| muzzle | 21 to 23 | -3 to 3 | 6 to 9 | on head |
+| ear_l | 17 to 17 | -5 to -4 | 11 to 11 | on head |
+| tail | -6 to 0 | -2 to 2 | 4 to 5 | turned ry +10°, rz +8°; on body |
+| tail_tip | -9 to -6 | -1 to 1 | 4 to 5 | turned ry +8°, rz +6°; on tail |
+| leg_fr | 12 to 14 | 2 to 4 | 0 to 2 | turned ry +10°; on body |
+| leg_hr | 0 to 4 | 2 to 5 | 0 to 2 | turned ry -8°, rz +14°; on body |
+| ear_r | 17 to 17 | 4 to 5 | 11 to 11 | on head |
 
 ## Recognisable features (in order of importance)
 

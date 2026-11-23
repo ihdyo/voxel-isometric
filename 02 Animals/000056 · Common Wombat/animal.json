@@ -2,7 +2,7 @@
   "code": "000056",
   "common": "Common Wombat",
   "scientific": "Vombatus ursinus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "white": "#FAFAF9",
       "eye": "#171717"
     },
-    "background": "#CCDCB1",
+    "background": "#CADEA8",
     "background_name": "soft lime green",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.871,
+      0.075,
       124.2
     ],
     "accent": null,
@@ -81,7 +81,7 @@
       }
     ],
     "habitat": {
-      "text": "Eucalyptus forests, coastal heathlands and cooler mountain woodlands of southeastern Australia and Tasmania.",
+      "text": "Eucalyptus forests, coastal heath and cool mountain woods of south-east Australia and Tasmania.",
       "source": [
         1
       ]
@@ -94,29 +94,18 @@
     },
     "facts": [
       {
-        "text": "The only known animal in the world that produces cube-shaped droppings—so they don't roll away when marking territory!",
+        "text": "The only animal known to make cube-shaped poo, so its droppings don't roll away!",
         "source": [
           1
         ]
       },
       {
-        "text": "Its rear end is reinforced with thick cartilage plates; when threatened, it blocks its burrow with its armoured rump.",
+        "text": "Its rump is a shield of thick cartilage. In danger, it plugs its burrow with its bottom.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Vombatus_ursinus",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -152,28 +141,33 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "1c3c8cf8cce79c30/61f34ed5acf02fac"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",
     "actions": [
       "pose",
       "idle",
-      "walk"
+      "walk",
+      "sniff"
     ],
-    "status": "planned"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {
-      "common": "Wombat Biasa (Common Wombat)",
+      "common": "Wombat Biasa",
       "kicker": "Mamalia · Keluarga wombat",
       "stats": [
         {

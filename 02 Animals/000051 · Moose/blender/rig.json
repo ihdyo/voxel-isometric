@@ -1,0 +1,51 @@
+{
+ "code": "000051",
+ "rigged": "2026-11-22T09:26:33",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T02:25:10",
+ "motion_hash": "59e375640e98d4eb",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 17,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48
+ },
+ "blend": "000051 \u00b7 Moose \u00b7 Rig.blend",
+ "glb": "000051 \u00b7 Moose \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 5.887029925866497,
+  "box_size": [
+   4.120920948106548,
+   3.9252917878329754
+  ]
+ },
+ "vertices": 4320,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "horn_l",
+  "horn_r",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "muzzle",
+  "shin_fl",
+  "shin_fr",
+  "shin_hl",
+  "shin_hr",
+  "tail"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

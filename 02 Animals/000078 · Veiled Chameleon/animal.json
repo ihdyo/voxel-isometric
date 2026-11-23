@@ -2,7 +2,7 @@
   "code": "000078",
   "common": "Veiled Chameleon",
   "scientific": "Chamaeleo calyptratus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "eye_cone": "#FFB900",
       "eye": "#171717"
     },
-    "background": "#CCDCB1",
+    "background": "#CADEA8",
     "background_name": "soft lime green",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.871,
+      0.075,
       124.2
     ],
     "accent": null,
@@ -87,7 +87,7 @@
       ]
     },
     "diet": {
-      "text": "Insects such as crickets and locusts, supplemented with leaves, blossoms, and fruit for hydration.",
+      "text": "Crickets, locusts and other insects, plus leaves, flowers and fruit for water.",
       "source": [
         1
       ]
@@ -105,18 +105,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -153,25 +142,28 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "b4b918c7369ec345/06ce72076445ffcd"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
     "plan": "walker",
     "actions": [
       "pose",
       "idle",
-      "walk",
-      "look"
+      "walk"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "2026-11-21: model written; rigged and looped at LOW"
   },
   "i18n": {
     "id": {

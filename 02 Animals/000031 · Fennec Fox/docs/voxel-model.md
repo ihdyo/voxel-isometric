@@ -4,7 +4,7 @@
 
 ## Palette (must match `animal.json → look.palette`; the first key is the main colour)
 
-| Key | Colour (hex colour or #hex) | Where |
+| Key | Colour (#RRGGBB) | Where |
 |---|---|---|
 | `coat` | `#FEE685` | small body, head, outer ears, legs and bushy tail |
 | `ear_in` | `#FFCCD3` | warm pinkish-cream inner surfaces of the giant ears |
@@ -13,33 +13,41 @@
 | `white` | `#FAFAF9` | the white of each eye |
 | `eye` | `#1C1917` | large dark desert-adapted eyes |
 
-Background (not modelled): `#D3C89C` (soft straw).
+Background (not modelled): `#EABE94` (soft straw).
 
 ## Size and pose
 
-- Size: 28 × 14 × 24 voxels posed (L × W × H); longest side 28, budget 24–32 (target 28) from the real size 0.65 m (nose to tail tip, about 0.65 m (body 24–41 cm plus 18–31 cm tail per ADW)).
+- Size: 25 × 14 × 21 voxels posed (L × W × H); longest side 25, budget 20–28 (target 24) from the real size 0.65 m (nose to tail tip, about 0.65 m (body 24–41 cm plus 18–31 cm tail per ADW)).
 - Pose: see Personality, pose and expression. Head towards +X, feet on z = 0 in the rest pose, left flank at −Y; modelled symmetric, mirrored, then posed at the joints.
-- Parts: leg_fl, leg_fr, leg_hl, leg_hr, body, tail, head, ear_l, ear_r.
+- Parts: body, leg_hl, leg_fl, head, muzzle, ear_l, tail, tail_tip, leg_hr, leg_fr, ear_r.
 
 ## Personality, pose and expression
 
 - Personality: curious and bright-eyed, listening to every rustle in the dunes.
-- Pose: a light, nimble desert trot, giant bat-like ears angled outward, fluffy black-tipped tail held up and head tilted toward the camera.
-- Expression: big dark eyes on a cream face mask with a tiny black nose.
+- Pose: a light, nimble trot, the front left paw lifted, the head turned to the camera and tilted up a little, the enormous ears angled outwards, the bushy black-tipped tail held up.
+- Expression: big dark eyes with a bright glint, brows lifting to the middle (curious), a small open smile under the tiny black nose, painted flat on the cream face mask.
+
+## Motion (every animal is rigged and animated; set in `animal.json → motion`)
+
+- Plan: walker; actions: `pose`, `idle`, `walk`, `sniff`.
+- Sections the rig drives (one bone each, named from `vf_standards.SECTION_STEMS`): leg_hl, leg_fl, head, muzzle, ear_l, tail, tail_tip, leg_hr, leg_fr, ear_r.
+- Done when `vf.py preview` (or `vf.py rig`) reports rig check PASS and the loops look right.
 
 ## Proportions (inclusive voxel ranges of each part in the rest pose, as built)
 
 | Part | x | y | z | Pose |
 |---|---|---|---|---|
-| leg_fl | 12 to 13 | -3 to -2 | 0 to 5 | turned ry -12°; on body |
-| leg_fr | 12 to 13 | 2 to 3 | 0 to 5 | turned ry +8°; on body |
-| leg_hl | 2 to 3 | -3 to -2 | 0 to 5 | turned ry +10°; on body |
-| leg_hr | 2 to 3 | 2 to 3 | 0 to 5 | on body |
-| body | 1 to 14 | -3 to 3 | 5 to 10 |  |
-| tail | -8 to 0 | -1 to 1 | 7 to 10 | turned ry -22°, rz -10°; on body |
-| head | 13 to 19 | -4 to 4 | 8 to 15 | turned rx +5°, ry +2°, rz -10°; on body |
-| ear_l | 14 to 16 | -6 to -2 | 15 to 23 | turned rz +14°; on head |
-| ear_r | 14 to 16 | 2 to 6 | 15 to 23 | turned rz -14°; on head |
+| body | 0 to 9 | -3 to 3 | 4 to 8 |  |
+| leg_hl | 1 to 2 | -3 to -2 | 0 to 3 | turned ry -14°; on body |
+| leg_fl | 7 to 8 | -3 to -2 | 0 to 3 | turned ry +30°; on body |
+| head | 9 to 14 | -4 to 4 | 6 to 12 | turned rx +3°, ry -6°, rz -14°; on body |
+| muzzle | 14 to 16 | -1 to 1 | 6 to 8 | on head |
+| ear_l | 10 to 11 | -4 to -2 | 12 to 19 | turned rx +18°, ry +4°; on head |
+| tail | -4 to 0 | -2 to 2 | 5 to 8 | turned ry +28°, rz +10°; on body |
+| tail_tip | -7 to -4 | -2 to 2 | 5 to 8 | turned ry +12°; on tail |
+| leg_hr | 1 to 2 | 2 to 3 | 0 to 3 | turned ry +12°; on body |
+| leg_fr | 7 to 8 | 2 to 3 | 0 to 3 | turned ry -12°; on body |
+| ear_r | 10 to 11 | 2 to 4 | 12 to 19 | turned rx -22°, ry -2°; on head |
 
 ## Recognisable features (in order of importance)
 

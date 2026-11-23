@@ -1,0 +1,52 @@
+{
+ "code": "000054",
+ "rigged": "2026-11-22T09:28:18",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T06:10:14",
+ "motion_hash": "59e375640e98d4eb",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 18,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48
+ },
+ "blend": "000054 \u00b7 Highland Cattle \u00b7 Rig.blend",
+ "glb": "000054 \u00b7 Highland Cattle \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 5.062446846491553,
+  "box_size": [
+   3.5437127925440866,
+   3.0521602360531688
+  ]
+ },
+ "vertices": 3290,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "horn_l",
+  "horn_r",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "muzzle",
+  "shin_fl",
+  "shin_fr",
+  "shin_hl",
+  "shin_hr",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

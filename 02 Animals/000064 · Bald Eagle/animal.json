@@ -2,7 +2,7 @@
   "code": "000064",
   "common": "Bald Eagle",
   "scientific": "Haliaeetus leucocephalus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,11 +12,11 @@
       "iris": "#FFF085",
       "eye": "#171717"
     },
-    "background": "#ACDDF4",
+    "background": "#A0DFFC",
     "background_name": "soft sky blue",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.871,
+      0.075,
       228.3
     ],
     "accent": null,
@@ -86,7 +86,7 @@
       ]
     },
     "diet": {
-      "text": "Fish (especially salmon, trout and catfish) snatched from the water surface, plus waterfowl and carrion.",
+      "text": "Fish like salmon and trout snatched from the water, plus waterbirds and carrion.",
       "source": [
         1
       ]
@@ -104,18 +104,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Haliaeetus_leucocephalus",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,22 +140,26 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "c0e5b2c7c84c4bc6/e3b4817af9dcf797"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "flier",
+    "plan": "bird",
     "actions": [
       "pose",
       "idle",
-      "fly"
+      "flap"
     ],
     "status": "planned"
   },

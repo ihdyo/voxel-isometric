@@ -2,7 +2,7 @@
   "code": "000072",
   "common": "Great Hornbill",
   "scientific": "Buceros bicornis",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,11 +12,11 @@
       "trim": "#171717",
       "eye": "#FB2C36"
     },
-    "background": "#DCD6A9",
+    "background": "#DED69D",
     "background_name": "soft straw",
     "background_oklch": [
       0.87,
-      0.06,
+      0.075,
       101.2
     ],
     "accent": null,
@@ -93,7 +93,7 @@
     },
     "facts": [
       {
-        "text": "During nesting, the female seals herself inside a tree hollow with mud and fruit pulp—leaving only a narrow slit for the male to pass food!",
+        "text": "The nesting female seals herself in a tree hole with mud, leaving a slit for the male to pass food.",
         "source": [
           1
         ]
@@ -104,18 +104,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Buceros_bicornis",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,28 +140,33 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "80c2b74d0fd08ddd/4a526372108fe670"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "flier",
+    "plan": "bird",
     "actions": [
       "pose",
       "idle",
-      "fly"
+      "hop",
+      "flap"
     ],
-    "status": "planned"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {
-      "common": "Rangkong Papan (Great Hornbill)",
+      "common": "Rangkong Papan",
       "kicker": "Burung · Keluarga rangkong (enggang)",
       "stats": [
         {

@@ -1,0 +1,47 @@
+{
+ "code": "000043",
+ "rigged": "2026-11-22T09:18:35",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T02:23:11",
+ "motion_hash": "a22fb001ae6eb1c4",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "hopper",
+ "bones": 13,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "hop": 48
+ },
+ "blend": "000043 \u00b7 Spectral Tarsier \u00b7 Rig.blend",
+ "glb": "000043 \u00b7 Spectral Tarsier \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 3.4578966083271165,
+  "box_size": [
+   2.072313208138155,
+   2.4205276258289814
+  ]
+ },
+ "vertices": 1234,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "shin_hl",
+  "shin_hr",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

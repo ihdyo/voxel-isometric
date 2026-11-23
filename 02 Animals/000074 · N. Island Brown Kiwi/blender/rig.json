@@ -1,0 +1,43 @@
+{
+ "code": "000074",
+ "rigged": "2026-11-22T09:42:10",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T02:31:59",
+ "motion_hash": "3ec3e5aadc5cbceb",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 8,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48,
+  "sniff": 48
+ },
+ "blend": "000074 \u00b7 N. Island Brown Kiwi \u00b7 Rig.blend",
+ "glb": "000074 \u00b7 N. Island Brown Kiwi \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 2.688387962324279,
+  "box_size": [
+   1.7028347758804614,
+   1.881871573626995
+  ]
+ },
+ "vertices": 854,
+ "groups": [
+  "beak",
+  "body",
+  "foot_l",
+  "foot_r",
+  "head",
+  "leg_l",
+  "leg_r"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

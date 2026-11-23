@@ -2,7 +2,7 @@
   "code": "000068",
   "common": "Common Kingfisher",
   "scientific": "Alcedo atthis",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -10,14 +10,15 @@
       "belly": "#FF6900",
       "throat": "#FAFAF9",
       "beak": "#171717",
-      "foot": "#FB2C36"
+      "foot": "#FB2C36",
+      "eye": "#0A0A0A"
     },
-    "background": "#AAE2D5",
+    "background": "#9EE5D5",
     "background_name": "soft mint",
     "background_oklch": [
-      0.87,
-      0.06,
-      179.5
+      0.871,
+      0.074,
+      178.9
     ],
     "accent": null,
     "why": "A tranquil river-bank teal that harmonizes with its dazzling electric-blue back and warm copper belly.",
@@ -80,7 +81,7 @@
       }
     ],
     "habitat": {
-      "text": "Clear, slow-flowing rivers, streams, canals and reed-fringed lakes across Europe, Asia and North Africa.",
+      "text": "Clear, slow rivers, streams, canals and reedy lakes across Europe, Asia and North Africa.",
       "source": [
         1
       ]
@@ -93,7 +94,7 @@
     },
     "facts": [
       {
-        "text": "Its dazzling turquoise feathers contain no blue pigment—the colour comes from microscopic nanostructures scattering light!",
+        "text": "Its turquoise feathers hold no blue pigment. Tiny structures scatter light to make the colour!",
         "source": [
           1
         ]
@@ -104,18 +105,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Alcedo_atthis",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,28 +141,32 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "0d35074d95e3c092/7f65321cff75775c"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "flier",
+    "plan": "bird",
     "actions": [
       "pose",
       "idle",
-      "fly"
+      "flap"
     ],
     "status": "planned"
   },
   "i18n": {
     "id": {
-      "common": "Raja Udang Erasia (Common Kingfisher)",
+      "common": "Raja Udang Erasia",
       "kicker": "Burung · Keluarga raja udang",
       "stats": [
         {

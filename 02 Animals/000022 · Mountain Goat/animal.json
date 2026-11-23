@@ -11,12 +11,12 @@
       "horn": "#171717",
       "nose": "#44403B"
     },
-    "background": "#DACCF7",
+    "background": "#DBCAFD",
     "background_name": "alpine lilac",
     "background_oklch": [
       0.87,
-      0.06,
-      300
+      0.072,
+      300.0
     ],
     "accent": null,
     "why": "Alpine dusk on the high ridges, a little darker so the white goat stands out.",
@@ -103,18 +103,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-lying.jpg",
-      "author": "Dave Grickson/USFWS",
-      "licence": "Public domain",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Mountain_Goat_USFWS.jpg",
-      "centre": [
-        0.42,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,9 +140,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "73b9aa2b0ff07e9d/5d48c03bb9cae95e"
+    "preview_key": "b587b2def79d0e35/5d8e5646f36f160e"
   },
   "notes": [
     "Seeded 2026-11-16 (owner: 'create another 10 animals', chose the mixed set incl. game mobs); facts from ADW, the IUCN assessment and cited papers; photos approved by the owner as a batch."

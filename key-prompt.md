@@ -2,7 +2,7 @@
 
 **How to use:** open a new chat (Claude Sonnet, high effort), attach **this file** and **one animal's
 `docs/voxel-model.md`**, and send them with no other message (or just "go"). The answer is one Python file. Save it as
-`02 Animals/<code> · <Name>/blender/model.py`, then build and look at it: double-click `render.bat` → `1` (build) →
+`02 Animals/<code> · <Name>/blender/model.py`, then build and look at it: double-click `voxel.bat` → `B` (build) →
 `2` (LOW previews), or `python _system/studio/scripts/vf.py preview <code>`. If something looks wrong, paste the
 preview sheet and the problem back into the same chat and ask for a corrected file.
 
@@ -118,7 +118,34 @@ game's creature.
   each hind thigh is a slab two voxels wide on the flank, one voxel inside the body and one showing on its side, its
   hinge inside the body (`leg_hl`); the lower leg and long foot (`shin_hl`) hinge at the knee or heel; a frog's hind
   leg is two flat boards hinged like a clapperboard. Front legs start beside the chest (on the flank); a frog's arm is
-  one piece (no elbow).
+  one piece (no elbow). Small leapers on four feet (tarsier, squirrel) are built the same way; the kangaroo stands upright
+  in two sections (owner, 2026-11-22): a big lower `body` with the thighs on its flanks and the thick `tail` to the
+  ground, and a smaller upper `torso` on it carrying the forepaws and the head.
+- **Other body plans** (2026-11-22, when the 75 models 000026–000100 were rebuilt to the collection's standard): name
+  the sections so the motion library drives them.
+  - Knuckle-walkers and crawlers (gorilla, orangutan, sloth): the arms are the front legs, `leg_fl` + `shin_fl` (the
+    elbow), so the walk moves them; high shoulders are a `torso` on the hips (`body`).
+  - Birds that walk (cassowary, secretarybird, shoebill, peafowl, kiwi): `leg_l` + `shin_l` + `foot_l` like the
+    flamingo; perching birds `leg_l` + `foot_l`; folded wings are `wing_l` slabs on the flanks, a crest is part of
+    the `head`.
+  - Snakes: the coil is the `body`, the reared upper body with its hood the `neck`, then `head` and `tongue`; the
+    rest trails as `tail` + `tail_tip`.
+  - Whales, dolphins, sharks and fish: `body`, `head`, `flipper_l` (pectoral fins), then `tail` → `tail_tip` →
+    `flukes` (a shark's crescent tail and a manatee's paddle are `flukes` too); a dorsal fin is part of the body.
+  - Spread wings (butterflies, moths, rays): one flat `wing_l` per side, laid out sideways; antennae and a ray's
+    cephalic fins are `horn_l`.
+  - Octopuses: the mantle and the crown of the arms are the `body`; the eight arms are `leg_fl`, `leg_hl`, `foot_l`
+    and `arm_l` (each with its `_r`), so the walk moves four and the idle lifts the raised pair.
+  - Six legs (beetles): `leg_fl`, `leg_hl` and the middle pair `arm_l`; the pronotum is the `torso`, a thoracic horn
+    `horn` and a head horn `jaw` (it opens and closes like a pincer).
+  - Lizards and salamanders: a `sprawler` (stubby legs out from the flanks, swept about the vertical) or a walker on
+    bowed legs; a forked `tongue` flicks in the idle.
+  - Fish and sharks (a vertical tail): `animal.json → motion.options.tail_side: 1`, so the tail sweeps from side to
+    side; dolphins and whales keep the up-and-down stroke.
+  - L-shaped hind legs (a thigh and a long foot or a folded lower leg) are a clapperboard in the hop and the walk:
+    build them as two boards, `leg_hl` and `shin_hl`, at an angle; the motion finds the hinge from their shape.
+  - A detail on one side only (a narwhal's tusk, an octopus's siphon) is added after `g.mirror()`. Every part must
+    touch the body in the rest pose: arms, tongues and antennae included.
 - **An expression, painted flat on the face** (owner, 2026-11-16: "dont extrude the mouth and eyebrow ... they should
   flat"): eyes, brows and mouths are colours on the front voxels of the head and snout (`g.set` / `g.box` into the
   `head` part), flush with the surface, never plates or blocks standing out:

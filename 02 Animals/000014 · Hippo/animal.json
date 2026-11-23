@@ -12,12 +12,12 @@
       "tusk": "#FFFBEB",
       "eye": "#0A0A0A"
     },
-    "background": "#DAD7AA",
+    "background": "#DCD89E",
     "background_name": "river-reed green",
     "background_oklch": [
       0.87,
-      0.06,
-      105
+      0.076,
+      104.4
     ],
     "accent": null,
     "why": "Reeds along an African river, the complement of the hippo's pinkish grey.",
@@ -105,18 +105,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-two-in-water.jpg",
-      "author": "William Warby",
-      "licence": "CC BY 2.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Hippopotamus_amphibius_Whipsnade_Zoo.jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -162,9 +151,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "11cddc012703e9a1/27bddde8820cf18d"
+    "preview_key": "73bd8debcfe021f9/62e90181a5bdcbf1"
   },
   "notes": [
     "Seeded 2026-11-16 (owner: 'create another 5 animals'); facts from ADW, the IUCN assessment and cited papers; photos approved by the owner as a batch."

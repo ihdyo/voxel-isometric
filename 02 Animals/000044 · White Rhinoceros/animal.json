@@ -2,7 +2,7 @@
   "code": "000044",
   "common": "White Rhinoceros",
   "scientific": "Ceratotherium simum",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "white": "#FAFAF9",
       "eye": "#171717"
     },
-    "background": "#BAD7FC",
+    "background": "#B8D7FF",
     "background_name": "soft periwinkle",
     "background_oklch": [
       0.87,
-      0.06,
+      0.065,
       254.6
     ],
     "accent": null,
@@ -67,7 +67,7 @@
       },
       {
         "label": "Front horn",
-        "value": "up to 1.5 m",
+        "value": "to 1.5 m",
         "source": [
           1
         ]
@@ -81,7 +81,7 @@
       }
     ],
     "habitat": {
-      "text": "Open grasslands, savannas and bushveld with waterholes and mud wallows across southern and eastern Africa.",
+      "text": "Open grasslands and savannas with waterholes and mud wallows in southern and eastern Africa.",
       "source": [
         1,
         2
@@ -95,7 +95,7 @@
     },
     "facts": [
       {
-        "text": "The second-largest land mammal after the elephant; its name comes from Dutch 'wijd' ('wide'), referring to its square grazing lip.",
+        "text": "After elephants it's the biggest land mammal. 'White' may come from 'wijd', wide, for its square lip.",
         "source": [
           1
         ]
@@ -106,18 +106,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Charles J. Sharp",
-      "licence": "CC BY 4.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:White_rhinoceros_(Ceratotherium_simum)_2.jpg",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -162,15 +151,20 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "7e697a3ab1a72748/44879bd72cc22b48"
   },
   "notes": [
-    "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 036-050); facts from ADW, IUCN Red List and peer-reviewed literature."
+    "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 036-050); facts from ADW, IUCN Red List and peer-reviewed literature.",
+    "TO VERIFY before the final (2026-11-21 recheck): the 'wijd' (wide) origin of 'white rhino' is a popular explanation, not settled"
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",
@@ -178,7 +172,7 @@
       "pose",
       "idle",
       "walk",
-      "graze"
+      "sniff"
     ],
     "status": "proposed 2026-11-20, not approved yet"
   },

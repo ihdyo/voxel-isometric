@@ -2,7 +2,7 @@
   "code": "000069",
   "common": "Indian Peafowl",
   "scientific": "Pavo cristatus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,12 +12,12 @@
       "face": "#FAFAF9",
       "eye": "#171717"
     },
-    "background": "#B0E1CA",
+    "background": "#A6E4C7",
     "background_name": "soft mint",
     "background_oklch": [
-      0.87,
-      0.06,
-      164.3
+      0.869,
+      0.075,
+      164.7
     ],
     "accent": null,
     "why": "A fresh jungle-emerald pastel that frames its iridescent cobalt-blue neck and golden-green eyespot train.",
@@ -72,8 +72,8 @@
         ]
       },
       {
-        "label": "Train feathers",
-        "value": "Over 200",
+        "label": "Train",
+        "value": "200+ quills",
         "source": [
           1
         ]
@@ -93,29 +93,18 @@
     },
     "facts": [
       {
-        "text": "Its famous 1.5-metre 'tail' is actually made of over 200 elongated upper-tail covert feathers—each tipped with a shimmering eyespot!",
+        "text": "The 1.5 m 'tail' is really over 200 long back feathers, each tipped with a shiny eyespot!",
         "source": [
           1
         ]
       },
       {
-        "text": "When displaying, the male rattles his feathers at 26 Hz, creating low-frequency infrasound vibrations felt by nearby peahens.",
+        "text": "Showing off, the male rattles his feathers 26 times a second, a hum peahens can feel.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Pavo_cristatus",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,15 +140,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "3f1eb0fc534a83e9/71e50faae1d73818"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",

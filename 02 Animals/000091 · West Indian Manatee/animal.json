@@ -2,7 +2,7 @@
   "code": "000091",
   "common": "West Indian Manatee",
   "scientific": "Trichechus manatus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,12 +12,12 @@
       "nail": "#E7E5E4",
       "eye": "#171717"
     },
-    "background": "#A9E2D6",
+    "background": "#9DE5D6",
     "background_name": "soft mint",
     "background_oklch": [
       0.87,
-      0.06,
-      181.0
+      0.075,
+      180.4
     ],
     "accent": null,
     "why": "A soft seagrass-lagoon pale teal that complements the warm grey-brown skin and evokes shallow springs.",
@@ -73,20 +73,20 @@
       },
       {
         "label": "Pregnancy",
-        "value": "12–14 months",
+        "value": "12–14 mo",
         "source": [
           1
         ]
       }
     ],
     "habitat": {
-      "text": "Warm, shallow coastal waters, estuaries, mangrove creeks, and freshwater springs from Florida to Brazil.",
+      "text": "Warm, shallow coasts, estuaries, mangrove creeks and freshwater springs, Florida to Brazil.",
       "source": [
         1
       ]
     },
     "diet": {
-      "text": "Seagrasses, water hyacinth, mangrove leaves, and freshwater aquatic plants—eating up to 10% of its body weight daily.",
+      "text": "Seagrasses, water hyacinth and mangrove leaves: up to a tenth of its body weight a day.",
       "source": [
         1
       ]
@@ -99,23 +99,12 @@
         ]
       },
       {
-        "text": "Closest living terrestrial relatives are elephants and hyraxes, sharing prehensile upper lips and toenail-like flipper nails.",
+        "text": "Its closest land relatives are elephants and hyraxes. It even has toenail-like flipper nails.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -152,15 +141,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "df9864facdaaaafe/6c7786a553de55dd"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
     "plan": "swimmer",
@@ -168,9 +161,9 @@
       "pose",
       "idle",
       "swim",
-      "graze"
+      "sniff"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "2026-11-21: model written; rigged and looped at LOW"
   },
   "i18n": {
     "id": {

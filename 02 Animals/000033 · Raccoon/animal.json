@@ -2,7 +2,7 @@
   "code": "000033",
   "common": "Raccoon",
   "scientific": "Procyon lotor",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "white": "#FAFAF9",
       "eye": "#1C1917"
     },
-    "background": "#D5CEF9",
+    "background": "#D5CDFE",
     "background_name": "soft lilac",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.871,
+      0.068,
       292.6
     ],
     "accent": null,
@@ -67,7 +67,7 @@
       },
       {
         "label": "Lifespan",
-        "value": "2–3 yrs (wild)",
+        "value": "2–3 yrs",
         "source": [
           1
         ]
@@ -81,7 +81,7 @@
       }
     ],
     "habitat": {
-      "text": "Deciduous and mixed forests near streams, marshes and lakes across North America, plus suburban parks.",
+      "text": "Forests near streams, marshes and lakes across North America, and plenty of city parks.",
       "source": [
         1,
         2
@@ -95,7 +95,7 @@
     },
     "facts": [
       {
-        "text": "Wetting its front paws softens the skin and boosts nerve sensitivity, making 'food washing' a way of feeling food.",
+        "text": "Wetting its paws softens the skin and sharpens its touch, so 'washing' food is really feeling it.",
         "source": [
           3
         ]
@@ -106,18 +106,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "D. Gordon E. Robertson",
-      "licence": "CC BY-SA 3.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Raccoon_climbing_in_tree_-_Cropped_and_color_corrected.jpg",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -163,23 +152,27 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "2a19e70a2c3fcf74/3e7000878988ab66"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 026-035); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "quadruped",
+    "plan": "walker",
     "actions": [
       "pose",
       "idle",
       "walk",
-      "forage"
+      "sniff"
     ],
     "status": "proposed 2026-11-20, not approved yet"
   },

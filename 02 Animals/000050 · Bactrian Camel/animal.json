@@ -2,7 +2,7 @@
   "code": "000050",
   "common": "Bactrian Camel",
   "scientific": "Camelus bactrianus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,11 +12,11 @@
       "white": "#FAFAF9",
       "eye": "#171717"
     },
-    "background": "#EECEAA",
+    "background": "#F4CC9E",
     "background_name": "soft sand",
     "background_oklch": [
       0.87,
-      0.06,
+      0.075,
       70.2
     ],
     "accent": null,
@@ -41,13 +41,14 @@
       "species": "C. bactrianus"
     },
     "conservation": {
-      "code": "CR",
-      "status": "Critically Endangered",
+      "code": "NE",
+      "status": "Not Evaluated",
       "assessed": "2020",
       "trend": "decreasing",
       "source": [
         2
-      ]
+      ],
+      "note": "the domestic Bactrian camel is not assessed; its wild relative Camelus ferus is CR"
     },
     "stats": [
       {
@@ -59,7 +60,7 @@
       },
       {
         "label": "Weight",
-        "value": "300–1,000 kg",
+        "value": "300–1,000kg",
         "source": [
           1
         ]
@@ -80,13 +81,13 @@
       }
     ],
     "habitat": {
-      "text": "Cold rocky deserts, steppes and sand dunes of Central Asia, enduring −40 °C winters and 40 °C summers.",
+      "text": "Cold rocky deserts, steppes and dunes of Central Asia, from −40 °C winters to 40 °C summers.",
       "source": [
         1
       ]
     },
     "diet": {
-      "text": "Thorny desert shrubs, dry grasses, twigs and salty plants—plus up to 100 litres of water in one go.",
+      "text": "Thorny shrubs, dry grass and salty plants, and up to 100 litres of water in one go.",
       "source": [
         1
       ]
@@ -104,18 +105,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Camelus_bactrianus",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,15 +141,20 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "154aaade653fa047/120c644dd78dda7d"
   },
   "notes": [
-    "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
+    "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List.",
+    "TO VERIFY before the final (2026-11-21 recheck): the status is the domestic Bactrian camel's (NE); the wild Camelus ferus is CR"
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",

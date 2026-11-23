@@ -13,12 +13,12 @@
       "white": "#FAFAF9",
       "eye": "#171717"
     },
-    "background": "#ECCFA9",
+    "background": "#F2CD9D",
     "background_name": "dry-grass gold",
     "background_oklch": [
-      0.87,
-      0.06,
-      75
+      0.869,
+      0.075,
+      74.4
     ],
     "accent": null,
     "why": "Sun-baked savanna grass, warm against the elephant's grey skin.",
@@ -105,18 +105,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-walking.jpg",
-      "author": "Hobbyfotowiki",
-      "licence": "CC0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:African_bush_elephant_(Loxodonta_africana),_Masai_Mara.jpg",
-      "centre": [
-        0.45,
-        0.55
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -162,9 +151,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "74741ead4fb8a139/e44f23a04d7da688"
+    "preview_key": "076dfc95758c96a3/e2ce4274ee1cfb71"
   },
   "notes": [
     "Seeded 2026-11-16 (owner: 'create another 5 animals'); facts from ADW, the IUCN assessment and cited papers; photos approved by the owner as a batch."

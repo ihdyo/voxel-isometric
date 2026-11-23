@@ -11,7 +11,7 @@
 | `000015 · European Hedgehog · Rig.glb` | the same rig and actions as glTF binary (Y up, one animation per action) |
 | `rig.json` | the rig's stamp: plan, bones, actions, the still and motion hashes |
 
-- Build: **current**, built 2026-11-21T16:56:20
-- Animation rig: **current**, walker plan, 7 bones, rigged 2026-11-21T16:56:24
+- Build: **current**, built 2026-11-21T19:47:29
+- Animation rig: **current**, walker plan, 7 bones, rigged 2026-11-22T08:58:19
 - Model: the pose moves the lowest point to z = -0.21: the engine sets the animal back on the ground; posed size 18.1 x 11.0 x 11.2 voxels (L x W x H), 1067 voxels, colours eye, face, feet, nose, spines, tips, parts body, head, leg_fl, leg_fr, leg_hl, leg_hr; turned head, leg_fl, leg_fr, leg_hl, leg_hr
 - Standards 2.3, rig `iso_top`, geometry `mob`, Blender 5.3.0

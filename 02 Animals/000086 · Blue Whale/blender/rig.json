@@ -1,0 +1,42 @@
+{
+ "code": "000086",
+ "rigged": "2026-11-22T10:28:03",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T09:47:46",
+ "motion_hash": "f160a8a26878184f",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "swimmer",
+ "bones": 8,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "swim": 32
+ },
+ "blend": "000086 \u00b7 Blue Whale \u00b7 Rig.blend",
+ "glb": "000086 \u00b7 Blue Whale \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 7.2099480250026975,
+  "box_size": [
+   5.046963617501888,
+   4.088695913553238
+  ]
+ },
+ "vertices": 3060,
+ "groups": [
+  "body",
+  "flipper_l",
+  "flipper_r",
+  "flukes",
+  "head",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

@@ -2,7 +2,7 @@
   "code": "000035",
   "common": "Meerkat",
   "scientific": "Suricata suricatta",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,12 +13,12 @@
       "white": "#FAFAF9",
       "eye": "#171717"
     },
-    "background": "#ECCFA9",
+    "background": "#F8CAA1",
     "background_name": "soft sand",
     "background_oklch": [
       0.87,
-      0.06,
-      75.4
+      0.075,
+      63.8
     ],
     "accent": null,
     "why": "A warm Kalahari apricot-peach pastel that evokes red desert sands and complements the sandy-tan banded coat.",
@@ -60,7 +60,7 @@
       },
       {
         "label": "Weight",
-        "value": "0.6–0.97 kg",
+        "value": "0.6–1 kg",
         "source": [
           1
         ]
@@ -95,7 +95,7 @@
     },
     "facts": [
       {
-        "text": "While the mob digs for insects, one sentry stands upright on its tail and calls distinct alarms for eagles versus jackals.",
+        "text": "While the mob digs, one sentry stands up and calls. It has different alarms for eagles and jackals!",
         "source": [
           3
         ]
@@ -106,18 +106,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Fir0002",
-      "licence": "CC BY-SA 3.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Meerkat_feb_09.jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -163,25 +152,29 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "2357d1652b89c742/f1c89cedab4b1b45"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 026-035); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "biped_upright",
+    "plan": "sitter",
     "actions": [
       "pose",
       "idle",
-      "lookout",
-      "scurry"
+      "hop",
+      "sniff"
     ],
-    "status": "proposed 2026-11-20, not approved yet"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {

@@ -11,7 +11,7 @@
 | `000017 · Gray Wolf · Rig.glb` | the same rig and actions as glTF binary (Y up, one animation per action) |
 | `rig.json` | the rig's stamp: plan, bones, actions, the still and motion hashes |
 
-- Build: **current**, built 2026-11-21T16:56:33
-- Animation rig: **current**, walker plan, 16 bones, rigged 2026-11-21T16:56:38
+- Build: **current**, built 2026-11-21T19:48:03
+- Animation rig: **current**, walker plan, 16 bones, rigged 2026-11-22T08:59:52
 - Model: the pose moves the lowest point to z = -0.12: the engine sets the animal back on the ground; posed size 37.3 x 13.0 x 22.8 voxels (L x W x H), 2891 voxels, colours back, fur, light, nose, parts body, ear_l, ear_r, head, leg_fl, leg_fr, leg_hl, leg_hr, shin_fl, shin_fr, shin_hl, shin_hr, snout, tail, tail_tip; turned ear_l, ear_r, head, leg_fl, leg_fr, leg_hl, leg_hr, shin_fl, shin_hl, tail, tail_tip
 - Standards 2.3, rig `iso_top`, geometry `mob`, Blender 5.3.0

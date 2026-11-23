@@ -2,7 +2,7 @@
   "code": "000036",
   "common": "Binturong",
   "scientific": "Arctictis binturong",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "white": "#FAFAF9",
       "eye": "#BB4D00"
     },
-    "background": "#B5E1C4",
+    "background": "#ADE4C0",
     "background_name": "soft leaf green",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.871,
+      0.075,
       156.1
     ],
     "accent": null,
@@ -81,7 +81,7 @@
       }
     ],
     "habitat": {
-      "text": "Dense primary and secondary tropical rainforests across mainland Southeast Asia, Sumatra, Java, Borneo and Palawan.",
+      "text": "Dense tropical rainforests across mainland Southeast Asia, Sumatra, Java, Borneo and Palawan.",
       "source": [
         1,
         2
@@ -101,23 +101,12 @@
         ]
       },
       {
-        "text": "It is one of only two carnivores—alongside the kinkajou—with a truly prehensile tail strong enough to support its full weight.",
+        "text": "One of only two meat-eaters with a gripping tail strong enough to hold its whole weight.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Greg Hume",
-      "licence": "CC BY 3.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Binturong_in_Overton_Park_Zoo_01.jpg",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -163,23 +152,26 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "ec939e6eeeded4c3/35940f2645aa1ff4"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 036-050); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "quadruped",
+    "plan": "walker",
     "actions": [
       "pose",
       "idle",
-      "walk",
-      "climb"
+      "walk"
     ],
     "status": "proposed 2026-11-20, not approved yet"
   },

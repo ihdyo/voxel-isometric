@@ -4,7 +4,7 @@
 
 ## Palette (must match `animal.json → look.palette`; the first key is the main colour)
 
-| Key | Colour (hex colour or #hex) | Where |
+| Key | Colour (#RRGGBB) | Where |
 |---|---|---|
 | `coat` | `#FFD230` | slender body, head, long legs, ears and tail |
 | `spot` | `#171717` | solid round spots across body, legs and tail rings |
@@ -13,37 +13,45 @@
 | `white` | `#FAFAF9` | the white of each eye and tail tip |
 | `eye` | `#E17100` | amber pupils |
 
-Background (not modelled): `#E0D5A8` (soft straw).
+Background (not modelled): `#D6C890` (soft straw).
 
 ## Size and pose
 
-- Size: 46 × 14 × 24 voxels posed (L × W × H); longest side 46, budget 42–50 (target 46) from the real size 2.1 m (nose to tail tip, about 2.1 m (body length 1.1–1.5 m plus 0.6–0.8 m tail per ADW)).
+- Size: 38 × 10 × 25 voxels posed (L × W × H); longest side 38, budget 32–44 (target 38) from the real size 2.1 m (nose to tail tip, about 2.1 m (body length 1.1–1.5 m plus 0.6–0.8 m tail per ADW)).
 - Pose: see Personality, pose and expression. Head towards +X, feet on z = 0 in the rest pose, left flank at −Y; modelled symmetric, mirrored, then posed at the joints.
-- Parts: shin_fl, shin_fr, shin_hl, shin_hr, leg_fl, leg_fr, leg_hl, leg_hr, body, tail, head, ear_l, ear_r.
+- Parts: body, leg_hl, shin_hl, leg_fl, shin_fl, head, muzzle, ear_l, tail, tail_tip, leg_hr, shin_hr, leg_fr, shin_fr, ear_r.
 
 ## Personality, pose and expression
 
 - Personality: alert and aerodynamic, built for pure speed.
-- Pose: a long, athletic stride with deep chest, slender waist, long tail streaming behind and head lifted toward the horizon.
-- Expression: focused amber eyes framed by bold black tear streaks.
+- Pose: a long, athletic stride on slender legs with knees, the deep chest a step lower than the narrow waist, the front left paw reaching far, the small head lifted a little and turned to the camera, the long ringed tail low and curling up to its white tip.
+- Expression: focused amber eyes with the pupils to the inside, brows slanting down to the middle, the black tear marks running from the eyes down to the mouth, painted flat.
+
+## Motion (every animal is rigged and animated; set in `animal.json → motion`)
+
+- Plan: walker; actions: `pose`, `idle`, `walk`.
+- Sections the rig drives (one bone each, named from `vf_standards.SECTION_STEMS`): leg_hl, shin_hl, leg_fl, shin_fl, head, muzzle, ear_l, tail, tail_tip, leg_hr, shin_hr, leg_fr, shin_fr, ear_r.
+- Done when `vf.py preview` (or `vf.py rig`) reports rig check PASS and the loops look right.
 
 ## Proportions (inclusive voxel ranges of each part in the rest pose, as built)
 
 | Part | x | y | z | Pose |
 |---|---|---|---|---|
-| shin_fl | 19 to 21 | -4 to -2 | 0 to 5 | turned ry +18°; on leg_fl |
-| shin_fr | 19 to 21 | 2 to 4 | 0 to 5 | on leg_fr |
-| shin_hl | 2 to 4 | -4 to -2 | 0 to 5 | turned ry -14°; on leg_hl |
-| shin_hr | 2 to 4 | 2 to 4 | 0 to 5 | on leg_hr |
-| leg_fl | 19 to 21 | -4 to -2 | 6 to 11 | turned ry -16°; on body |
-| leg_fr | 19 to 21 | 2 to 4 | 6 to 11 | turned ry +8°; on body |
-| leg_hl | 2 to 4 | -4 to -2 | 6 to 11 | turned ry +12°; on body |
-| leg_hr | 2 to 4 | 2 to 4 | 6 to 11 | on body |
-| body | 1 to 23 | -4 to 4 | 11 to 18 |  |
-| tail | -14 to 0 | -1 to 1 | 14 to 16 | turned ry +8°, rz -6°; on body |
-| head | 22 to 29 | -4 to 4 | 16 to 23 | turned rx +3°, ry +2°, rz -8°; on body |
-| ear_l | 23 to 24 | -4 to -3 | 24 to 25 | on head |
-| ear_r | 23 to 24 | 3 to 4 | 24 to 25 | on head |
+| body | 0 to 17 | -4 to 4 | 10 to 18 |  |
+| leg_hl | 1 to 3 | -4 to -2 | 6 to 10 | turned ry +18°; on body |
+| shin_hl | 1 to 3 | -4 to -2 | 0 to 5 | turned ry -12°; on leg_hl |
+| leg_fl | 13 to 15 | -4 to -2 | 6 to 9 | turned ry -22°; on body |
+| shin_fl | 13 to 15 | -4 to -2 | 0 to 5 | turned ry +30°; on leg_fl |
+| head | 17 to 22 | -4 to 4 | 15 to 21 | turned rx +3°, ry -4°, rz -14°; on body |
+| muzzle | 22 to 24 | -2 to 2 | 15 to 17 | on head |
+| ear_l | 18 to 19 | -4 to -3 | 21 to 23 | turned rx +8°, ry +2°; on head |
+| tail | -7 to 0 | -1 to 1 | 14 to 15 | turned ry -18°, rz +10°; on body |
+| tail_tip | -13 to -7 | -1 to 1 | 14 to 15 | turned ry +30°, rz +8°; on tail |
+| leg_hr | 1 to 3 | 2 to 4 | 6 to 10 | turned ry -16°; on body |
+| shin_hr | 1 to 3 | 2 to 4 | 0 to 5 | on leg_hr |
+| leg_fr | 13 to 15 | 2 to 4 | 6 to 9 | turned ry +14°; on body |
+| shin_fr | 13 to 15 | 2 to 4 | 0 to 5 | on leg_fr |
+| ear_r | 18 to 19 | 3 to 4 | 21 to 23 | turned rx -10°, ry -4°; on head |
 
 ## Recognisable features (in order of importance)
 

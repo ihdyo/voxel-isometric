@@ -4,7 +4,7 @@
 
 ## Palette (must match `animal.json → look.palette`; the first key is the main colour)
 
-| Key | Colour (hex colour or #hex) | Where |
+| Key | Colour (#RRGGBB) | Where |
 |---|---|---|
 | `scales` | `#00C950` | primary body / main colour |
 | `crest` | `#BBF451` | crest |
@@ -13,19 +13,38 @@
 | `claw` | `#44403B` | claw |
 | `eye` | `#171717` | eye |
 
-Background (not modelled): `#B0E1CA` (soft mint).
+Background (not modelled): `#A6E4C7` (soft mint).
 
 ## Size and pose
 
-- Size: longest side budget 48–56 voxels (target 56) calibrated from the real size 1.8 m (total length 1.5–2.0 m including the long banded whip-like tail).
+- Size: 38 × 15 × 13 voxels posed (L × W × H); longest side 38, budget 30–40 (target 35) from the real size 1.8 m (total length 1.5–2.0 m including the long banded whip-like tail).
 - Pose: see Personality, pose and expression. Head towards +X, base/feet on z = 0 in the rest pose, left flank at −Y; modelled symmetric, mirrored, then posed at the joints.
-- Rig plan: `walker` (pose, idle, walk, nod).
+- Rig plan: `walker` (pose, idle, walk).
 
 ## Personality, pose and expression
 
 - Personality: sun-loving and serene, a treetop herbivore.
-- Pose: basking alertly with head held high, dorsal spines bristling, and banded tail sweeping behind.
-- Expression: bright alert eyes with a calm, prehistoric profile.
+- Pose: basking alertly with the head held high and turned to the camera, the comb of dorsal spines bristling along the back, the big dewlap hanging under the chin, the front left foot forward, the long dark-banded whip tail sweeping behind.
+- Expression: bright alert eyes with a pale glint, the round cheek scale, a calm prehistoric smile, painted flat.
+
+## Motion (every animal is rigged and animated; set in `animal.json → motion`)
+
+- Plan: walker; actions: `pose`, `idle`, `walk`.
+- Sections the rig drives (one bone each, named from `vf_standards.SECTION_STEMS`): leg_hl, leg_fl, head, tail, tail_tip, leg_hr, leg_fr.
+- Done when `vf.py preview` (or `vf.py rig`) reports rig check PASS and the loops look right.
+
+## Proportions (inclusive voxel ranges of each part in the rest pose, as built)
+
+| Part | x | y | z | Pose |
+|---|---|---|---|---|
+| body | 0 to 13 | -4 to 4 | 4 to 11 |  |
+| leg_hl | 1 to 4 | -6 to -4 | 0 to 4 | turned ry +12°; on body |
+| leg_fl | 10 to 13 | -6 to -4 | 0 to 4 | turned ry -16°; on body |
+| head | 13 to 18 | -3 to 3 | 1 to 11 | turned rx +3°, ry -10°, rz -14°; on body |
+| tail | -9 to 0 | -2 to 2 | 4 to 8 | turned ry -4°, rz +14°; on body |
+| tail_tip | -19 to -9 | -1 to 1 | 4 to 5 | turned ry -4°, rz +18°; on tail |
+| leg_hr | 1 to 4 | 4 to 6 | 0 to 4 | turned ry -10°; on body |
+| leg_fr | 10 to 13 | 4 to 6 | 0 to 4 | turned ry +10°; on body |
 
 ## Recognisable features (in order of importance)
 
@@ -37,12 +56,12 @@ Background (not modelled): `#B0E1CA` (soft mint).
 
 ## Colour map
 
-- `scales`: `green-500`
-- `crest`: `lime-300`
-- `dewlap`: `emerald-400`
-- `stripe`: `neutral-700`
-- `claw`: `stone-700`
-- `eye`: `neutral-900`
+- `scales`: `#00C950`
+- `crest`: `#BBF451`
+- `dewlap`: `#00D492`
+- `stripe`: `#404040`
+- `claw`: `#44403B`
+- `eye`: `#171717`
 
 ## Photos used
 

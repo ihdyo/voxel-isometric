@@ -13,12 +13,12 @@
       "eye": "#FFB900",
       "pupil": "#0A0A0A"
     },
-    "background": "#BAE0BE",
+    "background": "#B4E3B9",
     "background_name": "jungle green",
     "background_oklch": [
       0.87,
-      0.06,
-      148
+      0.075,
+      147.9
     ],
     "accent": null,
     "why": "Jungle green, the complement of the tiger's orange and black.",
@@ -105,18 +105,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-bandhavgarh.jpg",
-      "author": "Bernard Gagnon",
-      "licence": "CC BY 4.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Bandhavgarh_National_Park_02.jpg",
-      "centre": [
-        0.42,
-        0.42
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -161,9 +150,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "314e41cf73d92f3e/7c1ea3df55b4a141"
+    "preview_key": "fd42cc3b490f5855/ab8f5f58bac8cc32"
   },
   "notes": [
     "Seeded 2026-11-16 (owner: 'create another 5 animals'); facts from ADW, the IUCN assessment and cited papers; photos approved by the owner as a batch."

@@ -2,7 +2,7 @@
   "code": "000057",
   "common": "Platypus",
   "scientific": "Ornithorhynchus anatinus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "white": "#FAFAF9",
       "eye": "#171717"
     },
-    "background": "#A9E2D6",
+    "background": "#9DE5D6",
     "background_name": "soft mint",
     "background_oklch": [
       0.87,
-      0.06,
+      0.075,
       180.4
     ],
     "accent": null,
@@ -74,7 +74,7 @@
       },
       {
         "label": "Dive time",
-        "value": "Up to 2 mins",
+        "value": "to 2 min",
         "source": [
           1
         ]
@@ -87,7 +87,7 @@
       ]
     },
     "diet": {
-      "text": "Freshwater shrimp, insect larvae, worms and crayfish detected underwater with its electroreceptive bill.",
+      "text": "Shrimp, insect larvae, worms and crayfish, found underwater with its electric-sensing bill.",
       "source": [
         1
       ]
@@ -105,18 +105,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Ornithorhynchus_anatinus",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -152,15 +141,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "d94a138864d6c031/20d59da3f4cbb9ce"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "swimmer",

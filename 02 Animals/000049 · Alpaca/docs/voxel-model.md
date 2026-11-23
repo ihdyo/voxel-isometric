@@ -4,7 +4,7 @@
 
 ## Palette (must match `animal.json → look.palette`; the first key is the main colour)
 
-| Key | Colour (hex colour or #hex) | Where |
+| Key | Colour (#RRGGBB) | Where |
 |---|---|---|
 | `fleece` | `#FAFAF9` | plush, cloud-like wool covering body, neck, legs and topknot |
 | `shade` | `#FEF3C6` | warm cream shading under belly and neck |
@@ -13,34 +13,45 @@
 | `white` | `#FAFAF9` | eye sclera highlight |
 | `eye` | `#1C1917` | large round dark gentle eyes |
 
-Background (not modelled): `#F1C5E0` (soft orchid).
+Background (not modelled): `#F7C1E3` (soft orchid).
 
 ## Size and pose
 
-- Size: 30 × 14 × 30 voxels posed (L × W × H); longest side 30, budget 26–34 (target 30) from the real size 1.45 m (standing height at head about 1.4–1.5 m (body 1.2–1.5 m plus 15–20 cm tail per ADW)).
+- Size: 24 × 13 × 35 voxels posed (L × W × H); longest side 35, budget 27–37 (target 32) from the real size 1.45 m (standing height at head about 1.4–1.5 m (body 1.2–1.5 m plus 15–20 cm tail per ADW)).
 - Pose: see Personality, pose and expression. Head towards +X, feet on z = 0 in the rest pose, left flank at −Y; modelled symmetric, mirrored, then posed at the joints.
-- Parts: leg_fl, leg_fr, leg_hl, leg_hr, body, neck, tail, head, ear_l, ear_r.
+- Parts: body, leg_hl, shin_hl, leg_fl, shin_fl, neck, head, muzzle, ear_l, tail, leg_hr, shin_hr, leg_fr, shin_fr, ear_r.
 
 ## Personality, pose and expression
 
 - Personality: sweet-natured and fluffy, bouncing gently across Andean meadows.
-- Pose: a light, fluffy-coated stride, thick woolly neck and cloud-like body, short straight spear-shaped ears and topknot puff turned toward the camera.
-- Expression: big soulful dark eyes peeking out from a fluffy wool crown and soft beige muzzle.
+- Pose: a light, bouncy step on fluffy legs with knees, the front left foot forward, the cloud-like body and the thick woolly neck, the head turned to the camera with its topknot puff, the short spear ears up, the fluffy stub tail up.
+- Expression: big soulful dark eyes with a white glint peeking out of the wool, a sweet little smile under the dark nose on the beige muzzle, painted flat.
+
+## Motion (every animal is rigged and animated; set in `animal.json → motion`)
+
+- Plan: walker; actions: `pose`, `idle`, `walk`, `hop`.
+- Sections the rig drives (one bone each, named from `vf_standards.SECTION_STEMS`): leg_hl, shin_hl, leg_fl, shin_fl, neck, head, muzzle, ear_l, tail, leg_hr, shin_hr, leg_fr, shin_fr, ear_r.
+- Done when `vf.py preview` (or `vf.py rig`) reports rig check PASS and the loops look right.
 
 ## Proportions (inclusive voxel ranges of each part in the rest pose, as built)
 
 | Part | x | y | z | Pose |
 |---|---|---|---|---|
-| leg_fl | 12 to 14 | -4 to -2 | 0 to 8 | turned ry -10°; on body |
-| leg_fr | 12 to 14 | 2 to 4 | 0 to 8 | turned ry +5°; on body |
-| leg_hl | 2 to 4 | -4 to -2 | 0 to 8 | turned ry +8°; on body |
-| leg_hr | 2 to 4 | 2 to 4 | 0 to 8 | on body |
-| body | 1 to 16 | -5 to 5 | 8 to 16 |  |
-| neck | 11 to 16 | -3 to 3 | 16 to 24 | on body |
-| tail | -1 to 0 | -1 to 1 | 12 to 15 | turned rx -12°; on body |
-| head | 12 to 19 | -3 to 3 | 23 to 28 | turned rx +3°, ry +2°, rz -10°; on neck |
-| ear_l | 13 to 15 | -3 to -2 | 28 to 30 | on head |
-| ear_r | 13 to 15 | 2 to 3 | 28 to 30 | on head |
+| body | 0 to 13 | -6 to 6 | 9 to 18 |  |
+| leg_hl | 1 to 4 | -6 to -3 | 5 to 8 | turned ry +12°; on body |
+| shin_hl | 1 to 4 | -6 to -3 | 0 to 4 | turned ry -8°; on leg_hl |
+| leg_fl | 9 to 12 | -6 to -3 | 5 to 8 | turned ry -16°; on body |
+| shin_fl | 9 to 12 | -6 to -3 | 0 to 4 | turned ry +22°; on leg_fl |
+| neck | 10 to 15 | -4 to 4 | 17 to 25 | turned ry -4°; on body |
+| head | 12 to 18 | -4 to 4 | 24 to 32 | turned rx +3°, ry +4°, rz -14°; on neck |
+| muzzle | 18 to 21 | -2 to 2 | 24 to 26 | on head |
+| ear_l | 14 to 15 | -4 to -3 | 29 to 33 | turned rx +8°; on head |
+| tail | -2 to 0 | -1 to 1 | 15 to 17 | turned ry +24°; on body |
+| leg_hr | 1 to 4 | 3 to 6 | 5 to 8 | turned ry -12°; on body |
+| shin_hr | 1 to 4 | 3 to 6 | 0 to 4 | on leg_hr |
+| leg_fr | 9 to 12 | 3 to 6 | 5 to 8 | turned ry +10°; on body |
+| shin_fr | 9 to 12 | 3 to 6 | 0 to 4 | on leg_fr |
+| ear_r | 14 to 15 | 3 to 4 | 29 to 33 | turned rx -14°, ry +4°; on head |
 
 ## Recognisable features (in order of importance)
 

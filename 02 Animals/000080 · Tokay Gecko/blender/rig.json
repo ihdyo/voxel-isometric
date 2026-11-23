@@ -1,0 +1,43 @@
+{
+ "code": "000080",
+ "rigged": "2026-11-22T10:23:16",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T09:44:12",
+ "motion_hash": "a90df9ad450e0462",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "sprawler",
+ "bones": 9,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48
+ },
+ "blend": "000080 \u00b7 Tokay Gecko \u00b7 Rig.blend",
+ "glb": "000080 \u00b7 Tokay Gecko \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 2.623907607442779,
+  "box_size": [
+   1.8367353252099452,
+   1.2033201344311237
+  ]
+ },
+ "vertices": 596,
+ "groups": [
+  "body",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

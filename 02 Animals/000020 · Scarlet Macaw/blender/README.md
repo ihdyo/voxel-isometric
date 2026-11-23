@@ -11,7 +11,7 @@
 | `000020 · Scarlet Macaw · Rig.glb` | the same rig and actions as glTF binary (Y up, one animation per action) |
 | `rig.json` | the rig's stamp: plan, bones, actions, the still and motion hashes |
 
-- Build: **current**, built 2026-11-21T16:56:54
-- Animation rig: **current**, bird plan, 10 bones, rigged 2026-11-21T16:56:58
+- Build: **current**, built 2026-11-21T19:48:48
+- Animation rig: **current**, bird plan, 10 bones, rigged 2026-11-22T09:01:17
 - Model: posed size 26.0 x 18.3 x 23.7 voxels (L x W x H), 1477 voxels, colours bill, blue, dark, eye, face, red, yellow, parts beak, body, head, leg_l, leg_r, tail, tail_tip, wing_l, wing_r; turned beak, head, tail, tail_tip, wing_l, wing_r
 - Standards 2.3, rig `iso_top`, geometry `mob`, Blender 5.3.0

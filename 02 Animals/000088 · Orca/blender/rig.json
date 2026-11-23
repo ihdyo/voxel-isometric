@@ -1,0 +1,42 @@
+{
+ "code": "000088",
+ "rigged": "2026-11-22T10:31:06",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T09:49:19",
+ "motion_hash": "f160a8a26878184f",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "swimmer",
+ "bones": 8,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "swim": 32
+ },
+ "blend": "000088 \u00b7 Orca \u00b7 Rig.blend",
+ "glb": "000088 \u00b7 Orca \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 6.530479746303357,
+  "box_size": [
+   4.571335822412349,
+   3.808471977710724
+  ]
+ },
+ "vertices": 2930,
+ "groups": [
+  "body",
+  "flipper_l",
+  "flipper_r",
+  "flukes",
+  "head",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

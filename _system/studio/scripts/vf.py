@@ -6,8 +6,8 @@
   list                        every animal with its status
   new "<Common name>" ["<Scientific name>"]
                               next six-digit code, folder from 02 Animals/_Template, status Research
-  check <code> [--strict]     everything the files can prove: animal.json, sources behind every fact, photo licence and
-                              log, palette and background rules, the voxel brief, the voxel model, type fits, exports
+  check <code> [--strict]     everything the files can prove: animal.json, sources behind every fact, reference
+                              photo log, palette and background rules, the voxel brief, the voxel model, type fits, exports
   build <code>                model.py -> the editable .blend (+ blender/build.json); only when missing or stale
   preview <code> [--stills]   LOW: builds if needed, renders all six compositions from the .blend into
                               _system/cache/preview/<code>/ with a contact sheet, then rigs, checks and animates the
@@ -17,7 +17,7 @@
   final <code> [--force]      ULTRA from the approved .blend into export/ (Phase 4); resumes, skips finished images
   render-all LOW|ULTRA [--stills]
                               every built animal (LOW, then every rig and loop) or every approved one (ULTRA): what
-                              render.bat runs
+                              voxel.bat runs
   info <code> [--profile LOW|ULTRA]
                               re-lays the cards of the three information artworks on their cached plates
   overview <code>             rewrites overview.md from animal.json and the files
@@ -26,7 +26,7 @@
   registry                    rebuilds the registry's Animals sheet (the animal information) from every animal.json
   stock <code> [--only ILL-1x1,ILL-16x9]
                               the stock JPEG in export/, upload CSVs in 05 Publish/Stock/ (illustrations only by
-                              default: the information artworks carry a third-party photo), the Gumroad zip (all six)
+                              default), the Gumroad zip (all six)
   log <code|Image ID> <platform> <action> [--link URL] [--note "..."]
                               records an upload event in the platform's workbook (Publish Log) + markdown, like Nilant's log
   selftest [--ultra] [--ratios 1x1] [--compare]
@@ -69,8 +69,8 @@ def out(*a):
 # ---- the selftest creature (placeholder copy at the longest lengths the layouts allow) ------------------------------
 SELFTEST = {
     "code": "00-000", "common": "Test Creature", "scientific": "Testus voxelis", "status": "Preview",
-    "look": {"palette": {"fur": "#FF8904", "belly": "#FFF7ED", "dark": "#292524"}, "background": "#ACDCF5",
-             "background_name": "sky blue", "background_oklch": [0.87, 0.06, 230.0], "accent": None},
+    "look": {"palette": {"fur": "#FF8904", "belly": "#FFF7ED", "dark": "#292524"}, "background": "#A1DEFC",
+             "background_name": "sky blue", "background_oklch": [0.87, 0.075, 230.0], "accent": None},
     "info": {
         "kicker": "Placeholder · Engine test",
         "conservation": {"status": "Least Concern", "code": "LC", "source": [1]},
@@ -84,7 +84,6 @@ SELFTEST = {
                  "source": [1]},
         "facts": [{"text": ("Placeholder fun fact at the longest length allowed. It only proves that the card holds "
                             "the type."), "source": [1]}],
-        "photo": None,
     },
     "sources": [{"id": 1, "title": "Engine selftest (no real data)", "url": "", "accessed": TODAY}],
 }
@@ -244,14 +243,6 @@ def check_animal(folder, animal, strict=False):
         for p in photos:
             if p not in reft:
                 (E if strict else W).append(f"photo {p} is not logged (author, licence, URL) in docs/references.md")
-        ph = info.get("photo") or {}
-        if not ph.get("file"):
-            (E if strict else W).append("info.photo.file: no photograph chosen for the information artwork")
-        elif not os.path.exists(os.path.join(folder, ph["file"])):
-            E.append(f"info.photo.file {ph['file']} does not exist")
-        elif not any((ph.get("licence") or "").startswith(ok) for ok in ST.INFO_STYLE["photo_licences"]):
-            E.append(f"info.photo.licence '{ph.get('licence')}' cannot go on a sold image "
-                     f"(allowed: {', '.join(ST.INFO_STYLE['photo_licences'])})")
     # the cards fit every layout
     try:
         import infographic as IG
@@ -265,7 +256,7 @@ def check_animal(folder, animal, strict=False):
                 Image.new("RGB", (w // 4, h // 4), "white").save(p)
             rep = IG.compose(p, None, animal, r, measure_only=True, strict=False, folder=folder)
             for e in rep["errors"]:
-                (W if ("no photo" in e and not strict) else E).append(f"information {r}: {e}")
+                E.append(f"information {r}: {e}")
     except Exception as ex:
         E.append(f"information artwork: {ex}")
     # exports
@@ -362,13 +353,13 @@ def build_state(folder, animal):
 
 def readme_text(animal):
     return (f"{ST.COLLECTION} · {animal['code']} · {animal['common']} ({animal['scientific']})\n\n"
-            "Built from blender/model.py by `python _system/studio/scripts/vf.py build <code>` (render.bat option 1).\n"
+            "Built from blender/model.py by `python _system/studio/scripts/vf.py build <code>` (voxel.bat, B).\n"
             "Do not edit this file by hand: change model.py or animal.json and build again.\n\n"
             "Scenes: ILL 1x1, ILL 9x16, ILL 16x9 (illustrations), INF 1x1, INF 9x16, INF 16x9 (plates for the\n"
             "information artworks). They share the collections Animal (one object per part), Stage (the ground) and\n"
             "Lights (key and rim suns). Each scene has its own framed orthographic camera and the ULTRA settings.\n"
             "A plain F12 render here shows the grey shadow-pass ground; the finished images are two passes laid over\n"
-            "the exact background colour by vf.py / render.bat (see the skill voxel-animal-production).\n")
+            "the exact background colour by vf.py / voxel.bat (see the skill voxel-animal-production).\n")
 
 
 def do_build(folder, animal, force=False):
@@ -555,7 +546,7 @@ def final_plan(folder, animal, low=False, force=False, parts=None):
 def final(folder, animal, force=False, low=False, parts=None):
     """The ULTRA renders of the export package (PROPOSED 2026-11-17, blender/vf_export.py): the two masters (dynamic
     and regular blocky, 4096 square, the animal in the centre safe square) into export/, their cut-outs and the frames
-    of the looped animation into the cache. Rendering only: scripts/package.py builds the rest offline (render.bat, P).
+    of the looped animation into the cache. Rendering only: scripts/package.py builds the rest offline (voxel.bat, P).
     Renders what is missing or older than the rig; low=True renders the same set at LOW into the cache (layouts).
     `parts` (a subset of FINAL_PARTS: "dyn", "block", "loop"; default all) renders only those: the render menu's choice."""
     import package as PK
@@ -664,7 +655,7 @@ def cmd_final(a):
         out("  ERROR", e)
     dest = os.path.join(VL.CACHE, "export-low", a.code) if low else os.path.join(folder, "export")
     out(f"{a.code}: renders {'complete' if not E else 'with problems'} -> {VL.rel(dest)}; "
-        f"then vf.py package {a.code}{' --low' if low else ''} (or render.bat, P)")
+        f"then vf.py package {a.code}{' --low' if low else ''} (or voxel.bat, P)")
     return 1 if E else 0
 
 
@@ -732,7 +723,7 @@ def _package_with_steps(folder, animal):
 
 
 def cmd_package_pending(a):
-    """The offline package of every animal that is rendered and not packaged yet (render.bat's P), with progress."""
+    """The offline package of every animal that is rendered and not packaged yet (voxel.bat's P), with progress."""
     force = getattr(a, "force", False)
     only = getattr(a, "code", None)
     plan, skipped = [], []
@@ -769,7 +760,7 @@ def cmd_package_pending(a):
 
 
 def cmd_package_all(a):
-    """Every animal with its renders: package it, then the stock files and the registry rows (render.bat, P)."""
+    """Every animal with its renders: package it, then the stock files and the registry rows (voxel.bat, P)."""
     import package as PK
     done, skipped = [], []
     for d in VL.animal_dirs():
@@ -982,11 +973,11 @@ def signature(animal, actions):
     return rest[0] if rest else "idle"
 
 
-def motion_lineup(target, cell=216, cols=5):
+def motion_lineup(target, cell=216, cols=5, dirs=None):
     """Every rigged animal's signature loop in one GIF grid (each cell loops on its own length)."""
     from PIL import Image, ImageDraw, ImageFont
     cells = []
-    for d in VL.animal_dirs():
+    for d in dirs or VL.animal_dirs():
         an = VL.load(d)
         rj = os.path.join(d, "blender", "rig.json")
         if not os.path.exists(rj):
@@ -1028,8 +1019,72 @@ def motion_lineup(target, cell=216, cols=5):
     return target
 
 
-LINEUP_GIF = os.path.join(VL.ANIMALS, "Voxel Fauna · Twenty-five examples · motion (LOW preview).gif")
-CHECK_LINEUP = os.path.join(VL.ANIMALS, "Voxel Fauna · Twenty-five examples · rig check (T-pose).jpg")
+PREVIEW_DIR = os.path.join(VL.ANIMALS, "_preview")       # the lineups, one set per 25 animals (owner 2026-11-21)
+BATCH = 25
+
+
+def batches():
+    """[(label "000001-000025", [folders])] in groups of 25 by code."""
+    groups = {}
+    for d in VL.animal_dirs():
+        n = int(os.path.basename(d)[:VL.CODE_DIGITS])
+        groups.setdefault((n - 1) // BATCH, []).append(d)
+    return [(f"{k * BATCH + 1:0{VL.CODE_DIGITS}d}-{(k + 1) * BATCH:0{VL.CODE_DIGITS}d}", v) for k, v in sorted(groups.items())]
+
+
+def lineup_path(label, what):
+    os.makedirs(PREVIEW_DIR, exist_ok=True)
+    return os.path.join(PREVIEW_DIR, f"Voxel Fauna · {label} · {what}")
+
+
+def image_lineup(target, items, cell=(400, 400), cols=5):
+    """A sheet of (label, image path) cells; missing images are left blank."""
+    from PIL import Image, ImageDraw, ImageFont
+    head = 36
+    rows = (len(items) + cols - 1) // cols
+    sheet = Image.new("RGB", (cols * cell[0], rows * (cell[1] + head)), "white")
+    dr = ImageDraw.Draw(sheet)
+    font = ImageFont.truetype(os.path.join(VL.FONTS, "Poppins-SemiBold.ttf"), 18)
+    for k, (label, src) in enumerate(items):
+        x, y = (k % cols) * cell[0], (k // cols) * (cell[1] + head)
+        dr.text((x + 8, y + 8), label, font=font, fill="black")
+        if src and os.path.exists(src):
+            sheet.paste(Image.open(src).convert("RGB").resize((cell[0] - 6, cell[1] - 4), Image.LANCZOS), (x + 3, y + head))
+    sheet.save(target, quality=88)
+    return target
+
+
+def write_lineups(only=None):
+    """Per batch of 25 in 02 Animals/_preview: the rig check (sections by bone, T-pose), the motion GIF, the LOW
+    illustrations (ILL 1x1), and the card fronts and backs (LOW, English). `only` = a batch label."""
+    done = []
+    for label, dirs in batches():
+        if only and label != only:
+            continue
+        rigged = [d for d in dirs if os.path.exists(os.path.join(d, "blender", "rig.json"))]
+        if not rigged:
+            continue
+        try:
+            done.append(check_lineup(lineup_path(label, "rig check (T-pose).jpg"), dirs=rigged))
+            done.append(motion_lineup(lineup_path(label, "motion (LOW preview).gif"), dirs=rigged))
+        except SystemExit as e:
+            out(f"  {label}: {e}")
+        anims = [VL.load(d) for d in dirs]
+        done.append(image_lineup(lineup_path(label, "illustrations (LOW preview).jpg"),
+                                 [(f"{a['code']} {a['common']}", os.path.join(VL.CACHE, "preview", a["code"],
+                                                                                f"VF-{a['code']}-ILL-1x1.png")) for a in anims]))
+        for side in ("front", "back"):
+            done.append(image_lineup(lineup_path(label, f"card {side}s (LOW).jpg"),
+                                     [(f"{a['code']} {a['common']}",
+                                       os.path.join(VL.CACHE, "export-low", a["code"], f"VF-{a['code']}-CARD-EN.{side}.jpg"))
+                                      for a in anims], cell=(360, 510)))
+    return done
+
+
+def cmd_lineups(a):
+    for p in write_lineups(a.batch):
+        out(f"-> {VL.rel(p)}")
+    return 0
 
 
 def check_dir(code):
@@ -1092,11 +1147,11 @@ def check_sheet(animal, chk):
     return target
 
 
-def check_lineup(target, cell=360, cols=5):
+def check_lineup(target, cell=360, cols=5, dirs=None):
     """Every rigged animal's T-pose with its bones, PASS or FAIL, in one sheet."""
     from PIL import Image, ImageDraw, ImageFont
     cells = []
-    for d in VL.animal_dirs():
+    for d in dirs or VL.animal_dirs():
         an = VL.load(d)
         rj = os.path.join(d, "blender", "rig.json")
         cd = check_dir(an["code"])
@@ -1144,7 +1199,8 @@ def cmd_rig_check(a):
         if not chk.get("ok"):
             bad.append(an["code"])
     if not a.code:
-        out(f"-> {VL.rel(check_lineup(CHECK_LINEUP))}")
+        for p in write_lineups():
+            out(f"-> {VL.rel(p)}")
     out(f"rig-check: {len(bad)} failing" + (f" ({', '.join(bad)})" if bad else ""))
     return 1 if bad else 0
 
@@ -1178,9 +1234,10 @@ def cmd_rig_all(a):
         list(ex.map(one, todo))
     for e in errors:
         out("  ERROR", e)
-    out(f"-> {VL.rel(check_lineup(CHECK_LINEUP))}")
+    for p in write_lineups():
+        out(f"-> {VL.rel(p)}")
     if not a.no_preview and not errors:
-        out(f"-> {VL.rel(motion_lineup(LINEUP_GIF))}")
+        pass                                       # the motion lineups are written with the others
     out(f"rig-all: {len(todo) - len(errors)} rigged, {len(errors)} failed")
     return 1 if errors else 0
 
@@ -1237,7 +1294,6 @@ def write_overview(folder, animal):
     state, why = build_state(folder, animal) if os.path.exists(model) else ("missing", ["no model.py"])
     info = animal.get("info", {})
     look = animal.get("look", {})
-    ph = info.get("photo") or {}
 
     def box(ok):
         return "x" if ok else " "
@@ -1254,8 +1310,8 @@ def write_overview(folder, animal):
         f"- [{box(bool(ap.get('preview')))}] Phase 3 · LOW preview approved by the owner"
         + (f" ({ap['preview']})" if ap.get("preview") else "")
         + (f" · sheet `{VL.rel(preview_sheet)}`" if os.path.exists(preview_sheet) else ""),
-        f"- [{box(n_ex == len(items))}] Phase 4 · Export package: {n_ex} of {len(items)} (render.bat renders the "
-        "masters and the loop; render.bat, P builds the GIF, the cards and the stock JPEG)",
+        f"- [{box(n_ex == len(items))}] Phase 4 · Export package: {n_ex} of {len(items)} (voxel.bat renders the "
+        "masters and the loop; voxel.bat, P builds the GIF, the cards and the stock JPEG)",
         f"- [{box(animal['status'] in ('Registered', 'Approved'))}] Phase 5 · Registered in `05 Publish/Voxel Fauna · Registry.xlsx`",
         f"- [{box(bool(ap.get('final')))}] Phase 6 · Approved by the owner" + (f" ({ap['final']})" if ap.get("final") else ""), "",
         "## At a glance", "",
@@ -1277,13 +1333,12 @@ def write_overview(folder, animal):
               f"- Background: `{look.get('background')}`" + (f" ({look['background_name']})" if look.get("background_name") else "")
               + (f": {look['why']}" if look.get("why") else ""),
               "- Palette: " + ", ".join(f"{k} `{v}`" for k, v in (look.get("palette") or {}).items()),
-              f"- Photo on the information artwork: `{ph.get('file', '-')}` ({ph.get('author', '?')}, {ph.get('licence', '?')})",
               "", "## Files", "", "| Path | What |", "|---|---|",
-              "| `animal.json` | source of truth: names, look, the card copy and its sources, the photo, stock metadata, approvals |",
+              "| `animal.json` | source of truth: names, look, the card copy and its sources, stock metadata, approvals |",
               "| `docs/animal-info.md` | the full biological documentation, every statement sourced |",
               "| `docs/voxel-model.md` | the voxel brief: palette, proportions, parts, features (attach it with `key-prompt.md` to write `model.py`) |",
               "| `docs/references.md` | every source and every photograph with author and licence |",
-              "| `assets/photos/` | genuine photographs: modelling references and the information artwork's photo |",
+              "| `assets/photos/` | genuine photographs: modelling references (never on the artwork) |",
               "| `blender/model.py` | the voxel model (source of truth for the .blend) |",
               f"| `blender/{os.path.basename(blend)}` | the editable Blender project, built from model.py |",
               "| `blender/build.json`, `blender/README.md` | the build stamp and its summary |",
@@ -1294,7 +1349,7 @@ def write_overview(folder, animal):
 
 
 def write_render_readme():
-    """_system/studio/render/README.md: every animal at a glance (as Nilant's footage library README)."""
+    """_for human_/STATUS.md: every animal at a glance (as Nilant's footage library README)."""
     rows = []
     n_final = 0
     for d in VL.animal_dirs():
@@ -1313,12 +1368,12 @@ def write_render_readme():
         rows.append(f"| {an['code']} | {an['common']} | {state} | {low}/6 | {ap.get('preview') or '-'} | {ult}/{n_items} | "
                     f"{ap.get('final') or '-'} |")
     lines = ["# Voxel Fauna · render status", "",
-             "> Written by `render.bat` (and `vf.py render-all`). Double-click `render.bat` to build, preview and render.", "",
+             "> Written by `voxel.bat` (and `vf.py render-all`). Double-click `_for human_/voxel.bat` to build, preview and render.", "",
              f"- {len(rows)} animals · {n_final} with the whole export package · checked {datetime.datetime.now():%Y-%m-%d %H:%M}", "",
              "| Code | Animal | .blend | LOW | Preview approved | Export | Final approved |", "|---|---|---|---|---|---|---|"]
     lines += rows
-    os.makedirs(os.path.join(VL.STUDIO, "render"), exist_ok=True)
-    open(os.path.join(VL.STUDIO, "render", "README.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
+    os.makedirs(VL.HUMAN, exist_ok=True)
+    open(os.path.join(VL.HUMAN, "STATUS.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
 
 def cmd_overview(a):
@@ -1547,7 +1602,6 @@ def standards_md():
         f"padding {ST.INFO_STYLE['pad']}u, white tiles and cards, fun fact on the background's ramp at {ST.INFO_STYLE['fact_shade']}; "
         f"headings {', '.join(ST.INFO_STYLE['headings'].values())} |",
         "| Copy limits | " + ", ".join(f"{k} {v}" for k, v in ST.INFO_LIMITS.items()) + " |",
-        f"| Photo licences | {', '.join(ST.INFO_STYLE['photo_licences'])} (credited on the artwork) |",
         f"| Image ID | `{ST.IMAGE_ID}` (e.g. `{VL.image_id('000001', 'ILL', '1x1')}`) |",
     ]
     return "\n".join(lines)
@@ -1715,6 +1769,8 @@ def main():
     p = sub.add_parser("rig-check")
     p.add_argument("code", nargs="?")
     sub.add_parser("registry")
+    p = sub.add_parser("lineups")
+    p.add_argument("--batch", help="one batch label, e.g. 000026-000050")
     sub.add_parser("verify")
     p = sub.add_parser("lock")
     p.add_argument("reason")

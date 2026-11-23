@@ -2,23 +2,23 @@
   "code": "000039",
   "common": "Western Gorilla",
   "scientific": "Gorilla gorilla",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
-      "coat": "#171717",
-      "silver": "#D6D3D1",
-      "skin": "#292524",
-      "chest": "#44403B",
+      "coat": "#535761",
+      "silver": "#D1D5DB",
+      "skin": "#1E2025",
+      "chest": "#33363D",
       "white": "#FAFAF9",
       "eye": "#7B3306"
     },
-    "background": "#B0E1CA",
+    "background": "#A6E4C7",
     "background_name": "soft mint",
     "background_oklch": [
-      0.87,
-      0.06,
-      164.3
+      0.869,
+      0.075,
+      164.7
     ],
     "accent": null,
     "why": "A rich Congo-basin forest emerald green that frames the charcoal-black coat and silverback saddle.",
@@ -88,7 +88,7 @@
       ]
     },
     "diet": {
-      "text": "Leaves, stems, shoots, pith, wild fruits, bamboo and termites—consuming up to 18 kg of vegetation daily.",
+      "text": "Leaves, stems, shoots, fruit and termites. An adult munches up to 18 kg of greens a day!",
       "source": [
         1
       ]
@@ -106,18 +106,7 @@
           3
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Charles J. Sharp",
-      "licence": "CC BY 4.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Western_lowland_gorilla_(Gorilla_gorilla_gorilla)_male_2.jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -163,23 +152,27 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "384e9cb6eee4eb54/f9c063c2e2c092cb"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 036-050); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "ape_knuckle",
+    "plan": "walker",
     "actions": [
       "pose",
       "idle",
       "walk",
-      "chest_beat"
+      "shake"
     ],
     "status": "proposed 2026-11-20, not approved yet"
   },

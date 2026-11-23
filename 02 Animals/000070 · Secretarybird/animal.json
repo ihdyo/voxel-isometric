@@ -2,7 +2,7 @@
   "code": "000070",
   "common": "Secretarybird",
   "scientific": "Sagittarius serpentarius",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,12 +12,12 @@
       "crest": "#292524",
       "leg": "#FFCCD3"
     },
-    "background": "#E0D5A8",
+    "background": "#D6C890",
     "background_name": "soft straw",
     "background_oklch": [
-      0.87,
-      0.06,
-      95.5
+      0.83,
+      0.075,
+      95.9
     ],
     "accent": null,
     "why": "A warm golden-savanna amber that echoes the tall African grass it patrols on its stilt-like legs.",
@@ -72,8 +72,8 @@
         ]
       },
       {
-        "label": "Kick force",
-        "value": "5× body weight",
+        "label": "Kick",
+        "value": "5× weight",
         "source": [
           1
         ]
@@ -86,36 +86,25 @@
       ]
     },
     "diet": {
-      "text": "Snakes (including cobras and puff adders), locusts, lizards, rodents and frogs stomped with lethal kicks.",
+      "text": "Snakes (even cobras), locusts, lizards, rodents and frogs, stamped on with fast kicks.",
       "source": [
         1
       ]
     },
     "facts": [
       {
-        "text": "Instead of diving from the air, it hunts on foot—delivering kicks with 5 times its body weight in just 15 milliseconds!",
+        "text": "It hunts on foot, kicking with five times its body weight in just 15 milliseconds!",
         "source": [
           1
         ]
       },
       {
-        "text": "Its name likely comes from its crest of long black quill feathers, resembling 19th-century clerks with quill pens tucked behind their ears.",
+        "text": "Its name may come from its crest of quill-like feathers, like old clerks' pens behind the ear.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Sagittarius_serpentarius",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,15 +140,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "78b83fc12679697e/4c0a6d0c5b367a37"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",
@@ -172,7 +165,7 @@
   },
   "i18n": {
     "id": {
-      "common": "Burung Sekretaris (Secretarybird)",
+      "common": "Burung Sekretaris",
       "kicker": "Burung · Keluarga burung sekretaris",
       "stats": [
         {

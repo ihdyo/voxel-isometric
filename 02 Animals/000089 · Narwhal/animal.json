@@ -2,7 +2,7 @@
   "code": "000089",
   "common": "Narwhal",
   "scientific": "Monodon monoceros",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,12 +12,12 @@
       "tusk": "#FEF3C6",
       "eye": "#171717"
     },
-    "background": "#A6E0E7",
+    "background": "#98E3EC",
     "background_name": "soft aqua",
     "background_oklch": [
-      0.87,
-      0.06,
-      205.6
+      0.869,
+      0.075,
+      205.4
     ],
     "accent": null,
     "why": "A glacial Arctic cyan-aqua that mirrors icy fjords while highlighting the ivory spiral tusk.",
@@ -30,7 +30,7 @@
     }
   },
   "info": {
-    "kicker": "Mammal · Monodontid whale family",
+    "kicker": "Mammal · Narwhal family",
     "classification": {
       "kingdom": "Animalia",
       "phylum": "Chordata",
@@ -73,7 +73,7 @@
       },
       {
         "label": "Pregnancy",
-        "value": "14–15 months",
+        "value": "14–15 mo",
         "source": [
           1
         ]
@@ -93,7 +93,7 @@
     },
     "facts": [
       {
-        "text": "Its famous spiral 'horn' is actually an elongated upper-left canine tooth packed with up to 10 million nerve endings.",
+        "text": "Its spiral 'horn' is really a long upper tooth with up to 10 million nerve endings.",
         "source": [
           1
         ]
@@ -104,18 +104,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -152,25 +141,28 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "d92d851721708653/df0b142f23e68f7a"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
     "plan": "swimmer",
     "actions": [
       "pose",
       "idle",
-      "swim",
-      "dive"
+      "swim"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "2026-11-21: model written; rigged and looped at LOW"
   },
   "i18n": {
     "id": {

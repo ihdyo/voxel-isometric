@@ -2,7 +2,7 @@
   "code": "000096",
   "common": "Common Octopus",
   "scientific": "Octopus vulgaris",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,12 +12,12 @@
       "iris": "#FFD230",
       "eye": "#171717"
     },
-    "background": "#DFCAF3",
+    "background": "#E2C7FB",
     "background_name": "soft lilac",
     "background_oklch": [
-      0.87,
-      0.06,
-      307.7
+      0.869,
+      0.076,
+      308.2
     ],
     "accent": null,
     "why": "A soft twilight lavender-purple that complements the warm coral-terracotta skin and pale suction cups.",
@@ -80,7 +80,7 @@
       }
     ],
     "habitat": {
-      "text": "Coastal rocky reefs, seagrass beds, and sandy seafloors across temperate and tropical oceans worldwide.",
+      "text": "Rocky reefs, seagrass beds and sandy seafloors in warm and mild oceans worldwide.",
       "source": [
         1
       ]
@@ -99,23 +99,12 @@
         ]
       },
       {
-        "text": "Can match both the color and bumpy texture of surrounding rocks in less than a second using chromatophores and papillae.",
+        "text": "It can match the colour and bumpy texture of a rock in under a second.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -152,25 +141,28 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "fed2e098d788816d/850e2969eb8f6005"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
     "plan": "walker",
     "actions": [
       "pose",
       "idle",
-      "crawl",
-      "wave"
+      "walk"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {

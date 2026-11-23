@@ -8,8 +8,8 @@
 
 - [x] Phase 1 · Research: `docs/animal-info.md`, `docs/references.md`, 2 photo(s) in `assets/photos/`
 - [x] Phase 2 · Modelling: `docs/voxel-model.md`, `blender/model.py`, .blend **current**
-- [x] Phase 3 · LOW preview approved by the owner (2026-11-17) · sheet `_system/cache/preview/000002/000002 · preview sheet.png`
-- [x] Phase 4 · Export package: 5 of 5 (render.bat renders the masters and the loop; render.bat, P builds the GIF, the cards and the stock JPEG)
+- [x] Phase 3 · LOW preview approved by the owner (2026-11-22) · sheet `_system/cache/preview/000002/000002 · preview sheet.png`
+- [x] Phase 4 · Export package: 5 of 5 (voxel.bat renders the masters and the loop; voxel.bat, P builds the GIF, the cards and the stock JPEG)
 - [x] Phase 5 · Registered in `05 Publish/Voxel Fauna · Registry.xlsx`
 - [ ] Phase 6 · Approved by the owner
 
@@ -37,19 +37,18 @@
 
 ## Look
 
-- Background: `#C4DEB6` (bamboo green): The green of the bamboo it eats all day; black and white pop on it.
+- Background: `#C0E0AE` (bamboo green): The green of the bamboo it eats all day; black and white pop on it.
 - Palette: white `#FAFAF9`, black `#171717`
-- Photo on the information artwork: `assets/photos/01-sitting.jpg` (Jeff Kubina, Public domain)
 
 ## Files
 
 | Path | What |
 |---|---|
-| `animal.json` | source of truth: names, look, the card copy and its sources, the photo, stock metadata, approvals |
+| `animal.json` | source of truth: names, look, the card copy and its sources, stock metadata, approvals |
 | `docs/animal-info.md` | the full biological documentation, every statement sourced |
 | `docs/voxel-model.md` | the voxel brief: palette, proportions, parts, features (attach it with `key-prompt.md` to write `model.py`) |
 | `docs/references.md` | every source and every photograph with author and licence |
-| `assets/photos/` | genuine photographs: modelling references and the information artwork's photo |
+| `assets/photos/` | genuine photographs: modelling references (never on the artwork) |
 | `blender/model.py` | the voxel model (source of truth for the .blend) |
 | `blender/000002 · Giant Panda.blend` | the editable Blender project, built from model.py |
 | `blender/build.json`, `blender/README.md` | the build stamp and its summary |

@@ -2,7 +2,7 @@
   "code": "000071",
   "common": "Shoebill",
   "scientific": "Balaeniceps rex",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,11 +12,11 @@
       "iris": "#FFDF20",
       "eye": "#171717"
     },
-    "background": "#B7D8FB",
+    "background": "#B5D8FE",
     "background_name": "soft periwinkle",
     "background_oklch": [
       0.87,
-      0.06,
+      0.065,
       250.0
     ],
     "accent": null,
@@ -72,8 +72,8 @@
         ]
       },
       {
-        "label": "Bill length",
-        "value": "Up to 24 cm",
+        "label": "Bill",
+        "value": "to 24 cm",
         "source": [
           1
         ]
@@ -93,29 +93,18 @@
     },
     "facts": [
       {
-        "text": "It stands completely motionless like a prehistoric statue for hours, then lunges forward to snap up lungfish with its 24-cm clog bill.",
+        "text": "It stands still as a statue for hours, then lunges to snap up a lungfish with its huge bill.",
         "source": [
           1
         ]
       },
       {
-        "text": "Instead of singing, it greets its mate with rapid-fire bill-clattering that echoes across the swamp like a machine gun.",
+        "text": "Instead of singing, it greets its mate by clattering its bill like a machine gun.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Balaeniceps_rex",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,15 +140,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "cd99a158e7661f1d/7703af5ecc67de09"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",
@@ -168,7 +161,7 @@
       "idle",
       "walk"
     ],
-    "status": "planned"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {

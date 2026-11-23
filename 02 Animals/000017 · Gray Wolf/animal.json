@@ -15,8 +15,8 @@
     "background_name": "twilight indigo",
     "background_oklch": [
       0.87,
-      0.06,
-      275
+      0.061,
+      274.8
     ],
     "accent": null,
     "why": "Twilight, the wolf's hour to howl.",
@@ -103,18 +103,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-front.jpg",
-      "author": "Gary Kramer",
-      "licence": "Public domain",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Front_view_of_a_resting_Canis_lupus_ssp.jpg",
-      "centre": [
-        0.5,
-        0.4
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,9 +140,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "2efcba9411cbb0d6/02fd0ad5419f09ee"
+    "preview_key": "8e476d7192f66b93/6621cf91fb807a30"
   },
   "notes": [
     "Seeded 2026-11-16 (owner: 'create another 10 animals', chose the mixed set incl. game mobs); facts from ADW, the IUCN assessment and cited papers; photos approved by the owner as a batch."

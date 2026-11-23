@@ -2,7 +2,7 @@
   "code": "000047",
   "common": "Okapi",
   "scientific": "Okapia johnstoni",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "horn": "#44403B",
       "eye": "#1C1917"
     },
-    "background": "#B5E1C4",
+    "background": "#ADE4C0",
     "background_name": "soft leaf green",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.871,
+      0.075,
       156.1
     ],
     "accent": null,
@@ -74,28 +74,28 @@
       },
       {
         "label": "Pregnancy",
-        "value": "14–15 months",
+        "value": "14–15 mo",
         "source": [
           1
         ]
       }
     ],
     "habitat": {
-      "text": "Dense lowland tropical rainforests—especially the Ituri Forest—in the northeastern Democratic Republic of the Congo.",
+      "text": "Dense lowland rainforest, above all the Ituri Forest, in the north-east of DR Congo.",
       "source": [
         1,
         2
       ]
     },
     "diet": {
-      "text": "Tree leaves, buds, shoots, ferns, fruits and fungi stripped with its long dark-blue prehensile tongue.",
+      "text": "Leaves, buds, shoots, ferns, fruit and fungi, stripped with its long dark-blue tongue.",
       "source": [
         1
       ]
     },
     "facts": [
       {
-        "text": "Despite its zebra-striped legs, the okapi is the giraffe's only living relative and shares its long blue tongue and skin-covered ossicones.",
+        "text": "Stripy legs, but no zebra: it's the giraffe's only living relative, with a long blue tongue too.",
         "source": [
           1
         ]
@@ -106,18 +106,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Mathias Appel",
-      "licence": "CC0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Okapi_(31144247561).jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -162,15 +151,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "54c584bc85725e62/116b18c1dcbbf950"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 036-050); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",
@@ -178,7 +171,7 @@
       "pose",
       "idle",
       "walk",
-      "browse"
+      "reach"
     ],
     "status": "proposed 2026-11-20, not approved yet"
   },
@@ -207,7 +200,7 @@
       "habitat": "Hutan hujan tropis lebat—terutama Hutan Ituri—di bagian timur laut Republik Demokratik Kongo.",
       "diet": "Dedaunan pohon, kuncup, tunas, pakis, buah, dan jamur yang diraih dengan lidah biru gelapnya yang panjang.",
       "facts": [
-        "Meski kakinya belang seperti zebra, okapi adalah satu-satunya kerabat jerapah yang masih hidup dan sama-sama memiliki lidah biru panjang serta tanduk ossicone.",
+        "Kakinya belang, tapi bukan zebra: okapi kerabat jerapah satu-satunya yang masih hidup, lidahnya juga biru panjang.",
         "Lidahnya dapat menjulur hingga 45 cm—cukup panjang untuk menjilat kelopak mata dan membersihkan telinganya sendiri."
       ],
       "note": "Bahasa Indonesia, translated from info (the same facts and sources)"

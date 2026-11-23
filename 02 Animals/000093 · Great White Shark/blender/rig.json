@@ -1,0 +1,45 @@
+{
+ "code": "000093",
+ "rigged": "2026-11-22T09:53:51",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T02:36:32",
+ "motion_hash": "d6397fc2c65f6a12",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "swimmer",
+ "bones": 10,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "swim": 32,
+  "yawn": 48
+ },
+ "blend": "000093 \u00b7 Great White Shark \u00b7 Rig.blend",
+ "glb": "000093 \u00b7 Great White Shark \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 6.339880086684648,
+  "box_size": [
+   4.437916060679253,
+   3.6378505018074065
+  ]
+ },
+ "vertices": 3336,
+ "groups": [
+  "body",
+  "flipper_l",
+  "flipper_r",
+  "flukes",
+  "head",
+  "jaw",
+  "snout",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

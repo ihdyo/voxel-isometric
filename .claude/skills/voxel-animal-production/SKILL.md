@@ -1,6 +1,6 @@
 ---
 name: voxel-animal-production
-description: The single source of truth for producing Voxel Fauna animals - isometric voxel animal illustrations made in Blender code for Gumroad, Adobe Stock and other stock sites. Covers the visual standards (true-isometric orthographic camera, large voxels, vivid solid hex colours under Khronos PBR Neutral, one flat background per species at the collection's one chroma, composited shadow), the modelling standards (the voxel brief docs/voxel-model.md, key-prompt.md, the voxel grid in model.py), building and rendering (.blend from model.py, render.bat, ULTRA and LOW profiles adapted from Nilant), the LOW review compositions, the export package (two master renders, the stock image, the loop GIF, the A5 card in English and Indonesian), the Duolingo-style card system with a real photograph, research and sources, the registry and publish log, stock packaging, and the two owner approvals per animal. Use before creating, modelling, rendering, documenting or registering any animal, when asked to start the next animal, change the look, write card copy, render a preview or final, or prepare uploads.
+description: The single source of truth for producing Voxel Fauna animals - isometric voxel animal illustrations made in Blender code for Gumroad, Adobe Stock and other stock sites. Covers the visual standards (true-isometric orthographic camera, large voxels, vivid solid hex colours under Khronos PBR Neutral, one flat background per species at the collection's one chroma, composited shadow), the modelling standards (the voxel brief docs/voxel-model.md, key-prompt.md, the voxel grid in model.py), building and rendering (.blend from model.py, voxel.bat, ULTRA and LOW profiles adapted from Nilant), the LOW review compositions, the export package (two master renders, the stock image, the loop GIF, the A5 card in English and Indonesian), the Duolingo-style card system (no photograph), research and sources, the registry and publish log, stock packaging, and the two owner approvals per animal. Use before creating, modelling, rendering, documenting or registering any animal, when asked to start the next animal, change the look, write card copy, render a preview or final, or prepare uploads.
 ---
 
 # Voxel Fauna · voxel animal production
@@ -75,17 +75,21 @@ and 16:9) remain the review sheets. It reuses Nilant's directory conventions and
 - **Background** (owner, 2026-11-21: "change all the background colors to break from the color palette. make it
   dynamic but have same saturation for all. then make the background color show the suitable color for the animal,
   like maybe the habitat, the color from color theory"): one flat colour per species, OKLCH (lightness 0.87, chroma
-  **0.06 for every animal**, its own hue): the hue from the animal's habitat (bamboo green, sea-ice blue, savanna
-  gold) or the complement of its coat (forest-mist teal behind the rusty fox), written in `look.background` (hex),
-  `look.background_oklch` and `look.background_name` (used in stock titles), with the reason in `look.why`. The
+  **0.075 for every animal**, its own hue; owner, 2026-11-21: "the background saturation is too low. slightly increase
+  the saturation so the saturation equals to the level of around 200 of the tailwind color" — the Tailwind-200 shades'
+  level, 0.06 → 0.075, every background re-written in place, hue and lightness kept): the hue from the animal's
+  habitat (bamboo green, sea-ice blue, savanna gold) or the complement of its coat (forest-mist teal behind the rusty
+  fox), written in `look.background` (hex), `look.background_oklch` and `look.background_name` (used in stock titles),
+  with the reason in `look.why`. The
   lightness moves (0.74–0.88) only where the coat needs it to stand out by ΔE 20 (a fixed chroma cannot reach the old
-  30 against a mid-grey coat). It renders exactly. Nothing else in the frame.
+  30 against a mid-grey coat). Deep blues and reds cannot hold 0.075 in sRGB at this lightness and clamp to the gamut
+  maximum (`vf_color.gamut_max`). It renders exactly. Nothing else in the frame.
 - **Light and shadow:** rig `iso_top` (owner-approved): a warm key 55° high from the camera's front-left, a cool rim
   from behind without its own shadow; one soft shadow composited on the background.
 - **Composition:** the whole animal visible, never cropped or stretched, centred with balanced space; each ratio
   framed on its own (`FRAMING`). Information artworks keep the animal in its zone and set the cards around it.
 - **No brand in any export** (owner, 2026-11-15): no logo, watermark, signature or URL. The brand goes on the Gumroad
-  cover and listing only. A photo credit line is not a brand and is required for CC BY photos.
+  cover and listing only.
 
 ## 2. Modelling standards
 - Each animal has a **voxel brief**, `docs/voxel-model.md`: the palette table (must equal `animal.json → look.palette`;
@@ -120,16 +124,32 @@ and 16:9) remain the review sheets. It reuses Nilant's directory conventions and
   head goes high on the front of the body or it hides the front legs (koala); a long body can be two sections, upper
   and lower, turning at the waist, with the head straight on the shoulders (polar bear); a hippo's muzzle is wider
   than its skull and the open jaw hinges under it.
+- Lessons from rebuilding 000026–000100 (owner, 2026-11-22: "the 26-100 animal is generated with gemini ... the
+  model is not matching my requirements completely"): a draft that is many small boxes (one per run of a colour), has
+  no `g.mirror()`, names a tail `tail_1`/`tail_2` (the rig only moves `tail` and `tail_tip`) or legs `leg_l` on a
+  four-legged animal does not meet the standard: rewrite it from the brief as a few big sections. Thin legs and a
+  small head read as a different collection; keep the head as wide as the body and the legs 3 × 3 or thicker. Spots
+  are clean regular shapes (open 3 × 3 rosettes, 2 × 2 spots, stripes), never scattered single voxels; a dark top on
+  a body reads as a hole (macaque); dark marks low on the sides of a head read as extra eyes (meerkat ears, octopus
+  rings). The names for apes, walking birds, snakes, whales and fish, spread wings, octopuses, beetles and lizards are
+  in `key-prompt.md` ("Other body plans").
+- The design logic of 000001–000025, measured (owner, 2026-11-22: "the gemini design model is slightly different with
+  my 1-25 design logic ... for some animal, the shape i see is still deformed a bit"): the head sits straight on the
+  front of the body at the body's height and is big: on carnivores, rodents and primates as wide as the body or wider,
+  on heavy animals (hippo, polar bear, rhinos, tapir) nearly as wide as the body; only hoofed animals (goat, zebra,
+  giraffe, okapi, llama, camel, deer) have long heads narrower than the body. Legs are 3 × 3 or thicker. A body in two
+  sections has a smaller upper part (polar bear, hyena, kangaroo). Birds stand upright like the toucan: a tall body,
+  a head as big as the body is wide. A dark top on a section reads as a hole (macaque, camel humps).
 - Scene organisation (built by the engine): collections `Animal`, `Stage` (the ground), `Lights` (key and rim suns);
   six scenes `ILL 1x1` … `INF 16x9` linking them, each with its own orthographic camera `CAM · <scene>` and the ULTRA
   settings; a `README` text block. `blender/build.json` stamps the build (model, look and standards hashes).
 
 ## 3. Build and render (two profiles, one scene)
-- **Build:** `vf.py build <code>` (or `render.bat` → 1) turns `model.py` into `blender/<code> · <Name>.blend`. A
+- **Build:** `vf.py build <code>` (or `voxel.bat` → B) turns `model.py` into `blender/<code> · <Name>.blend`. A
   `.blend` is **stale** when `model.py`, the palette/background or the build standards changed since; stale files are
   rebuilt before any render.
 - **Render from the built .blend:** `vf.py preview <code>` (LOW) and `vf.py final <code>` (ULTRA, needs the preview
-  approval and refuses if the model or look changed after it) open the `.blend` and render. **`render.bat`**
+  approval and refuses if the model or look changed after it) open the `.blend` and render. **`voxel.bat`**
   (`_system/studio/render/`, ported from Nilant's) renders every built animal offline: `2` LOW previews of all, `3`
   ULTRA finals of every approved animal; it skips finished images, so Ctrl+C is a pause.
 - **ULTRA:** Nilant's ultra profile for one frame (EEVEE, full-resolution ray tracing with denoise, 4 shadow rays × 16
@@ -160,7 +180,7 @@ and 16:9) remain the review sheets. It reuses Nilant's directory conventions and
   weight; each bone bent in turn moves its own section and everything below it, and nothing else; renders of the
   T-pose and of every bone bent, sections coloured by bone, bones in yellow on top, with the bone list →
   `_system/cache/preview/<code>/anim/VF-<code>-RIG-check.png` and the sheet of all
-  `02 Animals/Voxel Fauna · Twenty-five examples · rig check (T-pose).jpg`. A FAIL names the bone, and `verify`
+  `02 Animals/_preview/Voxel Fauna · <batch> · rig check (T-pose).jpg` (one per 25 animals, `vf.py lineups`). A FAIL names the bone, and `verify`
   fails until it passes.
 - **Motion library** (`_system/studio/blender/vf_rig.py`): every action is the still plus offsets, so a loop starts
   and ends on the approved look; walking legs replace their still angles. Each frame is grounded on its posed voxels
@@ -177,6 +197,15 @@ and 16:9) remain the review sheets. It reuses Nilant's directory conventions and
   motion.options`: `walk_jaw` (the hippo walks with a yawn, the jaw opening 30° and closing once a loop),
   `howl_lift` (how far the howl throws the head back: 34° for the standing wolf). The trunk lives (`_trunk`: a curl
   and a sway rolling down the chain); a bird's feet point and paddle in a hop or a flap.
+- **2026-11-22 (owner), proposed, `vf_rig.py` changed and not relocked:** the **clapperboard** for L-shaped hind legs
+  (a thigh and a lower board at an angle: rabbit, frog, kangaroo, tarsier, squirrel, poison frog, meerkat; found from
+  the geometry by `_clapper_axis`): the hop squeezes the hinge shut in the crouch, snaps it open at take-off, trails it
+  open in the air and claps it shut on landing; a walk opens it on the push and closes it on the swing. **Vertical
+  tails** (fish, sharks): `motion.options.tail_side: 1` makes the swim and the idle sweep the tail chain from side to
+  side, the body yawing. **Yawning:** the models built with a separate `jaw` (hippo, crocodile, great white shark,
+  walrus) have the `yawn` (the jaw opens wide and closes); a jaw split into twelve more models the same day was undone
+  on the owner's word ("undo the jaw edit. just add yawning to the crocs and any other separated jaw model"), so no
+  other model gets a jaw for this.
 - **Nested stacking** (2026-11-21, `STACK_LEVELS.nested`): a section hanging from another section is drawn 0.1 voxel
   over its parent (head 2.05, its muzzle and ears 2.15), so a child always wins where their faces
   meet (the tiger's flickering face).
@@ -200,10 +229,14 @@ and 16:9) remain the review sheets. It reuses Nilant's directory conventions and
   the animal's holdout, which lifts a light ring along the silhouette.
 - **Previews:** every action at 512 px, 12 fps, with the stills' two-pass shadow composite at LOW samples, into
   `_system/cache/preview/<code>/anim/VF-<code>-ANIM-<action>.gif`; `rig-all` also writes the lineup
-  `02 Animals/Voxel Fauna · Twenty-five examples · motion (LOW preview).gif`.
+  `02 Animals/_preview/Voxel Fauna · <batch> · motion (LOW preview).gif`.
+- **Lineups per 25 animals** (owner 2026-11-21: "every 25 animal should generate preview ... put them in 02
+  Animals/_preview"): `vf.py lineups [--batch 000026-000050]` writes, for each batch of 25 codes, the rig check
+  (sections coloured by bone, T-pose), the motion GIF, the LOW illustrations (ILL 1x1) and the card fronts and backs
+  (LOW, English) into `02 Animals/_preview/`; `rig`, `rig-all` and `rig-check` refresh them.
 - **On the owner's approval of the motion:** move `RIG` into `vf_standards.py`, add `vf_rig.py` to
   `vflib.LOCKED_FILES`, `vf.py lock`. Still to do (PLAN.md): expressions (blinks, mouth states), video exports (MP4
-  loops through render.bat), knees for the short-legged walkers.
+  loops through voxel.bat), knees for the short-legged walkers.
 
 ### The export package (APPROVED and locked 2026-11-17, standards v2.2 + the export package: the masters, the stock image, the loop and the card)
 Per animal, in `export/` (the IDs `VF-<code>-<item>`; numbers in `blender/vf_export.py → EXPORT`, locked with the file):
@@ -214,9 +247,9 @@ Per animal, in `export/` (the IDs `VF-<code>-<item>`; numbers in `blender/vf_exp
 | `STOCK.jpg` | the image for stock sites: the whole dynamic master (4096 square, 16.8 MP, no crop) as an sRGB JPEG with its title and keywords, beside the package in `export/` (owner 2026-11-17: no crop, no `stock/` folder); not in the Gumroad zip |
 | `LOOP.gif` | the looped dynamic animation: the signature action (motion.signature, else the first after idle), 1080 square, 24 fps |
 | `CARD-EN.pdf`, `CARD-ID.pdf` | the A5 card (148 × 210 mm, 3 mm bleed, 300 dpi, trim box set), one per language. Front, minimal and playful, no photograph for now: the animal's pastel, the name big with the scientific name and IUCN chip, the Nilant wordmark top right, the dynamic model (its body centred) with its own rendered shadow among a few small particles (the background's ramp tints 400-600, mixed shapes), four boxless stats with pixel icons, home and menu in two columns, the fun fact on a full-bleed band with a straight top edge. Back: the blocky master with "powered by" + the ihdyo mark + "ihdyo", small at the bottom, black on a light background and white on a dark one (the only place the brand appears) |
-- **One batch file:** `render.bat` → 3 renders (owner: "render.bat should be rendering only (2 image and 1
+- **One batch file:** `voxel.bat` → U renders (owner: "voxel.bat should be rendering only (2 image and 1
   motion)"): `vf.py final <code>` renders the two masters into `export/` and their cut-outs and the loop frames into
-  `_system/cache/plates/<code>/ULTRA/` (`blender/vf_export.py`, from the rig `.blend`). Then `render.bat` → P builds
+  `_system/cache/plates/<code>/ULTRA/` (`blender/vf_export.py`, from the rig `.blend`). Then `voxel.bat` → P builds
   the rest offline (`scripts/package.py`, `stock.py`): the GIF, both cards, the stock JPEG (the whole dynamic master)
   and its CSVs, the Gumroad zip and the registry rows (`vf.py package-pending [code]`). `export/` holds exactly the
   five package items plus `VF-<code>-STOCK.jpg`; nothing else is written there.
@@ -246,21 +279,20 @@ Standards version 2.3 · rig `iso_top` · geometry `mob` (generated from `vf_sta
 | Sky fill | #F1F5F9 × 0.5 |
 | Material | matte: roughness 0.86, specular 0.3, coat 0.0, coat_roughness 0.2, subsurface 0.0, subsurface_scale 0.06, subsurface_radius (0.8, 0.8, 0.8) (no texture) |
 | Shadow | composited: strength 0.65, dead zone 0.03, blur 0.004 of the short side (twice), pass ground grey 0.25 |
-| Background | one colour per animal: OKLCH lightness 0.87 (or 0.74–0.88 where the coat needs it), chroma 0.06 for every animal, the hue chosen per animal (habitat or complement), as a hex; card colours from the background's hue on the collection's ramp; ΔE ≥ 20 from the main colour as rendered |
+| Background | one colour per animal: OKLCH lightness 0.87 (or 0.74–0.88 where the coat needs it), chroma 0.075 for every animal, the hue chosen per animal (habitat or complement), as a hex; card colours from the background's hue on the collection's ramp; ΔE ≥ 20 from the main colour as rendered |
 | Shared render base | BLENDER_EEVEE; use_raytracing True, use_shadows True, use_fast_gi True, fast_gi_method GLOBAL_ILLUMINATION, fast_gi_quality 0.75, fast_gi_step_count 12, fast_gi_ray_count 3, fast_gi_thickness_near 0.3, fast_gi_bias 0.02, fast_gi_distance 0.0; motion blur False; bloom False |
 | ULTRA | scale 1.0; taa_render_samples 256, shadow_ray_count 4, shadow_step_count 16, shadow_resolution_scale 1.0, light_threshold 0.001, fast_gi_resolution 1; shadow pass samples 64; ray tracing resolution 1/1, denoise True |
 | LOW | scale 0.25; taa_render_samples 8, shadow_ray_count 1, shadow_step_count 2, shadow_resolution_scale 1.0, light_threshold 0.01, fast_gi_resolution 2; shadow pass samples 8; ray tracing resolution 1/4, denoise True |
 | Sizes (ULTRA) | 1x1 4096×4096, 9x16 2304×4096, 16x9 4096×2304 |
 | Sizes (LOW) | 1x1 1024×1024, 9x16 576×1024, 16x9 1024×576 |
-| Framing | ILL 1x1: zone (0.0, 0.0, 1.0, 1.0), fill 0.7; ILL 9x16: zone (0.0, 0.0, 1.0, 1.0), fill 0.82; ILL 16x9: zone (0.0, 0.0, 1.0, 1.0), fill 0.68; INF 1x1: zone (0.31, 0.32, 0.97, 0.71), fill 0.94; INF 9x16: zone (0.03, 0.215, 0.62, 0.475), fill 0.94; INF 16x9: zone (0.02, 0.08, 0.48, 0.95), fill 0.9 |
+| Framing | ILL 1x1: zone (0.0, 0.0, 1.0, 1.0), fill 0.7; ILL 9x16: zone (0.0, 0.0, 1.0, 1.0), fill 0.82; ILL 16x9: zone (0.0, 0.0, 1.0, 1.0), fill 0.68; INF 1x1: zone (0.31, 0.32, 0.97, 0.71), fill 0.94; INF 9x16: zone (0.03, 0.215, 0.97, 0.475), fill 0.94; INF 16x9: zone (0.02, 0.08, 0.48, 0.95), fill 0.9 |
 | Card system | radius 2.2u, lip 0.9u (background + 200), padding 2.0u, white tiles and cards, fun fact on the background's ramp at 700; headings Home turf, On the menu, Fun fact! |
 | Copy limits | common 22, scientific 34, kicker 30, stats 4, stat_label 12, stat_value 11, habitat 100, diet 95, fact 115, facts 2 |
-| Photo licences | Public domain, CC0, CC BY 2.0, CC BY 2.5, CC BY 3.0, CC BY 4.0 (credited on the artwork) |
 | Image ID | `VF-{code}-{kind}-{ratio}` (e.g. `VF-000001-ILL-1x1`) |
 <!-- standards:end -->
 
 ## 4. Production workflow (one animal, six phases, two approvals; every animal rigged and animated)
-All commands: `python _system/studio/scripts/vf.py …` from the project root (or `render.bat` for building and
+All commands: `python _system/studio/scripts/vf.py …` from the project root (or `voxel.bat` for building and
 rendering).
 
 1. **Research** — `vf.py new "<Common name>" "<Genus species>"`. Fill `docs/animal-info.md` from reliable sources
@@ -269,21 +301,21 @@ rendering).
    every statement numbered to `docs/references.md`; mark uncertain or general-knowledge statements as such. Photos:
    genuine, from Wikimedia Commons or agencies, licence **public domain, CC0 or CC BY only** (never BY-SA, NC, ND),
    at least two angles, logged with author, licence and page URL; downloads need the owner's OK of the batch.
-2. **Modelling** — choose `look.palette` (hex) and the background's hue (`vf_color.background(hue, 0.87, 0.06)`:
+2. **Modelling** — choose `look.palette` (hex) and the background's hue (`vf_color.background(hue, 0.87, 0.075)`:
    `look.background`, `background_oklch`, `background_name`, and `look.why`), write `docs/voxel-model.md`, then
    `model.py` (yourself, or by attaching `key-prompt.md` + `docs/voxel-model.md` to Claude Sonnet in a browser),
    set `animal.json → motion` (plan and actions, section 3), `vf.py check <code>` until clean.
 3. **Preview, rig and motion** — every animal goes all the way to rigged and animated (owner, 2026-11-17: "for
    future generation of animals, ensure it have everything until it rigged and animated"). `vf.py preview <code>`
-   (or `render.bat` → 2) renders the six stills → `_system/cache/preview/<code>/<code> · preview sheet.png`, then
+   (or `voxel.bat` → L) renders the six stills → `_system/cache/preview/<code>/<code> · preview sheet.png`, then
    rigs the animal, runs the rig check and renders a loop of every action → `.../anim/` (`--stills` skips the
    motion while iterating on the model). Judge with the checklist (section 8), fix, repeat; show the owner the
    stills and the loops; **on the owner's OK only** `vf.py approve <code> preview`. `vf.py verify` fails for any
    animal with a model that is not rigged, checked and animated.
-4. **Final** — `vf.py final <code>` (or `render.bat` → 3, on the RTX 3050) renders the two masters and the loop;
-   then `render.bat` → P (or `vf.py package <code>`) builds the stock image, the GIF and the two cards. Look at every
+4. **Final** — `vf.py final <code>` (or `voxel.bat` → U, on the RTX 3050) renders the two masters and the loop;
+   then `voxel.bat` → P (or `vf.py package <code>`) builds the stock image, the GIF and the two cards. Look at every
    item full size (the card PDFs at 100 %). Copy changes later need no render: edit `animal.json`, package again.
-5. **Documentation and registry** — `render.bat` → P writes the stock files, the Gumroad zip, the registry rows and
+5. **Documentation and registry** — `voxel.bat` → P writes the stock files, the Gumroad zip, the registry rows and
    the overview (or `vf.py stock`, `vf.py register`, `vf.py overview`).
 6. **Completion** — present the export package; **on the owner's OK only** `vf.py approve <code> final`. Upload with the
    publishing checklist and record every upload event with `vf.py log`.
@@ -293,12 +325,12 @@ rendering).
   darker lip and room to breathe (owner, 2026-11-16: "make it breathe"), a kicker pill, the name in Poppins
   ExtraBold, the scientific name in italics with an IUCN chip in the status colour, four stat tiles each led by a
   pixel-art icon badge (span, weight, heart, egg, bolt or star by the label), "Home turf", "On the menu" and a
-  full-colour "Fun fact!" card each led by an icon badge (house, apple, light bulb), the text centred in its card,
-  and the **real photograph** in a thick white frame pasted like a slightly tilted sticker, with its credit
-  (`Photo: <author> · <licence>`).
+  full-colour "Fun fact!" card each led by an icon badge (house, apple, light bulb), the text centred in its card.
+  **No photograph** (owner, 2026-11-21: "remove the photo of the real animal completely"): the header takes the photo's
+  place on 1:1 and 16:9, and the 9:16 animal takes its zone.
 - Content (`animal.json → info`): `kicker` (Class · family in plain English, e.g. "Mammal · Dog family"),
   `conservation` (IUCN code and status), 4 `stats` (label ≤ 12, value ≤ 11 characters), `habitat` (≤ 100), `diet`
-  (≤ 95), `facts` (2, ≤ 115; the first is printed), `photo` (file, author, licence, url, centre). Every item cites
+  (≤ 95), `facts` (2, ≤ 115; the first is printed). Every item cites
   source ids and must match `docs/animal-info.md`.
 - **Voice (Duolingo):** short, warm, playful, concrete. Lead with the surprising bit; one or two short sentences;
   everyday comparisons ("lighter than an apple"); second person when it helps; numbers with units; at most one
@@ -319,7 +351,7 @@ rendering).
 - **The registry lists the animals; the platforms have their own workbooks** (owner, 2026-11-21: "the registry excel
   should list the animal info. the platform target should listed in different excel files"):
   `05 Publish/Voxel Fauna · Registry.xlsx` (Read Me, Animals: one row per species with its names, classification,
-  IUCN status, size, stats, habitat, diet, facts, colours, photo credit, motion, status and approvals; `vf.py
+  IUCN status, size, stats, habitat, diet, facts, colours, motion, status and approvals; `vf.py
   registry` rebuilds it from every `animal.json`) and `05 Publish/Platforms/Voxel Fauna · <Platform>.xlsx` per
   platform (Adobe Stock, Shutterstock, Freepik, Dreamstime: the stock JPEG; Gumroad, Creative Market: the export
   package): Read Me (its rules), Items (one row per item and animal with its State), Publish Log. `vf.py register`
@@ -327,13 +359,13 @@ rendering).
 - **Publish log** (as Nilant records each upload): `vf.py log <code|Image ID> <platform> <action> [--link] [--note]`
   appends a dated row to that platform's Publish Log and to `05 Publish/Voxel Fauna · Publish Log.md`, and sets the
   item's State. Actions: Submitted, Accepted, Rejected, Live, Removed, Updated.
-- **Stock vs Gumroad:** the cards carry a third-party photograph, which stock sites' contributor terms do not let
-  you license as your own work, so `vf.py stock` packages **only the stock image** (`STOCK.jpg`, the dynamic master) for Adobe
-  Stock and Shutterstock (JPEG, sRGB, XMP metadata, CSVs) and puts **the whole export package** in the Gumroad zip,
-  where the photo credit on the card satisfies CC BY. The generative-AI box stays unticked. Details: `01 Guide/Voxel Fauna · Stock Platforms.md`.
+- **Stock vs Gumroad:** every export is our own work, so `vf.py stock` packages **only the stock image** (`STOCK.jpg`,
+  the dynamic master) for Adobe
+  Stock and Shutterstock (JPEG, sRGB, XMP metadata, CSVs) and puts **the whole export package** in the Gumroad zip.
+  The generative-AI box stays unticked. Details: `01 Guide/Voxel Fauna · Stock Platforms.md`.
 
 ## 7. Key files
-`key-prompt.md` (writes model.py) · `_system/studio/render/render.bat` (builds and renders offline) ·
+`key-prompt.md` (writes model.py) · `_for human_/voxel.bat` (builds and renders offline) ·
 `_system/studio/blender/vf_standards.py` (every number) · `_system/studio/scripts/vf.py` (the command line) ·
 `02 Animals/_Template/` · `05 Publish/Voxel Fauna · Registry.xlsx` · `05 Publish/Voxel Fauna · Publish Log.md`.
 
@@ -344,8 +376,8 @@ rendering).
   soft shadow.
 - Rendering: LOW then ULTRA succeeded; sizes exactly 4096 on the long side; colours vivid (not grey or washed out);
   no artefacts (stray voxels, holes at seams, noise at ULTRA).
-- Information artwork: every card fits; the copy reads in the Duolingo voice and matches the docs; the photo is the
-  right species, well cropped, credited, licence allowed.
+- Information artwork: every card fits; the copy reads in the Duolingo voice and matches the docs; no photograph
+  anywhere on the artwork.
 - Documentation: animal-info complete with sources; the IUCN status current; photos logged; the voxel brief matches
   the palette.
 - Project: `.blend` current; files in the Voxel Fauna structure; IDs registered; uploads logged; `vf.py verify`

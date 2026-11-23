@@ -16,7 +16,7 @@ registry and the stock files). Naming follows Nilant (and Kodey): numbered top f
 | `export/` Video.mp4, Thumbnail.png | `export/VF-<code>-<ILL|INF>-<ratio>.png`, `export/stock/` | six stills |
 | `_system/studio/blender/nilant_*` | `_system/studio/blender/vf_*` | the shared engine |
 | `npm run …` (Node) | `python _system/studio/scripts/vf.py …` | stills need no Remotion |
-| `_system/studio/render/render.bat` | `_system/studio/render/render.bat` | the same double-click renderer: build, previews, finals, offline |
+| `render.bat` | `_for human_/voxel.bat` | the one double-click script: build, previews, finals, package, export copy, approve, settings; ASCII header; data in `_for human_/module/` |
 | `05 Publish/Nilant · Schedule & Metrics.xlsx` | `05 Publish/Voxel Fauna · Registry.xlsx` + `Voxel Fauna · Publish Log.md` | the animals' information instead of a schedule; the platform targets and their dated publish logs in `05 Publish/Platforms/` |
 | `_system/data/standards.lock.json` | same | the consistency contract |
 
@@ -61,16 +61,19 @@ nilant-voxel-isometric/
 │   ├── README.md
 │   ├── Stock/                    <code> · Adobe Stock.csv, <code> · Shutterstock.csv
 │   └── Gumroad/                  <code> · <Name> · Voxel Fauna.zip
+├── _for human_/                  the owner's manual tools
+│   ├── voxel.bat                 the one script: double-click (menu, hotkeys, settings, export copy)
+│   ├── Voxel Fauna · How to Use.md
+│   ├── STATUS.md                 every animal at a glance (written by vf.py)
+│   └── module/                   header.txt (ASCII art), settings.json, options.json, python_path.txt (this PC's are git-ignored)
 └── _system/
     ├── README.md
     ├── data/                     standards.lock.json, brand.json
     ├── log/                      WORKLOG.md, DECISIONS.md, PLAN.md
     ├── cache/                    previews, plates, selftest, jobs (git-ignored, safe to delete)
     └── studio/
-        ├── blender_path.txt      this PC's blender.exe (written by render.bat; git-ignored)
-        ├── render/               render.bat, Voxel Fauna · How to Render.md, README.md (status), python_path.txt
         ├── blender/              vf_standards.py, vf_voxel.py, vf_scene.py, vf_job.py, selftest_model.py
-        └── scripts/              vf.py, render_cli.py, vflib.py, infographic.py, registry.py, stock.py
+        └── scripts/              vf.py, studio.py, render_jobs.py, render_art.py, vflib.py, infographic.py, registry.py, stock.py
 ```
 
 ## Generated and ignored

@@ -148,3 +148,84 @@ two files; commit to GitHub.
   pose": the face-layer code removed from `vf_voxel`, `vf_rig` and `vf_standards`; the birds' and the dolphin's
   heads turned to the camera too; the life layer centred on the camera (look 7°, bias 0, tilt 5°); all 25 rebuilt.
 - **Render menu v2** (owner, 2026-11-23): every step (build, LOW previews, ULTRA renders, package, rig) opens one job screen: which animals (the ones that need it, all, or a hand-picked list by number, range, code, name, /find, filters) and what (checkboxes; Package = GIF, card EN, card ID, stock JPEG, CSVs, Gumroad zip, registry with presets full / stock / pdf / gif / gumroad; renders = dyn, block, loop; force, LOW, jobs, shut down when done), choices kept in `render_options.json`, the same options on the command line; ASCII cover (`render_art.py`), decorated render.bat; `vf.final(parts=)`, `stock.package(parts=)`.
+
+## 2026-11-21 · The second prompt: 000026–000100 (Claude)
+- The first prompt committed and pushed (`7e8f531`, standards v2.3), `readme first.txt` removed.
+- Information: over-limit copy rewritten, IUCN codes fixed, names shortened and folders renamed, motion mapped;
+  photos left pending (no download without the owner's OK: `info.photo.planned_file`).
+- Models: the drafts kept in `_system/cache/drafts-2026-11-21/`; 26 resampled to their budgets (a resampler that
+  rebuilds a draft, scales it about the mirror plane, keeps vanishing details and writes boxes); kangaroo, sloth,
+  hummingbird, barn owl and kingfisher fixed; 25 new models; briefs refreshed (sizes, parts, hex colour maps).
+- All 75 built, rigged, looped and carded at LOW (the information plates wait for photos); `vf.py lineups` writes
+  the review sheets per 25 into `02 Animals/_preview/`; registry rebuilt; overviews regenerated.
+
+## 2026-11-21 · Photo removed, backgrounds to the Tailwind-200 saturation (Claude, on the owner's word)
+- The real photograph left the information artworks completely ("remove the photo of the real animal completely"):
+  `photo()` and the photo blocks deleted from `infographic.py`, the photo boxes out of `INFO_LAYOUTS` (the header
+  takes its place on 1:1 and 16:9), the 9:16 animal takes the photo's zone (`FRAMING`), `info.photo` deleted from
+  every animal.json, the photo checks out of `vf.py check` and the registry's Photo credit column dropped. The
+  reference photographs in `assets/photos/` stay (modelling references, never on the artwork).
+- Backgrounds: "slightly increase the saturation so the saturation equals to the level of around 200 of the tailwind
+  color" — the Tailwind-200 shades' level is OKLCH chroma ~0.073-0.077, so `BACKGROUND_RULE` chroma 0.06 -> 0.075
+  (`max_chroma` 0.07 -> 0.11; `vf_color.gamut_max` for the deep blues and reds that cannot hold 0.075 in sRGB).
+  Every animal's background re-written in place at its own hue and lightness; where the rule needed delta-E 20 the
+  lightness moved inside the band (e.g. 000008 Lion to 0.79, 000026 Snow Leopard to 0.83). No delta-E failures.
+- All 100 re-rendered at LOW (stills, plates, cards, contact sheets, overviews); registry to be rebuilt; the rigs and
+  loop GIFs still carry the old backgrounds (re-rig on the RTX 3050). Standards not relocked: `vf.py verify` reports
+  the changed engine files until the owner approves and `vf.py lock` runs.
+
+## 2026-11-22 · The third prompt: 000026–000100 rebuilt to the standard, in three parts (Claude)
+- `00 TODO/26-100 new todo.txt`: the models were drafted elsewhere and missed the collection's requirements (box
+  soups or thin sketches, no mirror, `tail_1`/`tail_2` the rig never moves, `leg_l` on four-legged apes, tiny heads,
+  thin legs, faces of a few dots, stiff poses, `eye` keys unused). All 75 rewritten by hand from their briefs, 25 at a
+  time, each checked with `vf.py check` and a quick software isometric preview (scratch tool), then fixed where it
+  read wrong (the jaguar's rosettes read as glyphs, the meerkat's dark ears as a second pair of eyes, the macaque's
+  dark saddle as a hole, the proboscis monkey's belly as a plank, the chameleon as a box, the blue-ringed octopus's
+  rings as goggles, detached tongue forks and octopus arms, the manta floating, three size budgets).
+- Part 1 (000026–000050): the big cats, foxes, raccoon, otter, meerkat, binturong, hyena (low hindquarters and a tall
+  `torso`), the apes on their knuckles, lemur, macaques, tarsier (a hopper; `pupil` key added), the rhinos, tapir
+  (`trunk_1`/`trunk_2`), okapi, llama, alpaca, camel.
+- Part 2 (000051–000075): moose (palmate antlers), reindeer, bison (shaggy `torso`), Highland cattle (one eye under
+  the fringe), kangaroo and squirrel (hoppers), wombat, platypus (a swimmer with flippers), echidna, sloth (crawling on
+  its arms), anteater, pangolin, beaver; the birds with `wing_l` slabs, `leg_l` (+ `shin_l` on the walkers) and
+  `foot_l`.
+- Part 3 (000076–000100): paradise bird, Komodo dragon and cobra (forked `tongue`), chameleon, iguana, gecko and
+  salamander (sprawlers), crocodile (`jaw`), tortoise, poison frog (clapperboard legs), the whales, narwhal (the tusk
+  after the mirror), beluga (a `neck`), manatee, walrus (`tusk_l`, `jaw`), shark, manta, clownfish, the octopuses,
+  butterfly, moth, beetle.
+- Briefs: size, parts, personality / pose / expression, a Motion section (plan, actions, the sections the rig drives),
+  the proportions table and the background line regenerated from each model; motions set in animal.json.
+- Renders: 000026–000028 complete at LOW (stills, rig check PASS, loops); 000029–000100 stills, rig and rig check
+  (phase A), the loops and the LOW cards after (phase B: `vf.py rig <code> --force`, `vf.py final <code> --low`,
+  `vf.py package <code> --low`); the GPU was shared with two games, so every frame rendered about 15× slower than
+  usual. The old loop frames, cards and lineups are kept in `_system/cache/before-2026-11-22/`.
+- **Second pass** (owner: "the gemini design model is slightly different with my 1-25 design logic ... the kangoroo
+  body should separated from upper and bottom body while the upper body smaller ... the shape i see is still deformed
+  a bit"): the 100 models measured (head / body width, height and volume, leg thickness and length, section boxes);
+  the outliers against 000001–000025 reworked: kangaroo (lower `body` + smaller `torso`), white and Javan rhinos,
+  tapir, camel (humps, head, neck), okapi, llama, reindeer, Highland cattle (bigger heads), orangutan (flat flanged
+  face), meerkat (long snout), cassowary (rounded body), hornbill (upright). The loop and card renders were stopped and
+  restarted after it so only the final models are rendered.
+- Renders finished after the second pass (the GPU free again): stills, rigs (all 75 rig checks PASS), loops and LOW
+  cards; 11 Indonesian cards that never built (names with the English in brackets, one fact too long, 000060 named
+  after the pangolin) fixed and packaged; lineups and before/after sheets per 25 rewritten; registry rebuilt;
+  `vf.py verify`: only the three engine files changed before this work and awaiting the owner's relock.
+- **The owner's four fixes:** the clouded leopard's clouds as irregular blotches (`cloud_in` key), the meerkat upright
+  again as a sentry (lower body, smaller chest, tucked arms, tail tripod; plan `sitter`), the gorilla in a cool dark
+  grey (two tries: a warm grey rendered brown), the king cobra rebuilt (tiered coil, hood facing the front, bigger
+  head); all four rendered at LOW (stills, rig check PASS, loops, cards), lineups and registry refreshed.
+- **Meerkat:** the body one single upright block (owner), re-rendered at LOW (rig check PASS, loops, cards).
+- **Jaws, clapperboard legs, fish tails** (owner): `vf_rig.py` gains the clapperboard for L-shaped hind legs (hop and
+  walk) and the side-to-side tail (`motion.options.tail_side`, shark and clownfish); twelve big-mouthed animals get a
+  separate `jaw` and the `yawn`; the meerkat hops. Every rig went stale with the engine change: all 100 re-rigged with
+  their loops; stills and LOW cards of the changed animals re-rendered. `vf_rig.py` now differs from the lock as well
+  (the owner relocks after seeing the loops).
+- **The jaw edit undone** (owner): the twelve models and their actions restored (the lion and the tiger from the last commit); yawning only on the hippo, crocodile, shark and walrus, which had a separate jaw already.
+  The twelve re-rendered (stills, force-rigged with rig check PASS, loops with no yawn left, LOW cards); lineups of all four batches, the before/after sheets and the registry rebuilt; `verify`: only the four lock FAILs (`vf_standards`, `vf_color`, `infographic`, `vf_rig`), waiting for the owner's relock.
+
+## 2026-11-24 · voxel.bat overhaul (Claude)
+- Merged origin/main (render menu v2, `animal_path.txt`; two conflicts in WORKLOG and `stock.py` resolved by keeping both).
+- `_system/studio/render/` moved to `_for human_/` (`voxel.bat`, `Voxel Fauna · How to Use.md`, `STATUS.md` = the generated status); the data beside the script is `_for human_/module/` (`header.txt`, `settings.json`, `options.json`, `python_path.txt`, `README.md`); `render_cli.py` renamed `studio.py`.
+- `studio.py`: settings table (paths, export copy, render, look), rebindable hotkeys, single-key home screen, ASCII header, export copy job (`render_jobs.collect_many`: masters, GIF, stock JPEG, PDFs, zip, CSVs; layout animal/flat/type; overwrite newer/always/never; fallback `_temp/`), approve job (type `approve`), new animal, tools, open folder, help; command line `collect`, `approve`, `set`, `get`, `vf`, `verify`, `doctor`, `new`.
+- `vflib.py`: `HUMAN`, `MODULE`, `TEMP_DIR`, `read_settings`, `write_settings`; Blender found by `find_blender()` (settings, then the old text file); animals folder from `paths.animals`. `vf.py` and `stock.py` only changed messages and the status file path.
+- Docs updated: CLAUDE.md, README, STRUCTURE, key-prompt, the skill, 01 Guide, 02 Animals and 05 Publish READMEs, `.gitignore` (module data and `_temp/`).

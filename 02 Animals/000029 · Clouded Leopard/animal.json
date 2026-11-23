@@ -2,7 +2,7 @@
   "code": "000029",
   "common": "Clouded Leopard",
   "scientific": "Neofelis nebulosa",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -11,14 +11,15 @@
       "belly": "#F5F5F4",
       "muzzle": "#E7E5E4",
       "white": "#FAFAF9",
-      "eye": "#FE9A00"
+      "eye": "#FE9A00",
+      "cloud_in": "#79716B"
     },
-    "background": "#B0E1CA",
+    "background": "#A6E4C7",
     "background_name": "soft mint",
     "background_oklch": [
-      0.87,
-      0.06,
-      164.4
+      0.869,
+      0.075,
+      164.7
     ],
     "accent": null,
     "why": "A lush rainforest emerald green echoing the Southeast Asian forest canopy where this arboreal cat lives.",
@@ -52,8 +53,8 @@
     },
     "stats": [
       {
-        "label": "Body length",
-        "value": "0.69–1.08 m",
+        "label": "Body",
+        "value": "0.7–1.1 m",
         "source": [
           1
         ]
@@ -81,14 +82,14 @@
       }
     ],
     "habitat": {
-      "text": "Dense tropical evergreen and deciduous forests from the Himalayan foothills across mainland Southeast Asia.",
+      "text": "Dense tropical forests from the Himalayan foothills across mainland Southeast Asia.",
       "source": [
         1,
         2
       ]
     },
     "diet": {
-      "text": "Monkeys, gibbons, squirrels, slow lorises, deer, wild pigs and forest birds hunted in trees and on the ground.",
+      "text": "Monkeys, squirrels, slow lorises, deer, wild pigs and birds, in the trees and on the ground.",
       "source": [
         1
       ]
@@ -106,18 +107,7 @@
           3
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Ltshears",
-      "licence": "CC BY-SA 3.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Clouded_Leopard.jpg",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -163,23 +153,26 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "b3c52350f5137123/e5dad02d31c8b236"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 026-035); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "quadruped",
+    "plan": "walker",
     "actions": [
       "pose",
       "idle",
-      "walk",
-      "climb"
+      "walk"
     ],
     "status": "proposed 2026-11-20, not approved yet"
   },

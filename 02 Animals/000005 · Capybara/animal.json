@@ -10,12 +10,12 @@
       "dark": "#441306",
       "eye": "#0A0A0A"
     },
-    "background": "#A7DFED",
+    "background": "#9AE1F3",
     "background_name": "river blue",
     "background_oklch": [
       0.87,
-      0.06,
-      215
+      0.075,
+      214.8
     ],
     "accent": null,
     "why": "The calm river water capybaras wallow in, opposite their warm brown coat.",
@@ -102,18 +102,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-resting.jpg",
-      "author": "Wilfredor",
-      "licence": "CC0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Hydrochoeris_hydrochaeris_in_Brazil_in_Petr%C3%B3polis,_Rio_de_Janeiro,_Brazil_09.jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -149,9 +138,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "3197dd0b8d1afa55/cb384d53aacafa10"
+    "preview_key": "ba57a1eb5abf67ec/c9e32fcb1d3e3a87"
   },
   "notes": [
     "Example animal seeded 2026-11-16 (owner: 'generate at least 10 example animals'); facts from ADW, IUCN and cited papers."

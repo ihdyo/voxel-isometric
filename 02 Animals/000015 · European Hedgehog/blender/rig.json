@@ -1,10 +1,10 @@
 {
  "code": "000015",
- "rigged": "2026-11-21T16:56:24",
+ "rigged": "2026-11-22T08:58:19",
  "blender": "5.3.0",
- "still_built": "2026-11-21T16:56:20",
+ "still_built": "2026-11-21T19:47:29",
  "motion_hash": "1a7b96e1a10f3d0f",
- "rig_engine": "78ec5c9923cbc596",
+ "rig_engine": "4bfb0382aa1b12db",
  "plan": "walker",
  "bones": 7,
  "fps": 24,

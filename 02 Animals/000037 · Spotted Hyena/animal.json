@@ -2,7 +2,7 @@
   "code": "000037",
   "common": "Spotted Hyena",
   "scientific": "Crocuta crocuta",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,12 +13,12 @@
       "white": "#FAFAF9",
       "eye": "#1C1917"
     },
-    "background": "#DBD6A9",
+    "background": "#D0CA91",
     "background_name": "soft straw",
     "background_oklch": [
-      0.87,
-      0.06,
-      102.4
+      0.83,
+      0.075,
+      102.3
     ],
     "accent": null,
     "why": "A warm sun-bleached savanna straw yellow that evokes dry African grasslands and sets off the spotted tan coat.",
@@ -88,7 +88,7 @@
       ]
     },
     "diet": {
-      "text": "Wildebeest, zebras, gazelles, warthogs and bones—hunting most of its own prey in coordinated clan groups.",
+      "text": "Wildebeest, zebras, gazelles, warthogs and even bones. Clans hunt most of their own food.",
       "source": [
         1
       ]
@@ -107,18 +107,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Charles J. Sharp",
-      "licence": "CC BY 4.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Spotted_hyena_(Crocuta_crocuta)_2.jpg",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -163,25 +152,28 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "d50d290acb874569/a83c01074865e054"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 036-050); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "quadruped",
+    "plan": "walker",
     "actions": [
       "pose",
       "idle",
-      "walk",
-      "lope"
+      "walk"
     ],
-    "status": "proposed 2026-11-20, not approved yet"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {

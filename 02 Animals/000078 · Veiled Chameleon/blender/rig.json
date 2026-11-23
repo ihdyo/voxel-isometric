@@ -1,0 +1,43 @@
+{
+ "code": "000078",
+ "rigged": "2026-11-22T09:44:05",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T02:33:03",
+ "motion_hash": "745e1af81cc455fc",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 9,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48
+ },
+ "blend": "000078 \u00b7 Veiled Chameleon \u00b7 Rig.blend",
+ "glb": "000078 \u00b7 Veiled Chameleon \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 2.6506493801933524,
+  "box_size": [
+   1.8554545661353465,
+   1.7638319255784154
+  ]
+ },
+ "vertices": 1108,
+ "groups": [
+  "body",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

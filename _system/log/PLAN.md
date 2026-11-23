@@ -92,6 +92,18 @@ and expression of the animals like walking, and other animation that usualy the 
   approvals of 2026-11-17).
 - [ ] ULTRA renders and packages again (`render.bat` → 3, then P): the existing `export/` files are from the old
   models and backgrounds.
-- [ ] Then `00 TODO/026-100.txt`: recheck the registry and the information of 000026–000100, build them, LOW previews
-  in `02 Animals/_preview` (every 25: rig sections, GIFs, renders, card fronts and backs), move the existing lineups
-  there.
+- [x] `00 TODO/026-100.txt` (2026-11-21): the information rechecked, 75 models built (26 resampled to their size,
+  25 written), rigged, looped and carded at LOW; lineups per 25 in `02 Animals/_preview/`.
+- [x] `00 TODO/26-100 new todo.txt` (2026-11-22): all 75 models rebuilt to the collection's standard in three parts
+  (000026–000050, 000051–000075, 000076–000100): big sections, mirrored, posed with the head to the camera, a face
+  painted flat, section names the motion library drives; motions and briefs updated; the rules for unusual body plans
+  in `key-prompt.md` ("Other body plans"). Stills, rig and rig check rendered at LOW.
+- [x] **Loops and LOW cards of 000026–000100** (done 2026-11-22, after the second pass; all 75 rig checks PASS) (phase B, when the RTX 3050 is free: the GPU was shared with two
+  games, every frame ~15× slower): `vf.py rig <code> --force` (000029–000100; 000026–000028 have their loops), then
+  `vf.py final <code> --low` and `vf.py package <code> --low` (the cards, 000026–000100), then `vf.py lineups`. The
+  old loop frames and cards are in `_system/cache/before-2026-11-22/`, so the lineups leave those cells blank until
+  then.
+- [ ] **Owner:** look at the new loops (the hop clapperboard, the side-to-side fish tails) in the motion lineups; on the OK, relock (`vf.py lock "..."`, `vf.py standards --write`): `vf_rig.py` and the three files changed before it.
+- [ ] **Owner:** review 000026–000100 in `02 Animals/_preview/` (before: `_system/cache/before-2026-11-22/lineups/`),
+  then `vf.py approve <code> preview` for the ones you like; check the flagged facts (`notes` in each animal.json:
+  the Galapagos tortoise's status, the clownfish's and blue-ringed octopus's assessments, the white rhino's name).

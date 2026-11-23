@@ -2,7 +2,7 @@
   "code": "000045",
   "common": "Javan Rhinoceros",
   "scientific": "Rhinoceros sondaicus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,12 +13,12 @@
       "white": "#FAFAF9",
       "eye": "#171717"
     },
-    "background": "#B1E1C9",
+    "background": "#A7E4C6",
     "background_name": "soft mint",
     "background_oklch": [
-      0.87,
-      0.06,
-      163.3
+      0.869,
+      0.075,
+      163.2
     ],
     "accent": null,
     "why": "A soft tropical coastal-jungle mint green that evokes Ujung Kulon's rainforest and highlights the armor-plated skin folds.",
@@ -66,8 +66,8 @@
         ]
       },
       {
-        "label": "Single horn",
-        "value": "up to 25 cm",
+        "label": "Horn",
+        "value": "to 25 cm",
         "source": [
           1
         ]
@@ -81,43 +81,32 @@
       }
     ],
     "habitat": {
-      "text": "Dense lowland tropical rainforests, coastal floodplains and mud wallows in Ujung Kulon National Park, West Java.",
+      "text": "Dense lowland rainforest and mud wallows in one place on Earth: Ujung Kulon, West Java.",
       "source": [
         1,
         2
       ]
     },
     "diet": {
-      "text": "Shoots, twigs, young foliage and fallen forest fruits plucked with its pointed prehensile upper lip.",
+      "text": "Shoots, twigs, young leaves and fallen fruit, plucked with its pointed, gripping upper lip.",
       "source": [
         1
       ]
     },
     "facts": [
       {
-        "text": "One of the rarest large mammals on Earth, with the entire wild population surviving in Ujung Kulon National Park in Java, Indonesia.",
+        "text": "One of the rarest big mammals: every wild one lives in Ujung Kulon National Park, Java.",
         "source": [
           2
         ]
       },
       {
-        "text": "Deep skin folds give it a riveted armor-plated appearance, and only males grow a single horn (usually under 25 cm).",
+        "text": "Deep skin folds make it look armour-plated, and only males grow a horn, usually under 25 cm.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "WWF Indonesia / Ujung Kulon camera trap",
-      "licence": "CC BY 3.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Rhinoceros_sondaicus_in_Ujung_Kulon.jpg",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -162,15 +151,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "475f5f4d7475e42d/3421634698fad12c"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 036-050); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",
@@ -178,7 +171,7 @@
       "pose",
       "idle",
       "walk",
-      "browse"
+      "reach"
     ],
     "status": "proposed 2026-11-20, not approved yet"
   },

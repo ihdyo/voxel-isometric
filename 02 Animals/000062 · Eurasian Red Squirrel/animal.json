@@ -2,7 +2,7 @@
   "code": "000062",
   "common": "Eurasian Red Squirrel",
   "scientific": "Sciurus vulgaris",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,11 +12,11 @@
       "paw": "#FEE685",
       "eye": "#171717"
     },
-    "background": "#EBD0A9",
+    "background": "#F1CF9D",
     "background_name": "soft sand",
     "background_oklch": [
       0.87,
-      0.06,
+      0.075,
       76.9
     ],
     "accent": null,
@@ -93,7 +93,7 @@
     },
     "facts": [
       {
-        "text": "Its bushy tail acts as a rudder while leaping between branches and a warm blanket wrapped around its body while sleeping.",
+        "text": "Its bushy tail is a rudder when it leaps between branches, and a warm blanket when it sleeps.",
         "source": [
           1
         ]
@@ -104,18 +104,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Sciurus_vulgaris",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,15 +140,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "ad250eb332fd36cb/a4d6e4ba24aaea23"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "hopper",

@@ -2,7 +2,7 @@
   "code": "000093",
   "common": "Great White Shark",
   "scientific": "Carcharodon carcharias",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,11 +12,11 @@
       "tooth": "#F5F5F4",
       "eye": "#171717"
     },
-    "background": "#B7D8FB",
+    "background": "#B5D8FE",
     "background_name": "soft periwinkle",
     "background_oklch": [
       0.87,
-      0.06,
+      0.065,
       250.0
     ],
     "accent": null,
@@ -30,7 +30,7 @@
     }
   },
   "info": {
-    "kicker": "Cartilaginous fish · Mackerel shark family",
+    "kicker": "Fish · Mackerel shark family",
     "classification": {
       "kingdom": "Animalia",
       "phylum": "Chordata",
@@ -59,7 +59,7 @@
       },
       {
         "label": "Weight",
-        "value": "680–1,100 kg",
+        "value": "680–1,100kg",
         "source": [
           1
         ]
@@ -73,14 +73,14 @@
       },
       {
         "label": "Gestation",
-        "value": "11–18 months",
+        "value": "11–18 mo",
         "source": [
           1
         ]
       }
     ],
     "habitat": {
-      "text": "Temperate and subtropical coastal and offshore waters worldwide, especially off California, South Africa, and southern Australia.",
+      "text": "Coastal and open seas worldwide, especially off California, South Africa and southern Australia.",
       "source": [
         1
       ]
@@ -99,23 +99,12 @@
         ]
       },
       {
-        "text": "Keeps its swimming muscles warmer than surrounding cold ocean water, enabling explosive breaches above the surface.",
+        "text": "It keeps its swimming muscles warmer than the sea around it, powering huge leaps.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -152,15 +141,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "27e768ca76a80162/b50f5d5ab2846383"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
     "plan": "swimmer",
@@ -168,9 +161,12 @@
       "pose",
       "idle",
       "swim",
-      "bite"
+      "yawn"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet",
+    "options": {
+      "tail_side": 1
+    }
   },
   "i18n": {
     "id": {

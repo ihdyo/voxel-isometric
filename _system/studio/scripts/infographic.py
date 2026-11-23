@@ -4,8 +4,6 @@ A plate is an INF render: the animal already placed in its zone on the flat back
 lays the cards around it, following vf_standards.INFO_LAYOUTS / INFO_STYLE:
 
   header   a kicker pill, the common name (up to two lines), the scientific name in italics, the IUCN status chip
-  photo    a real photograph of the species in a thick white frame, cropped to fill, pasted like a tilted sticker,
-           with its credit underneath
   stats    white tiles with a darker lip: a pixel-art icon badge beside a coloured label over a big value
   cards    "Home turf" and "On the menu" on white cards, "Fun fact!" on a full-colour card with white type, each
            heading led by a pixel-art icon badge (house, apple, light bulb)
@@ -76,13 +74,11 @@ def colours(look):
         bg=bg, card=card, lip=_shift(bg, S["lip_steps"]),
         title=_first(fam, "950", bg_c, R["min_body_contrast"]),               # on the background
         sci=_first(fam, "800", bg_c, R["min_label_contrast"]),
-        credit=_first(fam, "800", bg_c, R["min_label_contrast"]),
         pill=_first(fam, "900", "white", R["min_body_contrast"]), pill_text="white",
         label=look.get("accent") or _first(fam, "700", card, R["min_label_contrast"]),   # on white cards
         value=_first(fam, "950", card, R["min_body_contrast"]),
         body=_first(fam, "900", card, R["min_body_contrast"]),
         fact=fact, fact_lip=_shift(fact, 200), fact_text="white", fact_head=_shift(bg, -100),
-        photo_lip=_shift(bg, S["lip_steps"]),
         badge=_shift(bg, S["badge_shades"]) if _shift(bg, S["badge_shades"]) != bg else _shift(bg, 100),
         icon=_first(fam, "600", "white", R["min_label_contrast"]),
     )
@@ -283,57 +279,6 @@ def header(pen, box, A, Z, C):
         pen.errors.append(f"header needs {(y - y0) / u:.1f}u of {(y1 - y0) / u:.1f}u")
 
 
-def photo(pen, box, A, Z, C, folder):
-    """The photograph in a thick white frame with a lip, pasted like a sticker tilted by INFO_STYLE.photo_tilt, the
-    credit right-aligned underneath (not tilted)."""
-    u = pen.u
-    x0, y0, x1, y1 = box
-    ph = (A["info"].get("photo") or {})
-    fc = font("body", Z["credit"] * u)
-    credit_h = 1.9 * fc.size
-    cx0, cy0, cx1, cy1 = x0, y0, x1, y1 - credit_h
-    w, h = int(cx1 - cx0), int(cy1 - cy0)
-    path = os.path.join(folder, ph["file"]) if (folder and ph.get("file")) else None
-    have = bool(path and os.path.exists(path))
-    if pen.c is not None:
-        layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-        lp = Pen(layer, u)
-        ix0, iy0, ix1, iy1 = 0, 0, w, h
-        lp.d.rounded_rectangle((0, S["lip"] * u, w - 1, h - 1), radius=S["radius"] * u, fill=C["photo_lip"])
-        lp.d.rounded_rectangle((0, 0, w - 1, h - 1 - S["lip"] * u), radius=S["radius"] * u, fill=C["card"])
-        fr = S["photo_frame"] * u
-        ix0, iy0, ix1, iy1 = fr, fr, w - fr, h - S["lip"] * u - fr
-        iw, ih = int(ix1 - ix0), int(iy1 - iy0)
-        if have:
-            with Image.open(path) as im:
-                im = ImageOps.exif_transpose(im).convert("RGB")
-                if ph.get("crop"):
-                    qx0, qy0, qx1, qy1 = ph["crop"]
-                    im = im.crop((qx0 * im.width, qy0 * im.height, qx1 * im.width, qy1 * im.height))
-                im = ImageOps.fit(im, (iw, ih), Image.LANCZOS, centering=tuple(ph.get("centre", (0.5, 0.5))))
-        else:
-            im = Image.new("RGB", (iw, ih), C["lip"])
-        mask = Image.new("L", (iw, ih), 0)
-        ImageDraw.Draw(mask).rounded_rectangle((0, 0, iw - 1, ih - 1), radius=(S["radius"] - 0.6) * u, fill=255)
-        layer.paste(im, (int(ix0), int(iy0)), mask)
-        if not have:
-            fp = font("label", Z["credit"] * 1.6 * u)
-            lp.text(ix0 + 1.2 * u, iy0 + 1.2 * u, "PHOTO", fp, C["card"], ST.TYPE["tracking"])
-        rot = layer.rotate(S["photo_tilt"], resample=Image.BICUBIC, expand=True)
-        pen.c.paste(rot, (int((cx0 + cx1) / 2 - rot.width / 2), int((cy0 + cy1) / 2 - rot.height / 2)), rot)
-    if have:
-        credit = f"Photo: {ph.get('author', '?')} · {ph.get('licence', '?')}"
-        cw = fc.getlength(credit)                         # right-aligned under the card; may run left of it a little
-        if cw > (x1 - x0) * 1.35:
-            pen.errors.append(f"photo credit '{credit}' is too long (shorten info.photo.author)")
-        pen.text(x1 - cw, cy1 + 0.75 * fc.size, credit, fc, C["credit"])
-        lic = ph.get("licence", "")
-        if not any(lic.startswith(ok) for ok in S["photo_licences"]):
-            pen.errors.append(f"photo licence '{lic}' is not allowed on a sold image (allowed: {', '.join(S['photo_licences'])})")
-    elif A["code"] != "00-000":
-        pen.errors.append("no photo: set info.photo.file (a real photograph in assets/photos/)")
-
-
 def stats(pen, box, A, Z, C, cols):
     """White tiles: a pixel-art icon badge on the left, the label over the big value beside it, centred in the tile."""
     u, tr = pen.u, ST.TYPE["tracking"]
@@ -401,7 +346,7 @@ def card(pen, kind, box, A, Z, C):
 # ---- the composer ---------------------------------------------------------------------------------------------------
 def compose(plate_path, out_path, animal, ratio, measure_only=False, strict=True, folder=None):
     """Lay the cards of one information artwork on its plate. Returns a report; raises Overflow (strict) when a text
-    does not fit or the photo is missing or not allowed."""
+    does not fit."""
     L = ST.INFO_LAYOUTS[ratio]
     img = Image.open(plate_path).convert("RGB")
     W, H = img.size
@@ -410,7 +355,6 @@ def compose(plate_path, out_path, animal, ratio, measure_only=False, strict=True
     C, tokens = colours(animal["look"])
     pen = Pen(None if measure_only else img, u)
     header(pen, _px(L["header"], W, H), animal, Z, C)
-    photo(pen, _px(L["photo"], W, H), animal, Z, C, folder)
     stats(pen, _px(L["stats"], W, H), animal, Z, C, L["stats_cols"])
     for kind, box in L["cards"]:
         card(pen, kind, _px(box, W, H), animal, Z, C)

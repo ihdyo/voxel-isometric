@@ -1,0 +1,45 @@
+{
+ "code": "000082",
+ "rigged": "2026-11-22T09:47:30",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T02:34:02",
+ "motion_hash": "ddb6e6adab40d3e7",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 10,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48,
+  "sniff": 48
+ },
+ "blend": "000082 \u00b7 Galapagos Tortoise \u00b7 Rig.blend",
+ "glb": "000082 \u00b7 Galapagos Tortoise \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 4.017540062829904,
+  "box_size": [
+   2.8122780439809327,
+   2.678925581276417
+  ]
+ },
+ "vertices": 2328,
+ "groups": [
+  "beak",
+  "body",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "neck",
+  "tail"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

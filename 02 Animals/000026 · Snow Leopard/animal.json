@@ -2,7 +2,7 @@
   "code": "000026",
   "common": "Snow Leopard",
   "scientific": "Panthera uncia",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,12 +13,12 @@
       "white": "#FAFAF9",
       "eye": "#00BC7D"
     },
-    "background": "#AFDBF7",
+    "background": "#98D0F2",
     "background_name": "soft sky blue",
     "background_oklch": [
-      0.87,
-      0.06,
-      236.2
+      0.83,
+      0.075,
+      236.3
     ],
     "accent": null,
     "why": "A crisp glacial sky blue that echoes high Himalayan snowfields and sets off the smoky-grey spotted coat.",
@@ -106,18 +106,7 @@
           3
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Ricky Wright",
-      "licence": "CC BY 2.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Snow_Leopard_(Panthera_Uncia_or_Uncia_Uncia)_(8628009802).jpg",
-      "centre": [
-        0.5,
-        0.48
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -163,23 +152,26 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "2cafd92fa33e06e7/4cfe6798086de06d"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 026-035); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
-    "plan": "quadruped",
+    "plan": "walker",
     "actions": [
       "pose",
       "idle",
-      "walk",
-      "prowl"
+      "walk"
     ],
     "status": "proposed 2026-11-20, not approved yet"
   },

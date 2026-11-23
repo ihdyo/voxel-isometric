@@ -2,7 +2,7 @@
   "code": "000088",
   "common": "Orca",
   "scientific": "Orcinus orca",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -14,8 +14,8 @@
     "background": "#C7D2FD",
     "background_name": "soft lavender",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.869,
+      0.061,
       273.8
     ],
     "accent": null,
@@ -29,7 +29,7 @@
     }
   },
   "info": {
-    "kicker": "Mammal · Oceanic dolphin family",
+    "kicker": "Mammal · Ocean dolphin family",
     "classification": {
       "kingdom": "Animalia",
       "phylum": "Chordata",
@@ -72,7 +72,7 @@
       },
       {
         "label": "Pregnancy",
-        "value": "15–18 months",
+        "value": "15–18 mo",
         "source": [
           1
         ]
@@ -98,23 +98,12 @@
         ]
       },
       {
-        "text": "Different pods pass down specialized hunting techniques across generations, such as wave-washing seals off ice floes.",
+        "text": "Each pod passes down its own hunting tricks, like making waves to wash seals off ice floes.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,25 +140,28 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "4d7aa9609b635da3/324768827ceefe67"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
     "plan": "swimmer",
     "actions": [
       "pose",
       "idle",
-      "swim",
-      "spyhop"
+      "swim"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {

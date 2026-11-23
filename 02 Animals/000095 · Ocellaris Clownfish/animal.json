@@ -2,7 +2,7 @@
   "code": "000095",
   "common": "Ocellaris Clownfish",
   "scientific": "Amphiprion ocellaris",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,11 +12,11 @@
       "iris": "#FFB900",
       "eye": "#171717"
     },
-    "background": "#EECEAA",
+    "background": "#F4CC9E",
     "background_name": "soft sand",
     "background_oklch": [
       0.87,
-      0.06,
+      0.075,
       70.2
     ],
     "accent": null,
@@ -30,7 +30,7 @@
     }
   },
   "info": {
-    "kicker": "Ray-finned fish · Damselfish family",
+    "kicker": "Fish · Damselfish family",
     "classification": {
       "kingdom": "Animalia",
       "phylum": "Chordata",
@@ -73,14 +73,14 @@
       },
       {
         "label": "Clutch",
-        "value": "100–1,000 eggs",
+        "value": "100–1,000",
         "source": [
           1
         ]
       }
     ],
     "habitat": {
-      "text": "Warm shallow coral reefs and lagoons across the eastern Indian Ocean, Indonesia, and western Pacific.",
+      "text": "Warm, shallow coral reefs and lagoons from the eastern Indian Ocean to the western Pacific.",
       "source": [
         1
       ]
@@ -104,18 +104,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -152,25 +141,32 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "a73ba9126a11e049/744610f171f923f7"
   },
   "notes": [
-    "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
+    "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research.",
+    "TO VERIFY before the final (2026-11-21 recheck): check the IUCN status of Amphiprion ocellaris (assessed?)"
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
     "plan": "swimmer",
     "actions": [
       "pose",
       "idle",
-      "swim",
-      "wiggle"
+      "swim"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet",
+    "options": {
+      "tail_side": 1
+    }
   },
   "i18n": {
     "id": {

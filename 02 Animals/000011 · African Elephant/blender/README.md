@@ -11,7 +11,7 @@
 | `000011 · African Elephant · Rig.glb` | the same rig and actions as glTF binary (Y up, one animation per action) |
 | `rig.json` | the rig's stamp: plan, bones, actions, the still and motion hashes |
 
-- Build: **current**, built 2026-11-21T16:55:50
-- Animation rig: **current**, walker plan, 19 bones, rigged 2026-11-21T16:55:55
+- Build: **current**, built 2026-11-21T19:46:00
+- Animation rig: **current**, walker plan, 19 bones, rigged 2026-11-22T08:55:44
 - Model: the pose moves the lowest point to z = -0.28: the engine sets the animal back on the ground; posed size 52.8 x 33.2 x 37.8 voxels (L x W x H), 15871 voxels, colours eye, nail, shade, skin, tusk, white, parts body, ear_l, ear_r, head, leg_fl, leg_fr, leg_hl, leg_hr, shin_fl, shin_fr, shin_hl, shin_hr, tail, trunk_1, trunk_2, trunk_3, tusk_l, tusk_r; turned ear_l, ear_r, head, leg_fl, leg_fr, leg_hl, leg_hr, shin_fl, shin_hl, tail, trunk_1, trunk_2, trunk_3, tusk_l, tusk_r
 - Standards 2.3, rig `iso_top`, geometry `mob`, Blender 5.3.0

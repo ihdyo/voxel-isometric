@@ -2,7 +2,7 @@
   "code": "000094",
   "common": "Giant Manta Ray",
   "scientific": "Mobula birostris",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -15,8 +15,8 @@
     "background": "#C7D2FD",
     "background_name": "soft lavender",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.869,
+      0.061,
       273.8
     ],
     "accent": null,
@@ -30,7 +30,7 @@
     }
   },
   "info": {
-    "kicker": "Cartilaginous fish · Eagle ray family",
+    "kicker": "Fish · Eagle ray family",
     "classification": {
       "kingdom": "Animalia",
       "phylum": "Chordata",
@@ -80,7 +80,7 @@
       }
     ],
     "habitat": {
-      "text": "Tropical, subtropical, and temperate pelagic oceans, coral reefs, and productive upwellings worldwide.",
+      "text": "Open tropical and temperate oceans, coral reefs and food-rich upwellings worldwide.",
       "source": [
         1
       ]
@@ -99,23 +99,12 @@
         ]
       },
       {
-        "text": "Each manta ray has a unique constellation of dark spots on its white belly used by researchers to identify individuals.",
+        "text": "Each manta has its own pattern of dark spots on its white belly, used to tell them apart.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -152,25 +141,28 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "e17b02e788b0a452/a89862618ddde36b"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
-    "plan": "swimmer",
+    "plan": "bird",
     "actions": [
       "pose",
       "idle",
-      "glide",
-      "loop"
+      "flap"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "2026-11-21: model written; rigged and looped at LOW"
   },
   "i18n": {
     "id": {

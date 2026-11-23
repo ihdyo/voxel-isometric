@@ -11,12 +11,12 @@
       "belly": "#FFE4E6",
       "eye": "#0A0A0A"
     },
-    "background": "#A6E1E4",
+    "background": "#98E4E8",
     "background_name": "lake teal",
     "background_oklch": [
-      0.87,
-      0.06,
-      200
+      0.871,
+      0.075,
+      200.0
     ],
     "accent": null,
     "why": "The water of Lake Xochimilco, opposite the axolotl's pink.",
@@ -103,18 +103,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-pale-pair.jpg",
-      "author": "ZeWrestler",
-      "licence": "CC BY 3.0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum_at_Vancouver_Aquarium.jpg",
-      "centre": [
-        0.55,
-        0.6
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,9 +140,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "7661e8ad21b78f92/a9edc4ed4be12fdf"
+    "preview_key": "39953d20c5418409/e7507db77ed42bca"
   },
   "notes": [
     "Seeded 2026-11-16 (owner: 'create another 10 animals', chose the mixed set incl. game mobs); facts from ADW, the IUCN assessment and cited papers; photos approved by the owner as a batch."

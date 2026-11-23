@@ -4,7 +4,7 @@
 
 ## Palette (must match `animal.json → look.palette`; the first key is the main colour)
 
-| Key | Colour (hex colour or #hex) | Where |
+| Key | Colour (#RRGGBB) | Where |
 |---|---|---|
 | `back` | `#171717` | glossy black crown, back, wings and collar |
 | `belly` | `#FAFAF9` | crisp white chest and belly |
@@ -12,30 +12,40 @@
 | `beak` | `#FF6900` | large grooved orange-red and slate-blue breeding bill and webbed feet |
 | `eye` | `#171717` | dark triangular-rimmed eyes |
 
-Background (not modelled): `#A6E0E7` (soft aqua).
+Background (not modelled): `#98E3EC` (soft aqua).
 
 ## Size and pose
 
-- Size: 15 × 11 × 22 voxels rest (L × W × H); longest side 22, budget 48–56 (target 56) from the real size 0.3 m (body length 26–30 cm; wingspan 47–63 cm).
+- Size: 15 × 12 × 17 voxels posed (L × W × H); longest side 17, budget 16–20 (target 17) from the real size 0.3 m (body length 26–30 cm; wingspan 47–63 cm).
 - Pose: see Personality, pose and expression. Head towards +X, feet on z = 0 in the rest pose, left flank at −Y; modelled symmetric, mirrored, then posed at the joints.
-- Parts: body, wing_l, leg_l, head, wing_r, leg_r.
+- Parts: leg_l, foot_l, body, wing_l, tail, head, beak, leg_r, foot_r, wing_r.
 
 ## Personality, pose and expression
 
 - Personality: plucky and dapper, charming clown of the North Atlantic cliffs.
-- Pose: standing upright on bright orange webbed feet, chest puffed, head cocked inquisitively.
-- Expression: soulful dark eyes framed by triangular red-orange eye rings and pale grey cheeks.
+- Pose: standing upright on the bright orange webbed feet, the chest puffed, the stubby wings out a little, the head cocked and turned to the camera with the big striped triangular beak.
+- Expression: soulful dark eyes in their orange eye rings on the pale grey cheeks, a cheeky little grin at the beak's base, painted flat.
+
+## Motion (every animal is rigged and animated; set in `animal.json → motion`)
+
+- Plan: bird; actions: `pose`, `idle`, `waddle`, `flap`.
+- Sections the rig drives (one bone each, named from `vf_standards.SECTION_STEMS`): leg_l, foot_l, wing_l, tail, head, beak, leg_r, foot_r, wing_r.
+- Done when `vf.py preview` (or `vf.py rig`) reports rig check PASS and the loops look right.
 
 ## Proportions (inclusive voxel ranges of each part in the rest pose, as built)
 
 | Part | x | y | z | Pose |
 |---|---|---|---|---|
-| body | 2 to 12 | -4 to 4 | 4 to 15 |  |
-| wing_l | 2 to 9 | -5 to -4 | 4 to 14 | on body |
-| leg_l | 6 to 10 | -4 to -1 | 0 to 4 | on body |
-| head | 3 to 16 | -4 to 4 | 15 to 21 | turned rx +4°, ry +4°, rz -12°; on body |
-| wing_r | 2 to 9 | 4 to 5 | 4 to 14 | on body |
-| leg_r | 6 to 10 | 1 to 4 | 0 to 4 | on body |
+| leg_l | 3 to 3 | -2 to -2 | 1 to 1 | on body |
+| foot_l | 2 to 5 | -3 to -1 | 0 to 0 | on leg_l |
+| body | 0 to 7 | -4 to 4 | 2 to 10 |  |
+| wing_l | 0 to 6 | -5 to -5 | 4 to 9 | turned rx -10°; on body |
+| tail | -2 to 0 | -1 to 1 | 3 to 4 | turned ry +14°; on body |
+| head | 3 to 8 | -3 to 3 | 10 to 15 | turned rx +5°, ry -4°, rz -14°; on body |
+| beak | 8 to 12 | -1 to 1 | 10 to 13 | on head |
+| leg_r | 3 to 3 | 2 to 2 | 1 to 1 | on body |
+| foot_r | 2 to 5 | 1 to 3 | 0 to 0 | on leg_r |
+| wing_r | 0 to 6 | 5 to 5 | 4 to 9 | turned rx +4°; on body |
 
 ## Recognisable features (in order of importance)
 

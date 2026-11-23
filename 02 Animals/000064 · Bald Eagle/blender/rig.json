@@ -1,0 +1,45 @@
+{
+ "code": "000064",
+ "rigged": "2026-11-22T09:35:33",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T02:29:26",
+ "motion_hash": "cbc612f3fc56f3bb",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "bird",
+ "bones": 11,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "flap": 48
+ },
+ "blend": "000064 \u00b7 Bald Eagle \u00b7 Rig.blend",
+ "glb": "000064 \u00b7 Bald Eagle \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 3.9704161456653053,
+  "box_size": [
+   2.346309975965873,
+   2.7792913019657135
+  ]
+ },
+ "vertices": 2122,
+ "groups": [
+  "beak",
+  "body",
+  "foot_l",
+  "foot_r",
+  "head",
+  "leg_l",
+  "leg_r",
+  "tail",
+  "wing_l",
+  "wing_r"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

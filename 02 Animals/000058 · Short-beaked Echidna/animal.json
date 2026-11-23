@@ -2,7 +2,7 @@
   "code": "000058",
   "common": "Short-beaked Echidna",
   "scientific": "Tachyglossus aculeatus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,11 +12,11 @@
       "white": "#FAFAF9",
       "eye": "#171717"
     },
-    "background": "#DCD6A9",
+    "background": "#DED69D",
     "background_name": "soft straw",
     "background_oklch": [
       0.87,
-      0.06,
+      0.075,
       101.2
     ],
     "accent": null,
@@ -66,7 +66,7 @@
       },
       {
         "label": "Lifespan",
-        "value": "Up to 45 yrs",
+        "value": "to 45 yrs",
         "source": [
           1
         ]
@@ -104,18 +104,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Tachyglossus_aculeatus",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,24 +140,29 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "c2579edb5b6a4fa2/f2dccba6209f3601"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",
     "actions": [
       "pose",
       "idle",
-      "walk"
+      "walk",
+      "sniff"
     ],
-    "status": "planned"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {

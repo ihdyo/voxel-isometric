@@ -2,7 +2,7 @@
   "code": "000060",
   "common": "Giant Anteater",
   "scientific": "Myrmecophaga tridactyla",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,11 +12,11 @@
       "tail": "#44403B",
       "eye": "#171717"
     },
-    "background": "#E0D5A8",
+    "background": "#E3D59C",
     "background_name": "soft straw",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.871,
+      0.075,
       95.9
     ],
     "accent": null,
@@ -86,7 +86,7 @@
       ]
     },
     "diet": {
-      "text": "Up to 30,000 ants and termites a day, flicked up at 150 times per minute with a sticky 60-cm tongue.",
+      "text": "Up to 30,000 ants and termites a day, lapped up 150 times a minute by a 60 cm sticky tongue.",
       "source": [
         1
       ]
@@ -99,23 +99,12 @@
         ]
       },
       {
-        "text": "It walks on its knuckles with its huge front claws tucked inward so they stay razor-sharp for tearing termite mounds.",
+        "text": "It walks on its knuckles, tucking its huge front claws in so they stay sharp for termite mounds.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side.jpg",
-      "author": "Pending Wikimedia Commons selection",
-      "licence": "CC0 / CC BY",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Myrmecophaga_tridactyla",
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,29 +140,34 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "1ff5800af01804c5/8e483f834c276451"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000050 to 000075); biological data sourced from ADW and IUCN Red List."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",
     "actions": [
       "pose",
       "idle",
-      "walk"
+      "walk",
+      "sniff"
     ],
-    "status": "planned"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {
-      "common": "Trenggiling Raksasa (Giant Anteater)",
-      "kicker": "Mamalia · Keluarga trenggiling raksasa",
+      "common": "Pemakan Semut Raksasa",
+      "kicker": "Mamalia · Keluarga pemakan semut",
       "stats": [
         {
           "label": "Panjang",

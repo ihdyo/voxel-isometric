@@ -8,8 +8,8 @@
 
 - [x] Phase 1 · Research: `docs/animal-info.md`, `docs/references.md`, 2 photo(s) in `assets/photos/`
 - [x] Phase 2 · Modelling: `docs/voxel-model.md`, `blender/model.py`, .blend **current**
-- [x] Phase 3 · LOW preview approved by the owner (2026-11-17) · sheet `_system/cache/preview/000021/000021 · preview sheet.png`
-- [x] Phase 4 · Export package: 5 of 5 (render.bat renders the masters and the loop; render.bat, P builds the GIF, the cards and the stock JPEG)
+- [x] Phase 3 · LOW preview approved by the owner (2026-11-22) · sheet `_system/cache/preview/000021/000021 · preview sheet.png`
+- [x] Phase 4 · Export package: 5 of 5 (voxel.bat renders the masters and the loop; voxel.bat, P builds the GIF, the cards and the stock JPEG)
 - [ ] Phase 5 · Registered in `05 Publish/Voxel Fauna · Registry.xlsx`
 - [ ] Phase 6 · Approved by the owner
 
@@ -37,19 +37,18 @@
 
 ## Look
 
-- Background: `#F4CBAF` (warm-sand peach): Warm sand and shallow water, the complement of the dolphin's blue-grey.
+- Background: `#FCC8A5` (warm-sand peach): Warm sand and shallow water, the complement of the dolphin's blue-grey.
 - Palette: grey `#90A1B9`, back `#62748E`, belly `#F1F5F9`, eye `#0A0A0A`
-- Photo on the information artwork: `assets/photos/01-face.jpg` (NOAA Fisheries, Public domain)
 
 ## Files
 
 | Path | What |
 |---|---|
-| `animal.json` | source of truth: names, look, the card copy and its sources, the photo, stock metadata, approvals |
+| `animal.json` | source of truth: names, look, the card copy and its sources, stock metadata, approvals |
 | `docs/animal-info.md` | the full biological documentation, every statement sourced |
 | `docs/voxel-model.md` | the voxel brief: palette, proportions, parts, features (attach it with `key-prompt.md` to write `model.py`) |
 | `docs/references.md` | every source and every photograph with author and licence |
-| `assets/photos/` | genuine photographs: modelling references and the information artwork's photo |
+| `assets/photos/` | genuine photographs: modelling references (never on the artwork) |
 | `blender/model.py` | the voxel model (source of truth for the .blend) |
 | `blender/000021 · Bottlenose Dolphin.blend` | the editable Blender project, built from model.py |
 | `blender/build.json`, `blender/README.md` | the build stamp and its summary |

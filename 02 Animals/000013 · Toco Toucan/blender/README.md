@@ -11,7 +11,7 @@
 | `000013 · Toco Toucan · Rig.glb` | the same rig and actions as glTF binary (Y up, one animation per action) |
 | `rig.json` | the rig's stamp: plan, bones, actions, the still and motion hashes |
 
-- Build: **current**, built 2026-11-21T16:56:05
-- Animation rig: **current**, bird plan, 11 bones, rigged 2026-11-21T16:56:10
+- Build: **current**, built 2026-11-21T19:46:54
+- Animation rig: **current**, bird plan, 11 bones, rigged 2026-11-22T08:57:00
 - Model: posed size 22.6 x 10.8 x 21.8 voxels (L x W x H), 1123 voxels, colours bill, bill_low, body, eye, feet, ring, throat, vent, parts beak, body, foot_l, foot_r, head, leg_l, leg_r, tail, wing_l, wing_r; turned beak, head, tail, wing_l
 - Standards 2.3, rig `iso_top`, geometry `mob`, Blender 5.3.0

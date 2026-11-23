@@ -12,12 +12,12 @@
       "eye": "#0A0A0A",
       "paw": "#57534D"
     },
-    "background": "#B9E0C0",
+    "background": "#B1E3BB",
     "background_name": "eucalyptus sage",
     "background_oklch": [
       0.87,
-      0.06,
-      150
+      0.075,
+      150.2
     ],
     "accent": null,
     "why": "The grey-green of the eucalyptus leaves it eats and sleeps in.",
@@ -104,18 +104,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-in-tree.jpg",
-      "author": "Les Anderson",
-      "licence": "CC0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Koala-bear-sunlight_(Unsplash).jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,9 +140,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "9e9b8c0ec6a0670c/88e029a8259fe2c3"
+    "preview_key": "59fb91e3a296a6a3/d963c08be89f9a4b"
   },
   "notes": [
     "Example animal seeded 2026-11-16 (owner: 'generate at least 10 example animals'); facts from ADW, IUCN and cited papers."

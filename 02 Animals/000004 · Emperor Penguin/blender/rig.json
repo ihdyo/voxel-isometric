@@ -1,10 +1,10 @@
 {
  "code": "000004",
- "rigged": "2026-11-21T16:55:03",
+ "rigged": "2026-11-22T08:51:30",
  "blender": "5.3.0",
- "still_built": "2026-11-21T16:54:58",
+ "still_built": "2026-11-21T19:44:12",
  "motion_hash": "83120f9a0525bd0d",
- "rig_engine": "78ec5c9923cbc596",
+ "rig_engine": "4bfb0382aa1b12db",
  "plan": "bird",
  "bones": 8,
  "fps": 24,

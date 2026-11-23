@@ -1,0 +1,47 @@
+{
+ "code": "000063",
+ "rigged": "2026-11-22T09:35:05",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T02:29:06",
+ "motion_hash": "42be9b22eb8aa638",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "walker",
+ "bones": 12,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "walk": 48,
+  "swim": 32
+ },
+ "blend": "000063 \u00b7 American Beaver \u00b7 Rig.blend",
+ "glb": "000063 \u00b7 American Beaver \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 3.882420121997546,
+  "box_size": [
+   2.717694085398282,
+   2.078526319935918
+  ]
+ },
+ "vertices": 1760,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "muzzle",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

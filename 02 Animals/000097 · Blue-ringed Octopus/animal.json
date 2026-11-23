@@ -2,7 +2,7 @@
   "code": "000097",
   "common": "Blue-ringed Octopus",
   "scientific": "Hapalochlaena lunulata",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,11 +13,11 @@
       "sucker": "#FEF3C6",
       "eye": "#171717"
     },
-    "background": "#DCD6A9",
+    "background": "#CBC38A",
     "background_name": "soft straw",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.81,
+      0.076,
       101.2
     ],
     "accent": null,
@@ -81,7 +81,7 @@
       }
     ],
     "habitat": {
-      "text": "Shallow coral reefs, tide pools, and rubble flats across northern Australia, Indonesia, and the Coral Triangle.",
+      "text": "Shallow coral reefs, tide pools and rubble flats from northern Australia to Indonesia.",
       "source": [
         1
       ]
@@ -100,23 +100,12 @@
         ]
       },
       {
-        "text": "Carries symbiotic bacteria that produce tetrodotoxin, a potent neurotoxin over 1,000 times stronger than cyanide.",
+        "text": "Bacteria in its body make tetrodotoxin, a nerve poison far deadlier than cyanide.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -153,25 +142,29 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "abb7c51f2c9e0542/c371b93debf06f52"
   },
   "notes": [
-    "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
+    "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research.",
+    "TO VERIFY before the final (2026-11-21 recheck): check the IUCN status of Hapalochlaena lunulata (assessed?)"
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
     "plan": "walker",
     "actions": [
       "pose",
       "idle",
-      "crawl",
-      "flash"
+      "walk"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {

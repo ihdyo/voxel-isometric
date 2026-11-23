@@ -1,0 +1,42 @@
+{
+ "code": "000087",
+ "rigged": "2026-11-22T10:29:37",
+ "blender": "5.3.0",
+ "still_built": "2026-11-22T09:48:43",
+ "motion_hash": "f160a8a26878184f",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "swimmer",
+ "bones": 8,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48,
+  "swim": 32
+ },
+ "blend": "000087 \u00b7 Humpback Whale \u00b7 Rig.blend",
+ "glb": "000087 \u00b7 Humpback Whale \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 6.794554664345601,
+  "box_size": [
+   4.756188265041921,
+   3.9261712431907654
+  ]
+ },
+ "vertices": 3174,
+ "groups": [
+  "body",
+  "flipper_l",
+  "flipper_r",
+  "flukes",
+  "head",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

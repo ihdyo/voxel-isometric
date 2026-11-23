@@ -2,7 +2,7 @@
   "code": "000090",
   "common": "Beluga Whale",
   "scientific": "Delphinapterus leucas",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -11,12 +11,12 @@
       "lip": "#D6D3D1",
       "eye": "#171717"
     },
-    "background": "#AFDBF7",
+    "background": "#A7DCFD",
     "background_name": "soft sky blue",
     "background_oklch": [
       0.87,
-      0.06,
-      236.1
+      0.071,
+      236.3
     ],
     "accent": null,
     "why": "A crisp pale polar-sky blue that gives clean contrast around the pure snow-white skin.",
@@ -29,7 +29,7 @@
     }
   },
   "info": {
-    "kicker": "Mammal · Monodontid whale family",
+    "kicker": "Mammal · Narwhal family",
     "classification": {
       "kingdom": "Animalia",
       "phylum": "Chordata",
@@ -72,7 +72,7 @@
       },
       {
         "label": "Pregnancy",
-        "value": "14–15 months",
+        "value": "14–15 mo",
         "source": [
           1
         ]
@@ -103,18 +103,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -151,25 +140,28 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "a37d09395ec44fbd/788706798e11c35f"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
     "plan": "swimmer",
     "actions": [
       "pose",
       "idle",
-      "swim",
-      "nod"
+      "swim"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "2026-11-21: model written; rigged and looped at LOW"
   },
   "i18n": {
     "id": {

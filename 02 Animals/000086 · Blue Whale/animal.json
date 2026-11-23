@@ -2,7 +2,7 @@
   "code": "000086",
   "common": "Blue Whale",
   "scientific": "Balaenoptera musculus",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -12,11 +12,11 @@
       "belly": "#DFF2FE",
       "eye": "#171717"
     },
-    "background": "#ACDDF4",
+    "background": "#A0DFFC",
     "background_name": "soft sky blue",
     "background_oklch": [
-      0.87,
-      0.06,
+      0.871,
+      0.075,
       228.3
     ],
     "accent": null,
@@ -73,7 +73,7 @@
       },
       {
         "label": "Pregnancy",
-        "value": "10–12 months",
+        "value": "~11 months",
         "source": [
           1
         ]
@@ -86,7 +86,7 @@
       ]
     },
     "diet": {
-      "text": "Almost exclusively krill—filtering up to 4 tonnes of tiny crustaceans per day through baleen plates.",
+      "text": "Almost only krill: up to 4 tonnes of tiny crustaceans a day, strained through baleen plates.",
       "source": [
         1
       ]
@@ -104,18 +104,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": null,
-      "author": null,
-      "licence": null,
-      "source": "Wikimedia Commons",
-      "url": null,
-      "centre": [
-        0.5,
-        0.5
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -152,25 +141,28 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "5c9e7b58038783d8/313524baac935739"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 000076 to 000100); facts compiled for Phase 1 Research."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-23 Final"
   ],
   "motion": {
     "plan": "swimmer",
     "actions": [
       "pose",
       "idle",
-      "swim",
-      "breach"
+      "swim"
     ],
-    "status": "proposed 2026-11-20, awaiting model.py and rig"
+    "status": "proposed 2026-11-22 (models reworked to the collection's standard), not approved yet"
   },
   "i18n": {
     "id": {

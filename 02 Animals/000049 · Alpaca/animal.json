@@ -2,7 +2,7 @@
   "code": "000049",
   "common": "Alpaca",
   "scientific": "Vicugna pacos",
-  "status": "Research",
+  "status": "Final",
   "facing": "+X",
   "look": {
     "palette": {
@@ -13,12 +13,12 @@
       "white": "#FAFAF9",
       "eye": "#1C1917"
     },
-    "background": "#F1C5E0",
+    "background": "#F7C1E3",
     "background_name": "soft orchid",
     "background_oklch": [
       0.87,
-      0.06,
-      341.6
+      0.075,
+      341.1
     ],
     "accent": null,
     "why": "A soft pastel blossom pink that accentuates the cloud-like fluffy cream fleece and gentle round face.",
@@ -42,14 +42,15 @@
       "species": "V. pacos"
     },
     "conservation": {
-      "code": "DOM",
-      "status": "Domesticated",
+      "code": "NE",
+      "status": "Not Evaluated",
       "assessed": "2026",
       "trend": "stable",
       "source": [
         1,
         2
-      ]
+      ],
+      "note": "domestic: the IUCN does not assess domestic animals"
     },
     "stats": [
       {
@@ -75,51 +76,40 @@
       },
       {
         "label": "Pregnancy",
-        "value": "335–345 days",
+        "value": "~11 months",
         "source": [
           1
         ]
       }
     ],
     "habitat": {
-      "text": "High-altitude Andean wetlands (bofedales) and puna grasslands at 3,500–5,000 m in Peru, Bolivia, Chile and Ecuador.",
+      "text": "High Andean wetlands and puna grasslands at 3,500–5,000 m in Peru, Bolivia and Chile.",
       "source": [
         1,
         2
       ]
     },
     "diet": {
-      "text": "Tender highland grasses, sedges, hay and leaves clipped gently without uprooting pasture plants.",
+      "text": "Soft highland grasses, sedges and leaves, nibbled without pulling up the roots.",
       "source": [
         1
       ]
     },
     "facts": [
       {
-        "text": "Bred for over 5,000 years from the wild vicuña specifically for its luxuriously soft, hypoallergenic fleece—not as a pack animal.",
+        "text": "Bred over 5,000 years ago from the wild vicuña for its soft fleece, not to carry loads.",
         "source": [
           1,
           2
         ]
       },
       {
-        "text": "Unlike the llama's long banana-shaped ears, alpacas have shorter, straight spear-shaped ears and a fluffy wool topknot.",
+        "text": "Llamas have long banana-shaped ears; alpacas have short, straight ones and a fluffy topknot.",
         "source": [
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-side-profile.jpg",
-      "author": "Mathias Appel",
-      "licence": "CC0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Alpaca_(30893280702).jpg",
-      "centre": [
-        0.5,
-        0.45
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -165,15 +155,19 @@
     ]
   },
   "approvals": {
-    "preview": null,
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": null
+    "preview_key": "0db8afc9ed47c573/e712184f89870bed"
   },
   "notes": [
     "Seeded 2026-11-20 from Voxel Fauna · Registry.xlsx (batch 036-050); facts from ADW, IUCN Red List and peer-reviewed literature."
   ],
   "history": [
-    "2026-11-20 Research (folder created)"
+    "2026-11-20 Research (folder created)",
+    "2026-11-21 Modelling",
+    "2026-11-21 Preview",
+    "2026-11-22 Preview approved",
+    "2026-11-22 Final"
   ],
   "motion": {
     "plan": "walker",

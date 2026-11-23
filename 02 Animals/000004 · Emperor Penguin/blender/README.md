@@ -11,7 +11,7 @@
 | `000004 · Emperor Penguin · Rig.glb` | the same rig and actions as glTF binary (Y up, one animation per action) |
 | `rig.json` | the rig's stamp: plan, bones, actions, the still and motion hashes |
 
-- Build: **current**, built 2026-11-21T16:54:58
-- Animation rig: **current**, bird plan, 8 bones, rigged 2026-11-21T16:55:03
+- Build: **current**, built 2026-11-21T19:44:12
+- Animation rig: **current**, bird plan, 8 bones, rigged 2026-11-22T08:51:30
 - Model: posed size 14.7 x 19.6 x 27.8 voxels (L x W x H), 2655 voxels, colours bill, black, cream, white, yellow, parts beak, body, flipper_l, flipper_r, foot_l, foot_r, head; turned beak, flipper_l, flipper_r, foot_l, foot_r, head
 - Standards 2.3, rig `iso_top`, geometry `mob`, Blender 5.3.0

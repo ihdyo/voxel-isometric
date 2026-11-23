@@ -14,12 +14,12 @@
       "belly": "#FAFAF9",
       "pupil": "#0A0A0A"
     },
-    "background": "#F4C5DA",
+    "background": "#FBC1DB",
     "background_name": "orchid pink",
     "background_oklch": [
       0.87,
-      0.06,
-      350
+      0.074,
+      349.8
     ],
     "accent": null,
     "why": "Orchid pink, the complement of the frog's bright green.",
@@ -106,18 +106,7 @@
           1
         ]
       }
-    ],
-    "photo": {
-      "file": "assets/photos/01-on-stem.jpg",
-      "author": "Bernard Gagnon",
-      "licence": "CC0",
-      "source": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Red-eyed_tree_frog_in_Costa_Rica_01.jpg",
-      "centre": [
-        0.55,
-        0.42
-      ]
-    }
+    ]
   },
   "sources": [
     {
@@ -163,9 +152,9 @@
     ]
   },
   "approvals": {
-    "preview": "2026-11-17",
+    "preview": "2026-11-22",
     "final": null,
-    "preview_key": "6c8e9f927ec1f7af/3c5296f5e0357fe0"
+    "preview_key": "8739039a679b4d7f/fe9b24ea1628652e"
   },
   "notes": [
     "Seeded 2026-11-16 (owner: 'create another 10 animals', chose the mixed set incl. game mobs); facts from ADW, the IUCN assessment and cited papers; photos approved by the owner as a batch."

@@ -11,7 +11,7 @@
 | `000008 · Lion · Rig.glb` | the same rig and actions as glTF binary (Y up, one animation per action) |
 | `rig.json` | the rig's stamp: plan, bones, actions, the still and motion hashes |
 
-- Build: **current**, built 2026-11-21T16:55:26
-- Animation rig: **current**, walker plan, 17 bones, rigged 2026-11-21T16:55:31
+- Build: **current**, built 2026-11-22T09:57:38
+- Animation rig: **current**, walker plan, 17 bones, rigged 2026-11-22T10:12:24
 - Model: the pose moves the lowest point to z = -0.22: the engine sets the animal back on the ground; posed size 47.4 x 18.7 x 26.0 voxels (L x W x H), 5917 voxels, colours coat, eye, mane, muzzle, nose, parts body, ear_l, ear_r, head, leg_fl, leg_fr, leg_hl, leg_hr, mane, muzzle, shin_fl, shin_fr, shin_hl, shin_hr, tail, tail_tip; turned ear_l, ear_r, leg_fl, leg_fr, leg_hl, leg_hr, mane, shin_fl, shin_hl, tail, tail_tip
 - Standards 2.3, rig `iso_top`, geometry `mob`, Blender 5.3.0
