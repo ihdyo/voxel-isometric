@@ -1,4 +1,4 @@
-# Voxel Fauna · work log
+# Voxel Isometric · work log
 
 ## 2026-11-15 · Project initialised (Claude, with the owner's answers)
 - Read the brief (`00 TODO/voxel-isometric.txt`) and Nilant: `CLAUDE.md`, `README.md`, `STRUCTURE.md`, the studio
@@ -229,3 +229,18 @@ two files; commit to GitHub.
 - `studio.py`: settings table (paths, export copy, render, look), rebindable hotkeys, single-key home screen, ASCII header, export copy job (`render_jobs.collect_many`: masters, GIF, stock JPEG, PDFs, zip, CSVs; layout animal/flat/type; overwrite newer/always/never; fallback `_temp/`), approve job (type `approve`), new animal, tools, open folder, help; command line `collect`, `approve`, `set`, `get`, `vf`, `verify`, `doctor`, `new`.
 - `vflib.py`: `HUMAN`, `MODULE`, `TEMP_DIR`, `read_settings`, `write_settings`; Blender found by `find_blender()` (settings, then the old text file); animals folder from `paths.animals`. `vf.py` and `stock.py` only changed messages and the status file path.
 - Docs updated: CLAUDE.md, README, STRUCTURE, key-prompt, the skill, 01 Guide, 02 Animals and 05 Publish READMEs, `.gitignore` (module data and `_temp/`).
+
+## 2026-12-05 · Voxel Isometric (Claude, the owner's list)
+- **Restructure:** `02 Animals` → `02 Voxels/01 Fauna` (moved with PowerShell: Git Bash was refused while a shell stood inside
+  it), `02 Voxels/02 Flora` added; `_system/data/categories.json` (categories), `vflib` (`VOXELS`, `CATEGORIES`,
+  `category_of`, `template_dir`, `volumes`, `registry_path`), `vf.py new --category`, `list`/`STATUS.md` with the category,
+  `paths.animals` → `paths.voxels` (`VF_VOXELS`), every doc and per-item brief re-pointed (the briefs got `Category: fauna`).
+- **Key prompt:** `key-prompt.md` → `_for human_/key-prompt.md`, rewritten with a category switch (Part A common, B fauna,
+  C flora, D any other kind).
+- **Logo:** `nilant-wordmark-*.svg` deleted, `package._nilant` and the card front's top-right logo removed, the cover's
+  byline and `brand.json` cleaned, the 200 cards rebuilt from the cached plates (`studio.py package all --parts card_en,card_id
+  --force`). The standards lock was not refreshed (it already differed in four files since 2026-11-21).
+- **Publishing:** `stock.CSV_FORMATS` (the Stock.rar format: Adobe quote-all in the volume file, CRLF; Shutterstock
+  `Filename,Description,Keywords,Categories,Editorial,Mature content,illustration`, LF, `Animals/Wildlife,Arts`), `publish.py`
+  (volume CSVs, Gumroad zips by version, the listing), `vf.py publish`, `gumroad.json` (versions and prices),
+  `registry.py` (three platforms, a Volumes sheet for Gumroad). The 202 generated CSVs are byte-identical to the owner's.

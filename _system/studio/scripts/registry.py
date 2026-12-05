@@ -1,19 +1,21 @@
-"""Voxel Fauna · the registry workbooks, styled like Nilant's Schedule & Metrics workbook: Arial, a dark header row,
-amber cells for typing, every other cell written by vf.py.
+"""Voxel Isometric · the registry workbooks: Arial, a dark header row, amber cells for typing, every other cell
+written by vf.py.
 
 Owner, 2026-11-21: "the registry excel should list the animal info. the platform target should listed in different
 excel files." So:
 
-    05 Publish/Voxel Fauna · Registry.xlsx                 Read Me + Animals: one row per species with its information
-                                                           (names, classification, IUCN, size, stats, habitat, diet,
-                                                           facts, colours, motion, status, approvals)
-    05 Publish/Platforms/Voxel Fauna · <Platform>.xlsx     one workbook per platform: Read Me (its rules), Items (what
-                                                           goes there, per animal, with the upload state) and its
-                                                           Publish Log
+    05 Publish/<Collection> · Registry.xlsx               Read Me + Animals: one row per item of a category with its
+                                                          information (Voxel Fauna · Registry.xlsx for the fauna: names,
+                                                          classification, IUCN, size, stats, habitat, diet, facts,
+                                                          colours, motion, status, approvals)
+    05 Publish/Platforms/Voxel Isometric · <Platform>.xlsx   one workbook per platform (Adobe Stock, Shutterstock,
+                                                          Gumroad; owner 2026-12-05: no others for now): Read Me (its
+                                                          rules), Items (per item, with the upload state), Publish Log
+                                                          (and, for Gumroad, Volumes: the packs and their prices)
 
-    upsert(folder, a)     the animal's registry row and its rows in every platform workbook (typed cells kept)
+    upsert(folder, a)     the item's registry row and its rows in every platform workbook (typed cells kept)
     log(ids, a, platform, action, link, note)   one dated row per item in that platform's Publish Log, the item's
-                                                state set, and a row in 05 Publish/Voxel Fauna · Publish Log.md
+                                                state set, and a row in 05 Publish/Voxel Isometric · Publish Log.md
 """
 import datetime
 import os
@@ -53,22 +55,18 @@ PLATFORMS = [
          format="JPEG, sRGB (a separate category takes transparent PNG)", min="4 MP", max="100 MP, 45 MB",
          rules="Title up to 200 characters; up to 49 keywords, the first 10 matter most; tick 'Created using generative "
                "AI tools' only if such tools made or changed the subject (these Blender renders: no); near-duplicates "
-               "of one subject may be refused as similar content", link="https://helpx.adobe.com/stock/contributor.html"),
+               "of one subject may be refused as similar content. CSV: 05 Publish/Stock/Adobe Stock (<first> - <last>).csv",
+         link="https://helpx.adobe.com/stock/contributor.html"),
     dict(name="Shutterstock", kind="stock", use="Second stock channel", format="JPEG (or TIFF without layers)",
-         min="4 MP", max="", rules="Highest JPEG quality; illustrations flagged as such in the upload form",
+         min="4 MP", max="", rules="Highest JPEG quality; two categories (the CSV: Animals/Wildlife,Arts); flagged as "
+               "an illustration, not editorial, not mature. CSV: 05 Publish/Stock/Shutterstock (<first> - <last>).csv",
          link="https://submit.shutterstock.com/"),
-    dict(name="Freepik", kind="stock", use="Strong demand for 3D and isometric illustrations",
-         format="Check the contributor portal", min="", max="",
-         rules="Verify current requirements and the AI declaration before the first upload",
-         link="https://contributor.freepik.com/"),
-    dict(name="Dreamstime", kind="stock", use="Easy to join, non-exclusive", format="JPEG", min="3 MP (check)", max="",
-         rules="Verify before upload", link="https://www.dreamstime.com/sell-stock-photos-images"),
-    dict(name="Gumroad", kind="package", use="Direct sales: one pack per animal or per set",
-         format="The export package in a .zip (05 Publish/Gumroad)", min="", max="",
-         rules="Licence text and pricing are the owner's; the brand goes on the cover and listing, not in the images",
+    dict(name="Gumroad", kind="package", use="Direct sales: one product per volume of 100 items, three versions",
+         format="Zips per version: Basic (renders + loop), Plus (+ A5 cards), Pro (+ Blender files); 05 Publish/Gumroad",
+         min="", max="",
+         rules="Prices in _system/data/gumroad.json (vf.py publish writes the listing text with them); the licence "
+               "text is the owner's; the brand goes on the cover and listing, not in the images",
          link="https://gumroad.com/"),
-    dict(name="Creative Market", kind="package", use="Bundles of the collection (like Gumroad)", format="ZIP",
-         min="", max="", rules="Shop approval needed; verify current terms", link="https://creativemarket.com/sell"),
 ]
 PLATFORM_NAMES = [p["name"] for p in PLATFORMS]
 
@@ -106,15 +104,17 @@ def _readme(ws, title, intro, rows):
 
 
 # ---- the registry: the animals ----------------------------------------------------------------------------------------
-def build():
+def build(key=None):
+    key = key or VL.DEFAULT_CATEGORY
     wb = Workbook()
-    _readme(wb.active, f"{ST.COLLECTION} · Registry",
-            "Every animal of the collection with its information. Amber cells are yours to type in; every other cell is "
+    _readme(wb.active, f"{VL.collection(key)} · Registry",
+            "Every item of the collection with its information. Amber cells are yours to type in; every other cell is "
             "written by `python _system/studio/scripts/vf.py register <code>` from the animal's animal.json (the source "
             "of truth: fix a fact there, then register again). Where each item is published lives in the platform "
-            "workbooks, 05 Publish/Platforms/Voxel Fauna · <Platform>.xlsx.",
+            "workbooks, 05 Publish/Platforms/Voxel Isometric · <Platform>.xlsx.",
             [("Convention", "Value"),
-             ("Animal code", "six digits (000001, 000002, ...): the folder 02 Animals/<code> · <Common name>"),
+             ("Code", "six digits, one running number across the whole library (000001, 000002, ...): the folder "
+                            f"{VL.rel(VL.category(key)['dir'])}/<code> · <Common name>"),
              ("Image ID", "VF-{code}-{item}  e.g. VF-000001-MASTER-DYN; the stock image VF-{code}-STOCK"),
              ("Statuses", " → ".join(ST.STATUSES)),
              ("Background", "one OKLCH chroma for every animal, its own hue (vf_standards.BACKGROUND_RULE)"),
@@ -126,9 +126,10 @@ def build():
                            "their state, and its Publish Log (vf.py log <code or Image ID> <platform> <action>).")])
     ws = wb.create_sheet("Animals")
     _style_header(ws, ANIMALS)
-    os.makedirs(os.path.dirname(VL.REGISTRY), exist_ok=True)
-    wb.save(VL.REGISTRY)
-    return VL.REGISTRY
+    path = VL.registry_path(key)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    wb.save(path)
+    return path
 
 
 def _row_of(ws, key):
@@ -180,7 +181,7 @@ def animal_row(folder, animal):
 
 # ---- the platform workbooks ------------------------------------------------------------------------------------------
 def platform_path(name):
-    return os.path.join(PLATFORM_DIR, f"{ST.COLLECTION} · {name}.xlsx")
+    return os.path.join(PLATFORM_DIR, f"{VL.LIBRARY} · {name}.xlsx")
 
 
 def _platform(name):
@@ -191,16 +192,16 @@ def build_platform(p):
     wb = Workbook()
     what = ("the stock image only (VF-<code>-STOCK.jpg, the whole dynamic master as an sRGB JPEG with its title and "
             "keywords; the upload CSVs are in 05 Publish/Stock)" if p["kind"] == "stock" else
-            "the whole export package (two masters, the loop GIF, the English and Indonesian cards; the zip is in "
-            "05 Publish/Gumroad)")
-    _readme(wb.active, f"{ST.COLLECTION} · {p['name']}",
+            "the export package in volumes of 100 items and three versions (two masters and the loop GIF; plus the "
+            "English and Indonesian cards; plus the Blender files; the zips are in 05 Publish/Gumroad)")
+    _readme(wb.active, f"{VL.LIBRARY} · {p['name']}",
             f"What goes to {p['name']}: {what}. Amber cells are yours; every other cell is written by "
             "`vf.py register <code>` (the items) and `vf.py log <code or Image ID> \"" + p["name"] + "\" <action>` (the "
             "Publish Log, which also sets the item's State).",
             [("Rule", "Value"), ("Use", p["use"]), ("Format", p["format"]), ("Minimum", p["min"] or "-"),
              ("Maximum", p["max"] or "-"), ("Rules", p["rules"]), ("Link", p["link"]),
-             ("Read on", f"{datetime.date.today().isoformat()}; check before a big batch (01 Guide/Voxel Fauna · "
-                         "Stock Platforms.md): the rules change"),
+             ("Read on", f"{datetime.date.today().isoformat()}; check before a big batch (01 Guide/Voxel Isometric · "
+                         "Platforms.md): the rules change"),
              (None, None), ("Sheet", "What it holds"),
              ("Items", "One row per item and animal; set State as you upload (" + STATES.replace(",", ", ") + ")."),
              ("Publish Log", "One dated row per upload event, written by vf.py log.")])
@@ -232,16 +233,17 @@ def items_for(folder, animal, kind):
 
 def upsert(folder, animal):
     """The animal's registry row and its rows in every platform workbook. Returns the number of rows written."""
-    if not os.path.exists(VL.REGISTRY):
-        build()
-    wb = load_workbook(VL.REGISTRY)
+    reg = VL.registry_path(VL.category_of(folder))
+    if not os.path.exists(reg):
+        build(VL.category_of(folder))
+    wb = load_workbook(reg)
     if "Animals" not in wb.sheetnames or wb["Animals"].cell(row=1, column=3).value != ANIMALS[2][0]:
         wb.close()
-        build()                                   # the old layout (images and platforms inside): rebuilt fresh
-        wb = load_workbook(VL.REGISTRY)
+        build(VL.category_of(folder))             # the old layout (images and platforms inside): rebuilt fresh
+        wb = load_workbook(reg)
     ws = wb["Animals"]
     _write(ws, _row_of(ws, animal["code"]), ANIMALS, animal_row(folder, animal))
-    wb.save(VL.REGISTRY)
+    wb.save(reg)
     n = 1
     for p in PLATFORMS:
         path = platform_path(p["name"])
@@ -259,7 +261,7 @@ def upsert(folder, animal):
     return n
 
 
-LOG_MD = os.path.join(VL.PUBLISH, "Voxel Fauna · Publish Log.md")
+LOG_MD = os.path.join(VL.PUBLISH, f"{VL.LIBRARY} · Publish Log.md")
 
 
 def log(ids, animal, platform, action, link="", note=""):
@@ -293,11 +295,11 @@ def log(ids, animal, platform, action, link="", note=""):
     return len(ids)
 
 
-LOG_HEADER = """# Voxel Fauna · Publish Log
+LOG_HEADER = """# Voxel Isometric · Publish Log
 
-Every upload event, newest at the bottom, the way Nilant's workbook records each upload in its Schedule. Written by
+Every upload event, newest at the bottom. Written by
 `python _system/studio/scripts/vf.py log <code or Image ID> <platform> <action> [--link URL] [--note "..."]`, which also
-adds the row to the platform's workbook (`05 Publish/Platforms/Voxel Fauna · <Platform>.xlsx`, Publish Log) and sets
+adds the row to the platform's workbook (`05 Publish/Platforms/Voxel Isometric · <Platform>.xlsx`, Publish Log) and sets
 the item's State there. Actions: Submitted, Accepted, Rejected, Live, Removed, Updated. Note refusal reasons: they
 shape the next uploads.
 
@@ -307,20 +309,50 @@ shape the next uploads.
 
 
 def refresh_animals(folders=None):
-    """Every animal's row in the registry (rebuilt from each animal.json); typed Notes are kept. The platform
-    workbooks are untouched (an animal gets its platform rows at `vf.py register`, once its package exists)."""
-    if not os.path.exists(VL.REGISTRY):
-        build()
-    wb = load_workbook(VL.REGISTRY)
-    if "Animals" not in wb.sheetnames or wb["Animals"].cell(row=1, column=3).value != ANIMALS[2][0]:
-        wb.close()
-        build()
-        wb = load_workbook(VL.REGISTRY)
-    ws = wb["Animals"]
+    """Every item's row in its category's registry (rebuilt from each animal.json); typed Notes are kept. The platform
+    workbooks are untouched (an item gets its platform rows at `vf.py register`, once its package exists)."""
     n = 0
-    for folder in folders or VL.animal_dirs():
-        animal = VL.load(folder)
-        _write(ws, _row_of(ws, animal["code"]), ANIMALS, animal_row(folder, animal))
-        n += 1
-    wb.save(VL.REGISTRY)
+    for key in VL.CATEGORIES:
+        mine = [d for d in (folders or VL.animal_dirs(key)) if VL.category_of(d) == key]
+        if not mine:
+            continue
+        reg = VL.registry_path(key)
+        if not os.path.exists(reg):
+            build(key)
+        wb = load_workbook(reg)
+        if "Animals" not in wb.sheetnames or wb["Animals"].cell(row=1, column=3).value != ANIMALS[2][0]:
+            wb.close()
+            build(key)
+            wb = load_workbook(reg)
+        ws = wb["Animals"]
+        for folder in mine:
+            animal = VL.load(folder)
+            _write(ws, _row_of(ws, animal["code"]), ANIMALS, animal_row(folder, animal))
+            n += 1
+        wb.save(reg)
     return n
+
+
+VOLUMES = [("Volume", 22, False), ("Version", 10, False), ("Items", 8, False), ("Price (USD)", 12, False),
+           ("Zip", 70, False), ("Size (GB)", 10, False), ("State", 14, True), ("Link or platform ID", 40, True),
+           ("Notes", 36, True)]
+
+
+def write_volumes(cat, vol_no, dirs, rows):
+    """The Gumroad workbook's Volumes sheet: one row per volume and version (rows: [(version, price, zip, GB)]); the
+    amber State / link / notes cells are kept."""
+    p = _platform("Gumroad")
+    path = platform_path(p["name"])
+    if not os.path.exists(path):
+        build_platform(p)
+    wb = load_workbook(path)
+    if "Volumes" not in wb.sheetnames:
+        _style_header(wb.create_sheet("Volumes", 2), VOLUMES)
+    ws = wb["Volumes"]
+    label = f"{cat['collection']} Vol {vol_no:02d}"
+    for version, price, zipname, gb in rows:
+        r = next((i for i in range(2, ws.max_row + 1)
+                  if ws.cell(row=i, column=1).value == label and ws.cell(row=i, column=2).value == version), None)
+        r = r or ws.max_row + 1
+        _write(ws, r, VOLUMES, [label, version, len(dirs), price, zipname, round(gb, 2), "Not submitted", None, None])
+    wb.save(path)

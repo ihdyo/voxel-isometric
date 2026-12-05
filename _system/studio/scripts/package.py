@@ -57,7 +57,6 @@ FRONT = dict(
     safe=4.2,                # u: nothing readable closer to the trim than this (6.2 mm, over the 5 mm print rule)
     rhythm=2.0,              # u: the spacing unit; gaps between groups are multiples of it
     hero_bottom=86.0, stats=(89.0, 105.0), pair=(107.0, 120.0), band=125.0,   # u from the trim top
-    logo=2.2,                # u: the Nilant wordmark's height, top right on the kicker line
     model=(0.92, 0.96),      # the model with its shadow at most this share of the hero band's width, height
     particles=dict(count=12, size=(0.5, 1.5), gap=3.0,        # u; the family's own tints (none near white), mixed
                    shades=("400", "500", "600"),               # shapes
@@ -226,11 +225,9 @@ def _front(animal, A, lang, cut_png, master_png, W, H, b, u):
 
     with language(lang) as L:
         info = A["info"]
-        # ---- the top line: the kicker on the left, the Nilant wordmark on the right
+        # ---- the top line: the kicker (no logo on the front; owner, 2026-12-05: remove the Nilant wordmark everywhere)
         y = Y(FRONT["margin"])
         pen.text(X0, y, info.get("kicker", "").upper(), fs_small, C["sci"], tr)
-        nl = _nilant(FRONT["logo"] * u, C["bg"])
-        canvas.alpha_composite(nl, (int(X1 - nl.width), int(y + 0.5 * fs_small.size - nl.height / 2)))
         need(C["sci"], C["bg"], "body", "the kicker")
         # ---- the name, the scientific name and the IUCN chip
         y += fs_small.size + R
@@ -394,20 +391,6 @@ def _front(animal, A, lang, cut_png, master_png, W, H, b, u):
     return canvas.convert("RGB"), errors
 
 
-def _nilant(height_px, bg):
-    """The Nilant wordmark alone ("nilant", no head; owner 2026-11-17), the dark-type version on a light background,
-    the white on a dark one, trimmed to its ink and scaled with the aspect ratio locked."""
-    import fitz
-    name = "nilant-wordmark-on-light.svg" if ink_on(bg) != (255, 255, 255) else "nilant-wordmark-on-dark.svg"
-    page = fitz.open(os.path.join(VL.DESIGN, "Logo", name))[0]
-    z = 4 * height_px / page.rect.height
-    pm = page.get_pixmap(matrix=fitz.Matrix(z, z), alpha=True)
-    im = Image.open(io.BytesIO(pm.tobytes("png"))).convert("RGBA")
-    im = im.crop(im.getchannel("A").getbbox())
-    h = max(1, round(height_px))
-    return im.resize((max(1, round(im.width * h / im.height)), h), Image.LANCZOS)
-
-
 def _logo(height_px):
     import fitz
     doc = fitz.open(LOGO)
@@ -471,8 +454,9 @@ def card_pdf(animal, folder, lang, cut_dyn, master_block, out_pdf, strict=True):
             page.set_trimbox(fitz.Rect(bl * pt, bl * pt, Wp - bl * pt, Hp - bl * pt))
         except Exception:
             pass
-    doc.set_metadata(dict(title=f"{animal['common']} · Voxel Fauna card ({lang.upper()})", author="ihdyo",
-                          subject=f"{animal['code']} · {animal['scientific']}", creator="Voxel Fauna package.py"))
+    coll = VL.collection(VL.category_of(folder))
+    doc.set_metadata(dict(title=f"{animal['common']} · {coll} card ({lang.upper()})", author="ihdyo",
+                          subject=f"{animal['code']} · {animal['scientific']}", creator=f"{VL.LIBRARY} package.py"))
     os.makedirs(os.path.dirname(out_pdf), exist_ok=True)
     doc.save(out_pdf, garbage=3, deflate=True)
     previews = []

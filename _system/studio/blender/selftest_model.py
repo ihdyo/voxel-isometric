@@ -2,7 +2,7 @@
 end: stacked boxes, sections turned at their joints with parents, a face painted flat, block ears, an asymmetric
 step after the mirror.
 Used only by `python _system/studio/scripts/vf.py selftest`; its renders go to _system/cache/selftest/.
-Palette keys: fur, belly, dark (see SELFTEST_LOOK in scripts/vf.py). Same file as the worked example in key-prompt.md.
+Palette keys: fur, belly, dark (see SELFTEST_LOOK in scripts/vf.py). Same file as the worked example in _for human_/key-prompt.md (Part A7).
 """
 
 

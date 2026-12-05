@@ -1,4 +1,4 @@
-# Voxel Fauna · open items
+# Voxel Isometric · open items
 
 ## Done
 - 2026-11-15 · The look approved by the owner: rig `iso_top` + geometry `merged`
@@ -107,3 +107,12 @@ and expression of the animals like walking, and other animation that usualy the 
 - [ ] **Owner:** review 000026–000100 in `02 Animals/_preview/` (before: `_system/cache/before-2026-11-22/lineups/`),
   then `vf.py approve <code> preview` for the ones you like; check the flagged facts (`notes` in each animal.json:
   the Galapagos tortoise's status, the clownfish's and blue-ringed octopus's assessments, the white rhino's name).
+
+## 2026-12-05 · Open after the restructure
+- [ ] **Flora needs its own engine pieces** before more than the first example: a section list of its own in
+  `vf_standards.SECTION_STEMS` (`stem`, `leaf`, `petal`, `root`), a swaying motion plan in `vf_rig.py`, and a card layout that
+  does not say "On the menu" for a plant. The key prompt's Part C borrows the animal stems until then.
+- [ ] The owner's pricing check: Basic $19 / Plus $39 / Pro $79 (`_system/data/gumroad.json`) is a judgement from comparable
+  packs; adjust after the first sales. The licence text and the Gumroad cover are the owner's.
+- [ ] Relock the standards after the owner has seen the cards without the logo (`package.py`, and the earlier drift in
+  `vf_standards`, `vf_color`, `infographic`, `vf_rig`): `vf.py lock "..."`, `vf.py standards --write`.

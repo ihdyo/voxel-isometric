@@ -1,12 +1,12 @@
 @echo off
 rem ============================================================================================================
-rem  VOXEL FAUNA  -  the one script. Double-click it.
+rem  VOXEL ISOMETRIC  -  the one script. Double-click it.
 rem
-rem  Build, preview and render every animal, package it, copy the finished files out, approve, verify, set up: all
+rem  Build, preview and render every item (fauna, flora ...), package it, copy the finished files out, approve, verify, set up: all
 rem  from one menu (studio.py draws it), offline: no internet, no Claude. Press the key shown in [brackets].
 rem    RENDER   B build .blend   L LOW previews   U ULTRA masters + loop   R rig + loops
-rem    PUBLISH  P package (GIF, cards, stock JPEG, zip)   E export: copy chosen files to a folder (fallback: _temp)
-rem    MANAGE   A approve   N new animal   1 one animal, any step
+rem    PUBLISH  P package (GIF, cards, stock JPEG, volume CSVs + Gumroad packs)   E export: copy chosen files to a folder (fallback: _temp)
+rem    MANAGE   A approve   N new item   1 one animal, any step
 rem    CHECK    D dashboard   F one animal's files   V verify
 rem    TOOLS    T tools   O open a folder   S settings (every path and option, hotkeys)   H help   Q quit
 rem  Every variable is set inside the menu (S); this PC's settings live in module\settings.json beside this file.
@@ -14,10 +14,10 @@ rem  The module folder holds everything this script reads besides the code: head
 rem  settings.json, options.json, python_path.txt. Delete a file there to forget it.
 rem  Without the menu:  voxel.bat status | build | preview | final | package | rig | collect | approve | verify | set ...
 rem                     voxel.bat <command> --help lists every option;  voxel.bat vf <anything> runs the engine.
-rem  Guide: "Voxel Fauna - How to Use.md" in this folder.
+rem  Guide: "Voxel Isometric - How to Use.md" in this folder.
 rem ============================================================================================================
 setlocal EnableExtensions
-title Voxel Fauna
+title Voxel Isometric
 chcp 65001 >nul
 set "PYTHONIOENCODING=utf-8"
 cd /d "%~dp0"

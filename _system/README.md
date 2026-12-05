@@ -10,10 +10,13 @@
 | `studio/scripts/vf.py` | the command line (see `CLAUDE.md → Commands`) |
 | `studio/scripts/vflib.py` | paths, palette maths, Blender runner, IDs, the standards fingerprint |
 | `studio/scripts/infographic.py` | the information artwork composer (Pillow) |
-| `studio/scripts/registry.py` | the registry workbook |
-| `studio/scripts/stock.py` | stock JPEGs, upload CSVs, Gumroad zips |
-| `../_for human_/module/` | this PC's settings (`blender.exe`, the animals folder, the export folder), remembered choices and the ASCII header: set from `voxel.bat` > S |
+| `studio/scripts/registry.py` | the registry workbook and the platform workbooks (Adobe Stock, Shutterstock, Gumroad) |
+| `studio/scripts/stock.py` | the stock JPEG, the per-item upload CSVs and the platform CSV formats (`CSV_FORMATS`) |
+| `studio/scripts/publish.py` | volumes (100 items of a category): the stock CSVs, the Gumroad zips by version and the listing |
+| `../_for human_/module/` | this PC's settings (`blender.exe`, the voxels folder, the export folder), remembered choices and the ASCII header: set from `voxel.bat` > S |
 | `data/standards.lock.json` | fingerprint of the approved engine (`vf.py lock`, checked by `vf.py verify`) |
-| `data/brand.json` | the collection's names and the owner's publishing identity |
+| `data/categories.json` | the categories (fauna, flora, ...): folder, collection, volume size, stock categories, keywords |
+| `data/gumroad.json` | the Gumroad versions (Basic, Plus, Pro) and their prices |
+| `data/brand.json` | the library's names and the owner's publishing identity |
 | `log/` | `WORKLOG.md` (what happened), `DECISIONS.md` (what was decided, newest wins), `PLAN.md` (what is open) |
 | `cache/` | previews, information plates, selftest renders, Blender job logs; safe to delete, git-ignored |

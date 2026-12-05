@@ -1,4 +1,4 @@
-"""Voxel Fauna · studio: the one program behind _for human_/voxel.bat (build, render, package, copy out, approve, check,
+"""Voxel Isometric · studio: the one program behind _for human_/voxel.bat (build, render, package, copy out, approve, check,
 set up). The look of Nilant's footage_cli: an ASCII header, boxes, bars, single-key hotkeys.
 
 Press the key shown in [brackets] on the home screen (no Enter needed; Settings > K rebinds every key):
@@ -57,7 +57,7 @@ except ImportError:                                         # pragma: no cover
 ST = VL.ST
 OPTIONS_FILE = os.path.join(VL.MODULE, "options.json")
 HEADER_FILE = os.path.join(VL.MODULE, "header.txt")
-GUIDE_FILE = os.path.join(VL.HUMAN, "Voxel Fauna · How to Use.md")
+GUIDE_FILE = os.path.join(VL.HUMAN, "Voxel Isometric · How to Use.md")
 VF_PY = os.path.join(VL.HERE, "vf.py")
 
 
@@ -65,7 +65,7 @@ VF_PY = os.path.join(VL.HERE, "vf.py")
 # (key, group, label, kind, default, hint, choices)   kind: path (a file), dir (a folder), bool, choice, text
 # Stored flat in _for human_/module/settings.json; paths.python lives in module/python_path.txt (voxel.bat reads it first).
 SETTINGS = (
-    ("paths.animals", "Paths", "Animals folder (02 Animals)", "dir", "", "empty = 02 Animals beside the scripts; applies next start", None),
+    ("paths.voxels", "Paths", "Voxels folder (02 Voxels)", "dir", "", "empty = 02 Voxels beside the scripts; applies next start", None),
     ("paths.blender", "Paths", "Blender (blender.exe)", "path", "", "empty = found automatically (regular installs)", None),
     ("paths.python", "Paths", "Python (python.exe)", "path", "", "needs Pillow, openpyxl, PyMuPDF; voxel.bat finds one itself", None),
     ("paths.export", "Export copy", "Copy files to", "dir", "", "empty or not reachable = the _temp folder in this project", None),
@@ -100,7 +100,7 @@ ACTIONS = (
     ("package", "P", "Package: GIF, cards, stock", "PUBLISH"),
     ("collect", "E", "Export: copy files out", "PUBLISH"),
     ("approve", "A", "Approve previews / finals", "MANAGE"),
-    ("new", "N", "New animal", "MANAGE"),
+    ("new", "N", "New item", "MANAGE"),
     ("one", "1", "One animal, any step", "MANAGE"),
     ("status", "D", "Dashboard: every animal", "CHECK"),
     ("files", "F", "One animal's files", "CHECK"),
@@ -308,7 +308,7 @@ def banner_lines():
     try:
         raw = [ln.rstrip() for ln in open(HEADER_FILE, encoding="utf-8").read().splitlines()]
     except OSError:
-        raw = ["VOXEL FAUNA"]
+        raw = ["VOXEL ISOMETRIC"]
     while raw and not raw[0]:
         raw.pop(0)
     while raw and not raw[-1]:
@@ -340,11 +340,11 @@ def header(title="", home=False):
         for ln in banner_lines():
             print(ln)
             drawn += 1
-        tag = "isometric voxel animals  ·  built, rigged and animated in Blender  ·  offline  ·  powered by ihdyo"
+        tag = "isometric voxel art  ·  fauna, flora and more  ·  built, rigged and animated in Blender  ·  offline  ·  powered by ihdyo"
         print(" " * max(0, (W - len(tag)) // 2) + c(tag, "grey"))
         drawn += 1
     if mode != "off":
-        left = "  VOXEL FAUNA" + (f"  {PLAY}  {title}" if title else "")
+        left = "  VOXEL ISOMETRIC" + (f"  {PLAY}  {title}" if title else "")
         right = f"{blender_label()}  offline  "
         left = left[:W - len(right) - 2]                   # a long title never runs into the right-hand label
         print(c(left.ljust(W - len(right)) + right, "b", "white", "bgblue"))
@@ -681,7 +681,7 @@ def _rig_job():
     return Job("rig", "Rig + GIF loops", "The armature, the rig check and the looping previews.",
                [_opt("force", "Rig again even if current"),
                 _opt("no_preview", "No GIF loops", "the rig and its check only"),
-                _opt("lineups", "Redraw the lineup sheets", "T-pose and motion sheets in 02 Animals"),
+                _opt("lineups", "Redraw the lineup sheets", "T-pose and motion sheets in 02 Voxels/01 Fauna/_preview"),
                 _opt("jobs", "Rigs at the same time", "", cfg("render.jobs"), "choice", [(1, "1"), (2, "2"), (3, "3"), (4, "4"), (6, "6")])],
                classify, estimate, runner)
 
@@ -1076,7 +1076,7 @@ def configure(job, rows, preset_codes=None):
                 copy_after_package(chosen, values)
             if values.get("shutdown") and ok:
                 say("Shutting this PC down in 60 seconds (shutdown /a to cancel).", "yellow")
-                os.system('shutdown /s /t 60 /c "Voxel Fauna render finished"')
+                os.system('shutdown /s /t 60 /c "Voxel Isometric render finished"')
             wait(always=False)
             return True
         if low in ("d", "folder") and job.info:
@@ -1134,7 +1134,7 @@ def run_vf(args, title):
     header(title)
     say(c("vf.py " + " ".join(args), "grey"))
     print()
-    env = dict(os.environ, PYTHONIOENCODING="utf-8", VF_ANIMALS=VL.ANIMALS)
+    env = dict(os.environ, PYTHONIOENCODING="utf-8", VF_VOXELS=VL.VOXELS)
     try:
         rc = subprocess.call([sys.executable, "-X", "utf8", VF_PY, *args], env=env, cwd=VL.ROOT)
     except KeyboardInterrupt:
@@ -1168,16 +1168,25 @@ def one_animal(rows, jobs):
 
 
 def new_animal():
-    header("New animal")
-    say(c("Makes the folder from _Template, the next six-digit code, and the starting files (vf.py new).", "grey"))
+    header("New item")
+    say(c("Makes the folder from the category's _Template, the next six-digit code, and the starting files (vf.py new).", "grey"))
     print()
-    common = ask("Common name (e.g. Red Fox), Enter to cancel:")
+    keys = list(VL.CATEGORIES)
+    cat = keys[0]
+    if len(keys) > 1:
+        say("Category: " + "   ".join(f"{c(str(i + 1), 'b')} {VL.CATEGORIES[k]['label']} ({VL.CATEGORIES[k]['noun']})"
+                                      for i, k in enumerate(keys)))
+        pick = ask(f"Category number, Enter for {VL.CATEGORIES[cat]['label']}:")
+        if pick.strip().isdigit() and 1 <= int(pick) <= len(keys):
+            cat = keys[int(pick) - 1]
+    noun = VL.CATEGORIES[cat]["noun"]
+    common = ask(f"Common name of the {noun} (e.g. Red Fox), Enter to cancel:")
     if not common:
         return False
     sci = ask("Scientific name (e.g. Vulpes vulpes):")
     if not sci:
         return False
-    run_vf(["new", common, sci], "New animal")
+    run_vf(["new", common, sci, "--category", cat], "New item")
     wait()
     return True
 
@@ -1225,10 +1234,10 @@ def _overviews(rows):
 def open_screen():
     dest = export_dir(create=False)[0]
     spots = (
-        ("1", "Animals folder", VL.ANIMALS), ("2", "Export copy folder", dest), ("3", "This project", VL.ROOT),
+        ("1", "Voxels folder (02 Voxels)", VL.VOXELS), ("2", "Export copy folder", dest), ("3", "This project", VL.ROOT),
         ("4", "Module folder (settings, header)", VL.MODULE), ("5", "05 Publish", VL.PUBLISH),
         ("6", "LOW previews", os.path.join(VL.CACHE, "preview")), ("7", "The guide", GUIDE_FILE),
-        ("8", "Review lineups (02 Animals/_preview)", os.path.join(VL.ANIMALS, "_preview")),
+        ("8", "Review lineups (01 Fauna/_preview)", VL.preview_dir("fauna")),
     )
     while True:
         header("Open a folder")
@@ -1272,7 +1281,7 @@ def _show_value(key, full=False):
         if v:
             return c(str(v) if full else clip(str(v), W - 52), "cyan", "b")
         auto = {"paths.blender": VL.blender_exe() if _blender_ok() else "not found", "paths.python": sys.executable,
-                "paths.animals": VL.ANIMALS, "paths.export": VL.TEMP_DIR + "  (_temp)"}.get(key, "automatic")
+                "paths.voxels": VL.VOXELS, "paths.export": VL.TEMP_DIR + "  (_temp)"}.get(key, "automatic")
         return c("automatic: " + (auto if full else clip(auto, W - 66)), "grey")
     return str(v)
 
@@ -1315,7 +1324,7 @@ def _edit_setting(key):
     new = new.strip().strip('"')
     if kind == "path" and not os.path.isfile(new):
         return f"not a file: {new}"
-    if key == "paths.animals" and not os.path.isdir(new):
+    if key == "paths.voxels" and not os.path.isdir(new):
         return f"not a folder: {new}"
     if key == "paths.export":
         try:
@@ -1324,7 +1333,7 @@ def _edit_setting(key):
             return f"cannot make {new}: {e.strerror or e}"
     set_cfg(key, os.path.abspath(new) if kind == "dir" else new)
     _BLENDER.clear()
-    return f"{label}: {new}" + ("  (applies next start)" if key == "paths.animals" else "")
+    return f"{label}: {new}" + ("  (applies next start)" if key == "paths.voxels" else "")
 
 
 def hotkeys_screen():
@@ -1436,7 +1445,7 @@ def menu():
             item("collect", "Export: copy files out", counts["collect"], colour="magenta"),
         ], 48, "magenta") + box("MANAGE", [
             item("approve", "Approve previews / finals", counts["approve"], colour="yellow"),
-            item("new", "New animal", colour="yellow"),
+            item("new", "New item", colour="yellow"),
             item("one", "One animal, any step", colour="yellow"),
         ], 48, "yellow")
         right = box("CHECK", [item("status", "Dashboard: every animal"), item("files", "One animal's files"),
@@ -1447,7 +1456,7 @@ def menu():
             print(ln)
         print()
         say(c("Press a key. Every job asks which animals (the ones that need it, all, or your list) and what to build.", "grey"))
-        say(c("Pause any time: Ctrl+C or close the window; finished work is kept. Animals: " + clip(VL.ANIMALS, W - 40), "grey"))
+        say(c("Pause any time: Ctrl+C or close the window; finished work is kept. Voxels: " + clip(VL.VOXELS, W - 40), "grey"))
         if note:
             say(c(note, "yellow"))
             note = ""
@@ -1534,7 +1543,7 @@ def parse_setting(key, text):
         return ""
     if kind == "path" and not os.path.isfile(t):
         raise ValueError(f"not a file: {t}")
-    if key == "paths.animals" and not os.path.isdir(t):
+    if key == "paths.voxels" and not os.path.isdir(t):
         raise ValueError(f"not a folder: {t}")
     return os.path.abspath(t) if kind == "dir" else t
 
@@ -1570,7 +1579,7 @@ def settings_cli(args, setting):
 
 
 def passthrough(args):
-    env = dict(os.environ, PYTHONIOENCODING="utf-8", VF_ANIMALS=VL.ANIMALS)
+    env = dict(os.environ, PYTHONIOENCODING="utf-8", VF_VOXELS=VL.VOXELS)
     return subprocess.call([sys.executable, "-X", "utf8", VF_PY, *args], env=env, cwd=VL.ROOT)
 
 
@@ -1579,7 +1588,7 @@ def cli(argv):
         return passthrough(argv[1:] if argv[0].lower() == "vf" else argv)
     if argv and argv[0].lower() in ("set", "get"):
         return settings_cli(argv[1:], argv[0].lower() == "set")
-    ap = argparse.ArgumentParser(prog="voxel.bat", description="Voxel Fauna studio. No arguments: the menu (every job, every setting).",
+    ap = argparse.ArgumentParser(prog="voxel.bat", description="Voxel Isometric studio. No arguments: the menu (every job, every setting).",
                                  epilog="Also: verify | doctor | new \"<Common>\" \"<Genus species>\" | set [key value] | get [key] | vf <any vf.py command>")
     sub = ap.add_subparsers(dest="cmd")
     sub.add_parser("status", help="every animal at a glance")
@@ -1682,7 +1691,7 @@ def cli(argv):
         copy_after_package(chosen, values)
     if values.get("shutdown") and ok:
         say("Shutting this PC down in 60 seconds (shutdown /a to cancel).", "yellow")
-        os.system('shutdown /s /t 60 /c "Voxel Fauna render finished"')
+        os.system('shutdown /s /t 60 /c "Voxel Isometric render finished"')
     return 0 if ok else 1
 
 

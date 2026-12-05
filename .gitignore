@@ -1,4 +1,4 @@
-# Voxel Fauna · what git leaves out (same rule as Nilant: assets are tracked; only what rebuilds itself stays out)
+# Voxel Isometric · what git leaves out (assets are tracked; only what rebuilds itself stays out)
 
 # previews, information plates, selftest renders, Blender job logs
 _system/cache/
@@ -8,6 +8,9 @@ _for human_/module/settings.json
 _for human_/module/options.json
 _for human_/module/python_path.txt
 _for human_/module/blender_path.txt
+
+# the Gumroad packs (vf.py publish builds them: 1.2-1.4 GB each, over GitHub's 100 MB file limit; rebuild any time)
+05 Publish/Gumroad/*.zip
 
 # the export copy's fallback folder (voxel.bat > E copies finished files here when no folder is set)
 _temp/

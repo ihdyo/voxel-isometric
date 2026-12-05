@@ -28,8 +28,8 @@ PACKAGE_PARTS = (
     ("card_en", "A5 card, English", "PDF, 3 mm bleed, 300 dpi, front and back", 8),
     ("card_id", "A5 card, Bahasa Indonesia", "PDF, the same card in Indonesian", 8),
     ("stock", "Stock JPEG", "the dynamic master as an sRGB JPEG for stock sites", 3),
-    ("csv", "Stock upload CSVs", "Adobe Stock and Shutterstock sheets", 1),
-    ("zip", "Gumroad zip", "the export package in one zip (needs the GIF and cards)", 3),
+    ("csv", "Stock upload CSVs", "its CSV rows and the volume's CSV for Adobe Stock and Shutterstock", 1),
+    ("zip", "Gumroad volume packs", "the volume's Basic, Plus and Pro zips and its listing (once per volume)", 3),
     ("registry", "Registry + overview", "the registry rows and overview.md", 2),
 )
 PART_IDS = tuple(p[0] for p in PACKAGE_PARTS)
@@ -67,10 +67,12 @@ def part_outputs(folder, animal, part, low=False):
         return [PK.export_file(folder, code, "CARD-" + part[-2:].upper(), low)]
     if part == "stock":
         return [SK.stock_file(folder, code)]
-    if part == "csv":
-        return [os.path.join(VL.PUBLISH, "Stock", f"{code} · {n}.csv") for n in ("Adobe Stock", "Shutterstock")]
-    if part == "zip":
-        return [SK.zip_file(folder, animal)]
+    if part == "csv":                                         # its own CSVs and its volume's (one per platform)
+        import publish as PB
+        return [SK.csv_file(code, n) for n in SK.CSV_FORMATS] + PB.volume_csv_files(folder)
+    if part == "zip":                                         # the zips of its volume: Basic, Plus and Pro
+        import publish as PB
+        return PB.volume_zips(folder)
     return []
 
 
@@ -254,9 +256,11 @@ def package_one(folder, animal, parts, low=False):
         elif part in ("card_en", "card_id"):
             lang = part[-2:]
             PK.card_pdf(animal, folder, lang, cut, mblock, PK.export_file(folder, code, "CARD-" + lang.upper(), low), True)
-        elif part in ("stock", "csv", "zip"):
+        elif part in ("stock", "csv"):
             for line in SK.package(folder, animal, parts=({"stock": ("jpeg",)}.get(part) or (part,))):
                 vf.out("    " + line)
+        elif part == "zip":
+            pass                                              # the volume's zips are built once, after the batch (package_many)
         elif part == "registry":
             RG.upsert(folder, animal)
             vf.write_overview(folder, animal)
@@ -299,8 +303,24 @@ def package_many(rows, parts=PART_IDS, low=False, force=False):
                     _fail(skipped, an, e)
         finally:
             VL.LIVE.stop()
+    if plan and not low and any(p in parts for p in ("csv", "zip")):
+        _build_volumes([(d, an) for d, an, _t in plan], parts)
     _summary("package", done, skipped)
     return done, skipped
+
+
+def _build_volumes(items, parts):
+    """The volume CSVs and the Gumroad packs of every volume the packaged items belong to (each volume once)."""
+    import publish as PB
+    seen = set()
+    for d, _an in items:
+        cat, no, dirs, draft = PB.volume_of(d)
+        if (cat["key"], no) in seen:
+            continue
+        seen.add((cat["key"], no))
+        what = tuple(p for p in ("csv", "zip", "listing") if p in parts or (p == "listing" and "zip" in parts))
+        for problem in PB.run(cat["key"], no, what, partial=False, log=lambda line: vf.out("  " + line)):
+            vf.out("  " + problem)
 
 
 # ---- the export copy: the finished files, copied out to a folder -----------------------------------------------------------
@@ -312,8 +332,8 @@ COLLECT_PARTS = (
     ("stock", "Stock JPEG", "VF-<code>-STOCK.jpg"),
     ("card_en", "A5 card, English", "VF-<code>-CARD-EN.pdf"),
     ("card_id", "A5 card, Bahasa Indonesia", "VF-<code>-CARD-ID.pdf"),
-    ("zip", "Gumroad zip", "<code> · <Name> · Voxel Fauna.zip"),
-    ("csv", "Stock upload CSVs", "Adobe Stock and Shutterstock sheets"),
+    ("zip", "Gumroad volume packs", "Voxel Fauna · Vol 01 (000001 - 000100) · Basic / Plus / Pro .zip"),
+    ("csv", "Stock upload CSVs", "Adobe Stock and Shutterstock: one row per item, one file per volume"),
 )
 COLLECT_IDS = tuple(p[0] for p in COLLECT_PARTS)
 COLLECT_FOLDER = {"dyn": "Masters", "block": "Masters", "gif": "GIF", "stock": "Stock", "card_en": "PDF", "card_id": "PDF",
@@ -323,7 +343,7 @@ COLLECT_PRESETS = (
     ("stock", "stock: JPEG + CSVs", ("stock", "csv")),
     ("pdf", "PDF cards", ("card_en", "card_id")),
     ("gif", "GIF", ("gif",)),
-    ("gumroad", "Gumroad zip", ("zip",)),
+    ("gumroad", "Gumroad volume packs", ("zip",)),
     ("masters", "the two masters", ("dyn", "block")),
 )
 
@@ -343,6 +363,12 @@ def collect_sources(folder, animal, part):
 
 def collect_target(dest, folder, part, src, layout):
     name = os.path.basename(src)
+    if part == "zip":                                         # volume files: one copy, whatever the layout
+        return os.path.join(dest, "Gumroad", name)
+    if part == "csv":                                         # the layout of the owner's Stock.rar
+        import stock as SK
+        plat = next((n for n in SK.CSV_FORMATS if name.endswith(f"· {n}.csv")), None)
+        return os.path.join(dest, "Stock", plat, name) if plat else os.path.join(dest, "Stock", name)
     if layout == "flat":
         return os.path.join(dest, name)
     if layout == "type":
@@ -385,6 +411,7 @@ def collect_many(rows, parts=COLLECT_IDS, dest="", layout="animal", overwrite="n
     if force:
         overwrite = "always"
     done, skipped, n_files, n_bytes = [], [], 0, 0
+    copied = set()                                            # volume files are shared by the 100 items of a volume
     vf.out(f"copy to {dest}  (layout: {layout}, existing files: {overwrite})")
     for d, an, *_r in rows:
         try:
@@ -392,6 +419,9 @@ def collect_many(rows, parts=COLLECT_IDS, dest="", layout="animal", overwrite="n
             for part in parts:
                 for src in collect_sources(d, an, part):
                     dst = collect_target(dest, d, part, src, layout)
+                    if dst in copied:
+                        continue
+                    copied.add(dst)
                     if needs_copy(src, dst, overwrite):
                         copy_file(src, dst)
                         made += 1

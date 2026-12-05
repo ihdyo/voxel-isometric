@@ -1,0 +1,33 @@
+{
+  "_about": "Gumroad packs: one product per volume (volume_size items of one category, categories.json), sold in three versions. Prices are US dollars for one volume. Gumroad's own model: the product's base price is the first version's price and every other version adds an amount on top ('additional amount'); each version has its own files (Content tab, pick the version). Read by publish.py (vf.py publish).",
+  "currency": "USD",
+  "fees": "Gumroad direct sales: 10% + $0.50 per sale, plus card processing about 2.9% + $0.30 (read 2026-12-05 from third-party summaries; check gumroad.com/pricing before you set prices). Sales through Gumroad Discover: 30%.",
+  "launch_discount": 0.25,
+  "launch_note": "First two weeks of a volume: 25% off through a Gumroad discount code (not a lower base price), then back to the list price.",
+  "tiers": [
+    {
+      "key": "basic",
+      "name": "Basic",
+      "price": 19,
+      "files": ["MASTER-DYN", "MASTER-BLOCK", "LOOP"],
+      "blend": false,
+      "tagline": "The pictures: two 4096 px renders and the looping animation of every item."
+    },
+    {
+      "key": "plus",
+      "name": "Plus",
+      "price": 39,
+      "files": ["MASTER-DYN", "MASTER-BLOCK", "LOOP", "CARD-EN", "CARD-ID"],
+      "blend": false,
+      "tagline": "Basic, plus the printable A5 card of every item in English and Bahasa Indonesia."
+    },
+    {
+      "key": "pro",
+      "name": "Pro",
+      "price": 79,
+      "files": ["MASTER-DYN", "MASTER-BLOCK", "LOOP", "CARD-EN", "CARD-ID"],
+      "blend": true,
+      "tagline": "Everything in Plus, plus the Blender files: the model and the rigged, animated version of every item."
+    }
+  ]
+}

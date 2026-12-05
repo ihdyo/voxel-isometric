@@ -1,14 +1,14 @@
 ---
 name: voxel-animal-production
-description: The single source of truth for producing Voxel Fauna animals - isometric voxel animal illustrations made in Blender code for Gumroad, Adobe Stock and other stock sites. Covers the visual standards (true-isometric orthographic camera, large voxels, vivid solid hex colours under Khronos PBR Neutral, one flat background per species at the collection's one chroma, composited shadow), the modelling standards (the voxel brief docs/voxel-model.md, key-prompt.md, the voxel grid in model.py), building and rendering (.blend from model.py, voxel.bat, ULTRA and LOW profiles adapted from Nilant), the LOW review compositions, the export package (two master renders, the stock image, the loop GIF, the A5 card in English and Indonesian), the Duolingo-style card system (no photograph), research and sources, the registry and publish log, stock packaging, and the two owner approvals per animal. Use before creating, modelling, rendering, documenting or registering any animal, when asked to start the next animal, change the look, write card copy, render a preview or final, or prepare uploads.
+description: The single source of truth for producing Voxel Isometric items (today the Voxel Fauna animals; flora and other categories follow the same pipeline) - isometric voxel illustrations made in Blender code for Gumroad, Adobe Stock and other stock sites. Covers the visual standards (true-isometric orthographic camera, large voxels, vivid solid hex colours under Khronos PBR Neutral, one flat background per species at the collection's one chroma, composited shadow), the modelling standards (the voxel brief docs/voxel-model.md, key-prompt.md, the voxel grid in model.py), building and rendering (.blend from model.py, voxel.bat, ULTRA and LOW profiles adapted from Nilant), the LOW review compositions, the export package (two master renders, the stock image, the loop GIF, the A5 card in English and Indonesian), the Duolingo-style card system (no photograph), research and sources, the registry and publish log, stock packaging, and the two owner approvals per animal. Use before creating, modelling, rendering, documenting or registering any animal, when asked to start the next animal, change the look, write card copy, render a preview or final, or prepare uploads.
 ---
 
-# Voxel Fauna · voxel animal production
+# Voxel Isometric · voxel production (fauna first)
 
-A collection of isometric voxel animal illustrations, one species per folder, each delivered as an export package
+A library of isometric voxel illustrations in categories (`_system/data/categories.json`: fauna today, flora next; `02 Voxels/README.md`), one item per folder, each delivered as an export package
 (owner, 2026-11-17): two 4096 master renders (the dynamic pose and the regular blocky pose, each cropping to 1:1,
 9:16 and 16:9), a 1:1 stock image, a looped animation and an A5 card in English and Indonesian; sold on Gumroad
-and stock sites (Adobe Stock first). The six LOW compositions (illustrations and information artworks at 1:1, 9:16
+and stock sites (Adobe Stock and Shutterstock), in volumes of 100 (Gumroad: three versions, see section 6). The six LOW compositions (illustrations and information artworks at 1:1, 9:16
 and 16:9) remain the review sheets. It reuses Nilant's directory conventions and Blender render configuration
 (`A:\WORK!!\_startup\Nilant`), adapted for still images. **Never rely on conversation history: this skill,
 `CLAUDE.md` and the files are the instructions.**
@@ -95,9 +95,10 @@ and 16:9) remain the review sheets. It reuses Nilant's directory conventions and
 - Each animal has a **voxel brief**, `docs/voxel-model.md`: the palette table (must equal `animal.json → look.palette`;
   `vf.py check` compares them), size and pose, the proportions of each part (inclusive voxel ranges), the 3–5
   recognisable features in order, the colour map and the photos used.
-- **`key-prompt.md`** (project root) + one `docs/voxel-model.md` is everything a model in a browser (Claude Sonnet,
-  high effort) needs to write `blender/model.py`. It holds the full grid API, the conventions, the hard rules, the style
-  rules, a worked example and a self-check. Keep it in step with `vf_voxel.py` and this section.
+- **`_for human_/key-prompt.md`** + one `docs/voxel-model.md` is everything a model in a browser (Claude Sonnet,
+  high effort) needs to write `blender/model.py`. Part A holds the grid API, the conventions, the hard rules, the look, a
+  worked example and a self-check for every object; Part B is fauna, Part C flora, Part D any other kind; the brief's
+  `Category:` line picks the part. Keep it in step with `vf_voxel.py` and this section.
 - `blender/model.py` defines `build(g)` on the grid of `_system/studio/blender/vf_voxel.py` (`box`, `paint`, `carve`,
   `set`, `plate`, `joint`, `mirror`). Parts are built in place in a straight rest pose, then turned at their joints
   (`joint(part, pivot, rotate, parent)`); `_l` parts mirror to `_r` with their joints; joints set after `mirror()`
@@ -132,7 +133,7 @@ and 16:9) remain the review sheets. It reuses Nilant's directory conventions and
   are clean regular shapes (open 3 × 3 rosettes, 2 × 2 spots, stripes), never scattered single voxels; a dark top on
   a body reads as a hole (macaque); dark marks low on the sides of a head read as extra eyes (meerkat ears, octopus
   rings). The names for apes, walking birds, snakes, whales and fish, spread wings, octopuses, beetles and lizards are
-  in `key-prompt.md` ("Other body plans").
+  in `_for human_/key-prompt.md` (Part B, "Other body plans").
 - The design logic of 000001–000025, measured (owner, 2026-11-22: "the gemini design model is slightly different with
   my 1-25 design logic ... for some animal, the shape i see is still deformed a bit"): the head sits straight on the
   front of the body at the body's height and is big: on carnivores, rodents and primates as wide as the body or wider,
@@ -180,7 +181,7 @@ and 16:9) remain the review sheets. It reuses Nilant's directory conventions and
   weight; each bone bent in turn moves its own section and everything below it, and nothing else; renders of the
   T-pose and of every bone bent, sections coloured by bone, bones in yellow on top, with the bone list →
   `_system/cache/preview/<code>/anim/VF-<code>-RIG-check.png` and the sheet of all
-  `02 Animals/_preview/Voxel Fauna · <batch> · rig check (T-pose).jpg` (one per 25 animals, `vf.py lineups`). A FAIL names the bone, and `verify`
+  `02 Voxels/01 Fauna/_preview/Voxel Fauna · <batch> · rig check (T-pose).jpg` (one per 25 animals, `vf.py lineups`). A FAIL names the bone, and `verify`
   fails until it passes.
 - **Motion library** (`_system/studio/blender/vf_rig.py`): every action is the still plus offsets, so a loop starts
   and ends on the approved look; walking legs replace their still angles. Each frame is grounded on its posed voxels
@@ -229,11 +230,11 @@ and 16:9) remain the review sheets. It reuses Nilant's directory conventions and
   the animal's holdout, which lifts a light ring along the silhouette.
 - **Previews:** every action at 512 px, 12 fps, with the stills' two-pass shadow composite at LOW samples, into
   `_system/cache/preview/<code>/anim/VF-<code>-ANIM-<action>.gif`; `rig-all` also writes the lineup
-  `02 Animals/_preview/Voxel Fauna · <batch> · motion (LOW preview).gif`.
+  `02 Voxels/01 Fauna/_preview/Voxel Fauna · <batch> · motion (LOW preview).gif`.
 - **Lineups per 25 animals** (owner 2026-11-21: "every 25 animal should generate preview ... put them in 02
   Animals/_preview"): `vf.py lineups [--batch 000026-000050]` writes, for each batch of 25 codes, the rig check
   (sections coloured by bone, T-pose), the motion GIF, the LOW illustrations (ILL 1x1) and the card fronts and backs
-  (LOW, English) into `02 Animals/_preview/`; `rig`, `rig-all` and `rig-check` refresh them.
+  (LOW, English) into `02 Voxels/01 Fauna/_preview/`; `rig`, `rig-all` and `rig-check` refresh them.
 - **On the owner's approval of the motion:** move `RIG` into `vf_standards.py`, add `vf_rig.py` to
   `vflib.LOCKED_FILES`, `vf.py lock`. Still to do (PLAN.md): expressions (blinks, mouth states), video exports (MP4
   loops through voxel.bat), knees for the short-legged walkers.
@@ -246,7 +247,7 @@ Per animal, in `export/` (the IDs `VF-<code>-<item>`; numbers in `blender/vf_exp
 | `MASTER-BLOCK.png` | the same for the regular blocky pose (the rest pose, every joint straight, set on the ground) |
 | `STOCK.jpg` | the image for stock sites: the whole dynamic master (4096 square, 16.8 MP, no crop) as an sRGB JPEG with its title and keywords, beside the package in `export/` (owner 2026-11-17: no crop, no `stock/` folder); not in the Gumroad zip |
 | `LOOP.gif` | the looped dynamic animation: the signature action (motion.signature, else the first after idle), 1080 square, 24 fps |
-| `CARD-EN.pdf`, `CARD-ID.pdf` | the A5 card (148 × 210 mm, 3 mm bleed, 300 dpi, trim box set), one per language. Front, minimal and playful, no photograph for now: the animal's pastel, the name big with the scientific name and IUCN chip, the Nilant wordmark top right, the dynamic model (its body centred) with its own rendered shadow among a few small particles (the background's ramp tints 400-600, mixed shapes), four boxless stats with pixel icons, home and menu in two columns, the fun fact on a full-bleed band with a straight top edge. Back: the blocky master with "powered by" + the ihdyo mark + "ihdyo", small at the bottom, black on a light background and white on a dark one (the only place the brand appears) |
+| `CARD-EN.pdf`, `CARD-ID.pdf` | the A5 card (148 × 210 mm, 3 mm bleed, 300 dpi, trim box set), one per language. Front, minimal and playful, no photograph for now: the animal's pastel, the name big with the scientific name and IUCN chip, the dynamic model (its body centred) with its own rendered shadow among a few small particles (the background's ramp tints 400-600, mixed shapes), four boxless stats with pixel icons, home and menu in two columns, the fun fact on a full-bleed band with a straight top edge. Back: the blocky master with "powered by" + the ihdyo mark + "ihdyo", small at the bottom, black on a light background and white on a dark one (the only place the brand appears) |
 - **One batch file:** `voxel.bat` → U renders (owner: "voxel.bat should be rendering only (2 image and 1
   motion)"): `vf.py final <code>` renders the two masters into `export/` and their cut-outs and the loop frames into
   `_system/cache/plates/<code>/ULTRA/` (`blender/vf_export.py`, from the rig `.blend`). Then `voxel.bat` → P builds
@@ -303,7 +304,7 @@ rendering).
    at least two angles, logged with author, licence and page URL; downloads need the owner's OK of the batch.
 2. **Modelling** — choose `look.palette` (hex) and the background's hue (`vf_color.background(hue, 0.87, 0.075)`:
    `look.background`, `background_oklch`, `background_name`, and `look.why`), write `docs/voxel-model.md`, then
-   `model.py` (yourself, or by attaching `key-prompt.md` + `docs/voxel-model.md` to Claude Sonnet in a browser),
+   `model.py` (yourself, or by attaching `_for human_/key-prompt.md` + `docs/voxel-model.md` to Claude Sonnet in a browser),
    set `animal.json → motion` (plan and actions, section 3), `vf.py check <code>` until clean.
 3. **Preview, rig and motion** — every animal goes all the way to rigged and animated (owner, 2026-11-17: "for
    future generation of animals, ensure it have everything until it rigged and animated"). `vf.py preview <code>`
@@ -346,28 +347,33 @@ rendering).
 
 ## 6. Registry, publish log, IDs and stock
 - Animal code: six digits, `000001`, `000002`, … (owner, 2026-11-21: "remove the yy id completely and make it 6
-  digits"; was `YY-SEQ`, `26-001`); the folder `02 Animals/000001 · Red Fox`. Image ID `VF-<code>-<item>`
+  digits"; was `YY-SEQ`, `26-001`); the folder `02 Voxels/01 Fauna/000001 · Red Fox` (the code is one running number across every category; the folder is the category). Image ID `VF-<code>-<item>`
   (`VF-000001-MASTER-DYN`); the export file is `export/<Image ID>.<ext>`.
 - **The registry lists the animals; the platforms have their own workbooks** (owner, 2026-11-21: "the registry excel
   should list the animal info. the platform target should listed in different excel files"):
-  `05 Publish/Voxel Fauna · Registry.xlsx` (Read Me, Animals: one row per species with its names, classification,
+  `05 Publish/<Collection> · Registry.xlsx` (Voxel Fauna · Registry.xlsx; Read Me, Animals: one row per species with its names, classification,
   IUCN status, size, stats, habitat, diet, facts, colours, motion, status and approvals; `vf.py
-  registry` rebuilds it from every `animal.json`) and `05 Publish/Platforms/Voxel Fauna · <Platform>.xlsx` per
-  platform (Adobe Stock, Shutterstock, Freepik, Dreamstime: the stock JPEG; Gumroad, Creative Market: the export
-  package): Read Me (its rules), Items (one row per item and animal with its State), Publish Log. `vf.py register`
+  registry` rebuilds it from every `animal.json`) and `05 Publish/Platforms/Voxel Isometric · <Platform>.xlsx` per
+  platform (Adobe Stock and Shutterstock: the stock JPEG; Gumroad: the export package in volumes; only these three, owner
+  2026-12-05): Read Me (its rules), Items (one row per item and animal with its State), Publish Log. `vf.py register`
   upserts the animal's row and its items in every platform workbook; amber cells are the owner's.
-- **Publish log** (as Nilant records each upload): `vf.py log <code|Image ID> <platform> <action> [--link] [--note]`
-  appends a dated row to that platform's Publish Log and to `05 Publish/Voxel Fauna · Publish Log.md`, and sets the
+- **Publish log:** `vf.py log <code|Image ID> <platform> <action> [--link] [--note]`
+  appends a dated row to that platform's Publish Log and to `05 Publish/Voxel Isometric · Publish Log.md`, and sets the
   item's State. Actions: Submitted, Accepted, Rejected, Live, Removed, Updated.
 - **Stock vs Gumroad:** every export is our own work, so `vf.py stock` packages **only the stock image** (`STOCK.jpg`,
   the dynamic master) for Adobe
-  Stock and Shutterstock (JPEG, sRGB, XMP metadata, CSVs) and puts **the whole export package** in the Gumroad zip.
-  The generative-AI box stays unticked. Details: `01 Guide/Voxel Fauna · Stock Platforms.md`.
+  Stock and Shutterstock (JPEG, sRGB, XMP metadata, CSVs) and puts **the export package** in the Gumroad zips.
+  The generative-AI box stays unticked. Details: `01 Guide/Voxel Isometric · Platforms.md`.
+- **Volumes** (owner, 2026-12-05): every 100 items of a category are a volume (`vf.py publish`). Stock: one CSV per
+  platform per volume in the format of the owner's Stock.rar (`stock.CSV_FORMATS`), beside the per-item CSVs
+  (`05 Publish/Stock/`). Gumroad: one product per volume, three versions (`_system/data/gumroad.json`): **Basic** (the
+  two masters and the GIF), **Plus** (+ the A5 cards), **Pro** (+ the model and rig `.blend` files), as zips in
+  `05 Publish/Gumroad/` with a listing text and the prices (Basic $19, Plus $39, Pro $79).
 
 ## 7. Key files
-`key-prompt.md` (writes model.py) · `_for human_/voxel.bat` (builds and renders offline) ·
+`_for human_/key-prompt.md` (writes model.py) · `_for human_/voxel.bat` (builds and renders offline) · `_system/data/categories.json` (the categories) ·
 `_system/studio/blender/vf_standards.py` (every number) · `_system/studio/scripts/vf.py` (the command line) ·
-`02 Animals/_Template/` · `05 Publish/Voxel Fauna · Registry.xlsx` · `05 Publish/Voxel Fauna · Publish Log.md`.
+`02 Voxels/<category>/_Template/` · `05 Publish/Voxel Fauna · Registry.xlsx` · `05 Publish/Voxel Isometric · Publish Log.md`.
 
 ## 8. Quality checklist (judge every preview and final against it)
 - Modelling: the species is recognisable at thumbnail size; large consistent voxels; proportions match the photos;

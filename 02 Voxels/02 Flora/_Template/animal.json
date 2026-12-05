@@ -1,0 +1,113 @@
+{
+  "code": "{{CODE}}",
+  "common": "{{COMMON}}",
+  "scientific": "{{SCIENTIFIC}}",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "main": "#3F8F4F",
+      "dark": "#2A6A3B",
+      "light": "#F5F5F4",
+      "accent": "#FACC15"
+    },
+    "background": "#A1DEFD",
+    "background_name": "sky blue",
+    "background_oklch": [
+      0.869,
+      0.075,
+      231.0
+    ],
+    "accent": null,
+    "why": "Why this background suits the plant: its habitat's colour, or the complement of its main colour (one chroma for every item, the hue is the choice).",
+    "size": {
+      "real_m": null,
+      "measure": "the real height of a mature plant (or its width, for a low spreading one)",
+      "source": []
+    }
+  },
+  "motion": {
+    "plan": "",
+    "actions": [],
+    "note": "every item is rigged and animated (vf.py preview / vf.py rig): a plant uses plan = sitter with actions pose and idle (a gentle sway) until flora has its own motion; see _for human_/key-prompt.md Part C"
+  },
+  "info": {
+    "kicker": "Plant type · Family (plain English)",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "",
+      "class": "",
+      "order": "",
+      "family": "",
+      "genus": "",
+      "species": ""
+    },
+    "conservation": {
+      "status": "",
+      "code": "",
+      "assessed": "",
+      "trend": "",
+      "source": []
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "",
+        "source": []
+      },
+      {
+        "label": "Lifespan",
+        "value": "",
+        "source": []
+      },
+      {
+        "label": "",
+        "value": "",
+        "source": []
+      },
+      {
+        "label": "",
+        "value": "",
+        "source": []
+      }
+    ],
+    "habitat": {
+      "text": "",
+      "source": []
+    },
+    "diet": {
+      "text": "What it lives on: light, water, soil (the card heading reads 'On the menu').",
+      "source": []
+    },
+    "facts": [
+      {
+        "text": "",
+        "source": []
+      },
+      {
+        "text": "",
+        "source": []
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "",
+      "publisher": "",
+      "url": "",
+      "accessed": ""
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": []
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [],
+  "history": []
+}

@@ -1,0 +1,210 @@
+{
+  "code": "000101",
+  "common": "Saguaro",
+  "scientific": "Carnegiea gigantea",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "green": "#3F8F4F",
+      "dark": "#2A6A3B",
+      "bloom": "#FAFAF9",
+      "gold": "#FACC15"
+    },
+    "background": "#FCC8A6",
+    "background_name": "desert-dusk apricot",
+    "background_oklch": [
+      0.87,
+      0.075,
+      54.7
+    ],
+    "accent": null,
+    "why": "The warm apricot of a Sonoran Desert sunset, the complement of the cactus green, so the green pops.",
+    "size": {
+      "real_m": 12,
+      "measure": "height of a mature plant (typically about 12 m; 40 ft)",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "example plant 2026-12-05: the sitter idle (a gentle sway) until flora has its own motion plan (_system/log/PLAN.md)"
+  },
+  "info": {
+    "kicker": "Cactus · Cactus family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Caryophyllales",
+      "family": "Cactaceae",
+      "genus": "Carnegiea",
+      "species": "C. gigantea"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "2013",
+      "trend": "decreasing",
+      "source": [
+        4
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "~12 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "150+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "First arm",
+        "value": "60–75 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Bloom lasts",
+        "value": "18–24 h",
+        "source": [
+          2
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rocky slopes and flats of the Sonoran Desert, in Arizona and Mexico.",
+      "source": [
+        1,
+        3
+      ]
+    },
+    "diet": {
+      "text": "Sunshine and rare rain: it drinks deep and stores it in its pleated trunk.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It grows its first arm at 60–75 years old. Slow and steady wins the desert!",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its white flowers open at night for about a day. Bats do the pollinating!",
+        "source": [
+          2
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "The Saguaro Cactus (Saguaro National Park)",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/sagu/learn/nature/saguaro.htm",
+      "accessed": "2026-12-05",
+      "peer_reviewed": "no (agency species page)"
+    },
+    {
+      "id": 2,
+      "title": "Saguaro Growth (Saguaro National Park)",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/sagu/learn/nature/saguaro-growth.htm",
+      "accessed": "2026-12-05",
+      "peer_reviewed": "no (agency species page)"
+    },
+    {
+      "id": 3,
+      "title": "Carnegiea gigantea: species brief (Fire Effects Information System)",
+      "publisher": "U.S. Forest Service",
+      "url": "https://research.fs.usda.gov/feis/species-briefs/cargig",
+      "accessed": "2026-12-05",
+      "peer_reviewed": "no (agency review of the literature)"
+    },
+    {
+      "id": 4,
+      "title": "Carnegiea gigantea: conservation status Least Concern (IUCN Red List, 2013), as reported by Flora of the World",
+      "publisher": "Flora of the World (secondary; the IUCN assessment page itself was not read)",
+      "url": "https://floraoftheworld.org/taxons/ba27d035-02dc-33ba-a149-f5460b28721e",
+      "accessed": "2026-12-05",
+      "peer_reviewed": "no (secondary: verify on iucnredlist.org before publishing)"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "saguaro",
+      "cactus",
+      "desert",
+      "arizona",
+      "sonoran desert",
+      "succulent",
+      "green cactus",
+      "southwest"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "First example plant, 2026-12-05 (owner: 'generate the one voxel flora for example'): the first item of the Flora category.",
+    "IUCN status LC (2013, decreasing) comes from secondary sources (Flora of the World, The Ferns, CNPS); the IUCN page was not read: check iucnredlist.org and replace source 4 with the assessment's DOI before publishing (project rule: status from the IUCN assessment).",
+    "The age of the first arm varies by NPS page (50-70, 60-75, 70-90 years; up to 100 in drier areas): the card says 60-75 years, the NPS page's 'normally'; see docs/animal-info.md.",
+    "No reference photographs downloaded: downloads need the owner's OK of the batch (CLAUDE.md). Proportions were modelled from the well-known shape (a thick ribbed trunk, upturned arms), so `vf.py check --strict` reports the missing photographs."
+  ],
+  "history": [
+    "2026-12-05 Research (folder created)",
+    "2026-12-05 Preview"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Saguaro",
+      "kicker": "Kaktus · Keluarga kaktus",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "~12 m"
+        },
+        {
+          "label": "Umur",
+          "value": "150+ tahun"
+        },
+        {
+          "label": "Lengan",
+          "value": "60–75 tahun"
+        },
+        {
+          "label": "Mekar",
+          "value": "18–24 jam"
+        }
+      ],
+      "habitat": "Lereng berbatu dan dataran Gurun Sonora di Arizona dan Meksiko.",
+      "diet": "Sinar matahari dan hujan langka: diminum dalam-dalam, disimpan di batang berlipat.",
+      "facts": [
+        "Lengan pertamanya tumbuh di usia 60–75 tahun. Pelan tapi pasti menang di gurun!",
+        "Bunga putihnya mekar malam hari selama sekitar sehari. Kelelawar yang menyerbuki!"
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

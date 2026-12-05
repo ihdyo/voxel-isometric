@@ -1,0 +1,39 @@
+{
+ "code": "000101",
+ "rigged": "2026-12-05T17:00:07",
+ "blender": "5.3.0",
+ "still_built": "2026-12-05T16:59:57",
+ "motion_hash": "1b2438d09dc20c34",
+ "rig_engine": "4bfb0382aa1b12db",
+ "plan": "sitter",
+ "bones": 6,
+ "fps": 24,
+ "actions": {
+  "pose": 1,
+  "idle": 48
+ },
+ "blend": "000101 \u00b7 Saguaro \u00b7 Rig.blend",
+ "glb": "000101 \u00b7 Saguaro \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 7.057641851050514,
+  "box_size": [
+   2.2436575503624567,
+   4.940349295735359
+  ]
+ },
+ "vertices": 3384,
+ "groups": [
+  "arm_l",
+  "arm_r",
+  "body",
+  "head",
+  "trunk_1"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+}

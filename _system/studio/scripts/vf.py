@@ -1,11 +1,11 @@
-"""Voxel Fauna · the command line. Run from the project root:
+"""Voxel Isometric · the command line. Run from the project root:
 
     python _system/studio/scripts/vf.py <command> [args]
 
   doctor                      Blender, Python packages, fonts, palette, standards lock
-  list                        every animal with its status
-  new "<Common name>" ["<Scientific name>"]
-                              next six-digit code, folder from 02 Animals/_Template, status Research
+  list                        every item (fauna, flora ...) with its status
+  new "<Common name>" ["<Scientific name>"] [--category fauna|flora|...]
+                              next six-digit code, folder from 02 Voxels/<category>/_Template, status Research
   check <code> [--strict]     everything the files can prove: animal.json, sources behind every fact, reference
                               photo log, palette and background rules, the voxel brief, the voxel model, type fits, exports
   build <code>                model.py -> the editable .blend (+ blender/build.json); only when missing or stale
@@ -21,14 +21,16 @@
   info <code> [--profile LOW|ULTRA]
                               re-lays the cards of the three information artworks on their cached plates
   overview <code>             rewrites overview.md from animal.json and the files
-  register <code>             adds or updates the animal in 05 Publish/Voxel Fauna · Registry.xlsx and its items in
-                              every platform workbook (05 Publish/Platforms/Voxel Fauna · <Platform>.xlsx)
+  register <code>             adds or updates the item in 05 Publish/<Collection> · Registry.xlsx and its items in
+                              every platform workbook (05 Publish/Platforms/Voxel Isometric · <Platform>.xlsx)
   registry                    rebuilds the registry's Animals sheet (the animal information) from every animal.json
-  stock <code> [--only ILL-1x1,ILL-16x9]
-                              the stock JPEG in export/, upload CSVs in 05 Publish/Stock/ (illustrations only by
-                              default), the Gumroad zip (all six)
+  stock <code>                the stock JPEG in export/ and its one-row upload CSVs in 05 Publish/Stock/<Platform>/
+  publish [--category fauna] [--volume N] [--parts csv,zip,listing] [--tiers basic,plus,pro] [--partial]
+                              every 100 items of a category = one volume: the Adobe Stock and Shutterstock CSV of the
+                              volume (05 Publish/Stock/) and the Gumroad zips of its three versions + the listing text
+                              (05 Publish/Gumroad/); prices in _system/data/gumroad.json
   log <code|Image ID> <platform> <action> [--link URL] [--note "..."]
-                              records an upload event in the platform's workbook (Publish Log) + markdown, like Nilant's log
+                              records an upload event in the platform's workbook (Publish Log) + markdown
   selftest [--ultra] [--ratios 1x1] [--compare]
                               the engine end to end on a placeholder creature -> _system/cache/selftest/
   rig <code> [--force] [--no-preview]
@@ -36,7 +38,7 @@
                               per motion.actions) + "· Rig.glb", and GIF loops in _system/cache/preview/<code>/anim/
                               (the motion APPROVED by the owner 2026-11-17, vf_rig.py in the standards lock)
   rig-all [--force] [--no-preview] [--jobs 3]
-                              every animal, then the rig-check sheet and the motion lineup GIF in 02 Animals/
+                              every item, then the rig-check sheet and the motion lineup GIF in 02 Voxels/01 Fauna/_preview
   rig-check [<code>]          the rig check again on built rigs: every vertex fully weighted to one bone, each bone
                               bent in turn moves its section and everything below it and nothing else; T-pose and
                               bent renders, sections coloured by bone, bones on top -> anim/VF-<code>-RIG-check.png
@@ -163,7 +165,7 @@ def check_animal(folder, animal, strict=False):
     if real:
         bp = brief_palette(folder)
         if bp is None:
-            (E if strict else W).append("docs/voxel-model.md is missing (the brief key-prompt.md needs)")
+            (E if strict else W).append("docs/voxel-model.md is missing (the brief _for human_/key-prompt.md needs)")
         elif bp != pal:
             E.append(f"docs/voxel-model.md palette {bp} differs from animal.json look.palette {pal}")
     # info and its sources
@@ -219,11 +221,11 @@ def check_animal(folder, animal, strict=False):
             miss = [c for c in g.colors() if c not in pal]
             if miss:
                 E.append(f"model uses colour keys missing from look.palette: {miss}")
-            # section names (key-prompt.md rule 5): the rig's motions and the loop stacking (limbs behind the body,
+            # section names (_for human_/key-prompt.md Part A rule 5): the rig's motions and the loop stacking (limbs behind the body,
             # everything else over it) go by them, so a section with any other name would move and layer wrongly
             bad = sorted(p for p in g.joints if p.split("_")[0] not in ST.SECTION_STEMS)
             if bad:
-                E.append(f"model: section(s) {bad} not named from vf_standards.SECTION_STEMS (key-prompt.md rule 5: "
+                E.append(f"model: section(s) {bad} not named from vf_standards.SECTION_STEMS (_for human_/key-prompt.md Part A rule 5: "
                          f"{', '.join(ST.SECTION_STEMS)}); limbs ({', '.join(ST.STACK_LIMBS)}) are drawn behind the "
                          "body in the loops, every other section over it")
         except Exception as ex:
@@ -351,8 +353,13 @@ def build_state(folder, animal):
     return ("stale" if why else "current"), why
 
 
+def collection_of(animal):
+    """The collection name (Voxel Fauna, Voxel Flora ...) of the category an item lives in."""
+    return VL.collection(VL.category_of(VL.find(animal["code"])))
+
+
 def readme_text(animal):
-    return (f"{ST.COLLECTION} · {animal['code']} · {animal['common']} ({animal['scientific']})\n\n"
+    return (f"{collection_of(animal)} · {animal['code']} · {animal['common']} ({animal['scientific']})\n\n"
             "Built from blender/model.py by `python _system/studio/scripts/vf.py build <code>` (voxel.bat, B).\n"
             "Do not edit this file by hand: change model.py or animal.json and build again.\n\n"
             "Scenes: ILL 1x1, ILL 9x16, ILL 16x9 (illustrations), INF 1x1, INF 9x16, INF 16x9 (plates for the\n"
@@ -910,7 +917,7 @@ def write_gif(frames, target, fps):
 
 
 def rig_readme(animal):
-    return (f"{ST.COLLECTION} · {animal['code']} · {animal['common']} ({animal['scientific']}) · rig\n\n"
+    return (f"{collection_of(animal)} · {animal['code']} · {animal['common']} ({animal['scientific']}) · rig\n\n"
             "Built by `python _system/studio/scripts/vf.py rig <code>` from the still .blend beside it (never edit by\n"
             "hand: change model.py or animal.json -> motion and rig again). The motion is approved (owner, 2026-11-17).\n\n"
             "Armature 'VF · armature': root (on the ground, carries grounding and hops) -> body -> one bone per jointed\n"
@@ -1019,7 +1026,7 @@ def motion_lineup(target, cell=216, cols=5, dirs=None):
     return target
 
 
-PREVIEW_DIR = os.path.join(VL.ANIMALS, "_preview")       # the lineups, one set per 25 animals (owner 2026-11-21)
+PREVIEW_DIR = VL.preview_dir("fauna")       # the lineups, one set per 25 animals (owner 2026-11-21)
 BATCH = 25
 
 
@@ -1034,7 +1041,7 @@ def batches():
 
 def lineup_path(label, what):
     os.makedirs(PREVIEW_DIR, exist_ok=True)
-    return os.path.join(PREVIEW_DIR, f"Voxel Fauna · {label} · {what}")
+    return os.path.join(PREVIEW_DIR, f"{VL.collection('fauna')} · {label} · {what}")
 
 
 def image_lineup(target, items, cell=(400, 400), cols=5):
@@ -1055,7 +1062,7 @@ def image_lineup(target, items, cell=(400, 400), cols=5):
 
 
 def write_lineups(only=None):
-    """Per batch of 25 in 02 Animals/_preview: the rig check (sections by bone, T-pose), the motion GIF, the LOW
+    """Per batch of 25 in 02 Voxels/01 Fauna/_preview: the rig check (sections by bone, T-pose), the motion GIF, the LOW
     illustrations (ILL 1x1), and the card fronts and backs (LOW, English). `only` = a batch label."""
     done = []
     for label, dirs in batches():
@@ -1299,7 +1306,7 @@ def write_overview(folder, animal):
         return "x" if ok else " "
     lines = [
         f"# {code} · {animal['common']}", "",
-        f"*{animal['scientific']}* · {ST.COLLECTION} · status **{animal['status']}**", "",
+        f"*{animal['scientific']}* · {collection_of(animal)} · status **{animal['status']}**", "",
         "> Written by `python _system/studio/scripts/vf.py overview " + code + "` (also after build, preview, final, "
         "approve, register). Edit `animal.json`, the docs and `blender/model.py`, never this page.", "",
         "## Progress", "",
@@ -1312,7 +1319,7 @@ def write_overview(folder, animal):
         + (f" · sheet `{VL.rel(preview_sheet)}`" if os.path.exists(preview_sheet) else ""),
         f"- [{box(n_ex == len(items))}] Phase 4 · Export package: {n_ex} of {len(items)} (voxel.bat renders the "
         "masters and the loop; voxel.bat, P builds the GIF, the cards and the stock JPEG)",
-        f"- [{box(animal['status'] in ('Registered', 'Approved'))}] Phase 5 · Registered in `05 Publish/Voxel Fauna · Registry.xlsx`",
+        f"- [{box(animal['status'] in ('Registered', 'Approved'))}] Phase 5 · Registered in `05 Publish/{VL.collection(VL.category_of(folder))} · Registry.xlsx`",
         f"- [{box(bool(ap.get('final')))}] Phase 6 · Approved by the owner" + (f" ({ap['final']})" if ap.get("final") else ""), "",
         "## At a glance", "",
         f"- {info.get('kicker', '')}" + (f" · IUCN {info['conservation'].get('status')}" if info.get("conservation") else ""),
@@ -1336,7 +1343,7 @@ def write_overview(folder, animal):
               "", "## Files", "", "| Path | What |", "|---|---|",
               "| `animal.json` | source of truth: names, look, the card copy and its sources, stock metadata, approvals |",
               "| `docs/animal-info.md` | the full biological documentation, every statement sourced |",
-              "| `docs/voxel-model.md` | the voxel brief: palette, proportions, parts, features (attach it with `key-prompt.md` to write `model.py`) |",
+              "| `docs/voxel-model.md` | the voxel brief: palette, proportions, parts, features (attach it with `_for human_/key-prompt.md` to write `model.py`) |",
               "| `docs/references.md` | every source and every photograph with author and licence |",
               "| `assets/photos/` | genuine photographs: modelling references (never on the artwork) |",
               "| `blender/model.py` | the voxel model (source of truth for the .blend) |",
@@ -1349,7 +1356,7 @@ def write_overview(folder, animal):
 
 
 def write_render_readme():
-    """_for human_/STATUS.md: every animal at a glance (as Nilant's footage library README)."""
+    """_for human_/STATUS.md: every item of every category at a glance."""
     rows = []
     n_final = 0
     for d in VL.animal_dirs():
@@ -1365,12 +1372,13 @@ def write_render_readme():
         ult = sum(os.path.exists(PK.export_file(d, an["code"], s)) for s, _, _ in PK.EXPORT["items"])
         n_final += ult == n_items
         ap = an.get("approvals") or {}
-        rows.append(f"| {an['code']} | {an['common']} | {state} | {low}/6 | {ap.get('preview') or '-'} | {ult}/{n_items} | "
+        rows.append(f"| {an['code']} | {VL.category(VL.category_of(d))['label']} | {an['common']} | {state} | {low}/6 | "
+                    f"{ap.get('preview') or '-'} | {ult}/{n_items} | "
                     f"{ap.get('final') or '-'} |")
-    lines = ["# Voxel Fauna · render status", "",
+    lines = [f"# {VL.LIBRARY} · render status", "",
              "> Written by `voxel.bat` (and `vf.py render-all`). Double-click `_for human_/voxel.bat` to build, preview and render.", "",
-             f"- {len(rows)} animals · {n_final} with the whole export package · checked {datetime.datetime.now():%Y-%m-%d %H:%M}", "",
-             "| Code | Animal | .blend | LOW | Preview approved | Export | Final approved |", "|---|---|---|---|---|---|---|"]
+             f"- {len(rows)} items · {n_final} with the whole export package · checked {datetime.datetime.now():%Y-%m-%d %H:%M}", "",
+             "| Code | Category | Name | .blend | LOW | Preview approved | Export | Final approved |", "|---|---|---|---|---|---|---|---|"]
     lines += rows
     os.makedirs(VL.HUMAN, exist_ok=True)
     open(os.path.join(VL.HUMAN, "STATUS.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
@@ -1385,13 +1393,15 @@ def cmd_overview(a):
 
 # ---- new, list ------------------------------------------------------------------------------------------------------
 def cmd_new(a):
+    cat = VL.category(a.category)
     for d in VL.animal_dirs():
         if VL.load(d).get("common", "").lower() == a.common.lower():
-            out(f"{a.common} already exists: {os.path.basename(d)} (one folder per species)")
+            out(f"{a.common} already exists: {os.path.basename(d)} (one folder per {cat['noun']})")
             return 1
+    template = VL.template_dir(cat["key"])
     code = VL.next_code()
-    folder = os.path.join(VL.ANIMALS, f"{code} · {a.common}")
-    shutil.copytree(VL.TEMPLATE, folder)
+    folder = os.path.join(cat["dir"], f"{code} · {a.common}")
+    shutil.copytree(template, folder)
     animal = VL.load(folder)
     animal.update(code=code, common=a.common, scientific=a.scientific or "Genus species", status="Research")
     animal["history"] = [f"{TODAY} Research (folder created)"]
@@ -1402,7 +1412,7 @@ def cmd_new(a):
             t = open(p, encoding="utf-8").read().replace("{{CODE}}", code).replace("{{COMMON}}", a.common)
             open(p, "w", encoding="utf-8").write(t.replace("{{SCIENTIFIC}}", a.scientific or "Genus species"))
     write_overview(folder, animal)
-    out(f"created 02 Animals/{code} · {a.common} (status Research)")
+    out(f"created {VL.rel(folder)} (status Research)")
     return 0
 
 
@@ -1410,9 +1420,9 @@ def cmd_list(a):
     for d in VL.animal_dirs():
         an = VL.load(d)
         st = build_state(d, an)[0] if os.path.exists(os.path.join(d, "blender", "model.py")) else "no model"
-        out(f"{an['code']}  {an['status']:<17} .blend {st:<8} {an['common']} ({an['scientific']})")
+        out(f"{an['code']}  {VL.category_of(d):<6} {an['status']:<17} .blend {st:<8} {an['common']} ({an['scientific']})")
     if not VL.animal_dirs():
-        out("no animals yet: vf.py new \"<Common name>\" \"<Scientific name>\"")
+        out("no items yet: vf.py new \"<Common name>\" \"<Scientific name>\" [--category fauna]")
     return 0
 
 
@@ -1452,6 +1462,21 @@ def cmd_stock(a):
     for line in stock.package(folder, animal, only):
         out("  " + line)
     return 0
+
+
+def cmd_publish(a):
+    """The stock CSVs and the Gumroad packs of the volumes (every 100 items of a category): publish.py."""
+    import publish
+    parts = tuple(x.strip() for x in a.parts.split(",")) if a.parts else ("csv", "zip", "listing")
+    bad = [x for x in parts if x not in ("csv", "zip", "listing")]
+    if bad:
+        out("parts: csv, zip, listing")
+        return 1
+    tiers = [x.strip().lower() for x in a.tiers.split(",")] if a.tiers else None
+    problems = publish.run(a.category, a.volume, parts, a.partial, tiers, log=out)
+    for p in problems:
+        out("  PROBLEM", p)
+    return 1 if problems else 0
 
 
 def cmd_log(a):
@@ -1712,6 +1737,7 @@ def main():
     p = sub.add_parser("new")
     p.add_argument("common")
     p.add_argument("scientific", nargs="?")
+    p.add_argument("--category", default=None, help="fauna (default), flora ... (_system/data/categories.json)")
     p = sub.add_parser("check")
     p.add_argument("code")
     p.add_argument("--strict", action="store_true")
@@ -1748,9 +1774,15 @@ def main():
     p = sub.add_parser("stock")
     p.add_argument("code")
     p.add_argument("--only")
+    p = sub.add_parser("publish")
+    p.add_argument("--category", default=None)
+    p.add_argument("--volume", type=int, help="one volume number (default: every full volume)")
+    p.add_argument("--parts", help="csv, zip, listing (default all three)")
+    p.add_argument("--tiers", help="basic, plus, pro (default all)")
+    p.add_argument("--partial", action="store_true", help="also build a volume that has fewer items than volume_size (a draft)")
     p = sub.add_parser("log")
     p.add_argument("target", help="an animal code (every item that goes to the platform) or one Image ID")
-    p.add_argument("platform", help="Adobe Stock, Shutterstock, Freepik, Dreamstime, Gumroad, Creative Market")
+    p.add_argument("platform", help="Adobe Stock, Shutterstock, Gumroad")
     p.add_argument("action", help="Submitted, Accepted, Rejected, Live, Removed, Updated")
     p.add_argument("--link")
     p.add_argument("--note")

@@ -1,0 +1,49 @@
+{
+  "_about": "The categories of Voxel Isometric: one entry per kind of thing we build. A category's items live in 02 Voxels/<folder>/ as '<code> · <Common name>/'. Codes are one running six-digit number across the whole library (000001 ... ), so a code names exactly one item and an Image ID VF-<code>-... is unique everywhere; the folder says which category it is. Volumes (Gumroad, stock CSVs) are counted inside a category, in code order, volume_size items each. Add a category here, give it a folder in 02 Voxels/ and a section in _for human_/key-prompt.md.",
+  "default": "fauna",
+  "categories": {
+    "fauna": {
+      "folder": "01 Fauna",
+      "label": "Fauna",
+      "collection": "Voxel Fauna",
+      "noun": "animal",
+      "plural": "animals",
+      "status": "active",
+      "key_prompt": "B",
+      "volume_size": 100,
+      "adobe_category": 1,
+      "adobe_category_name": "Animals",
+      "engine": "ready: models, rig, motion library and the information cards exist for it",
+      "shutterstock_categories": [
+        "Animals/Wildlife",
+        "Arts"
+      ],
+      "keywords": [
+        "animal",
+        "wildlife"
+      ]
+    },
+    "flora": {
+      "folder": "02 Flora",
+      "label": "Flora",
+      "collection": "Voxel Flora",
+      "noun": "plant",
+      "plural": "plants",
+      "status": "planned",
+      "key_prompt": "C",
+      "volume_size": 100,
+      "adobe_category": 14,
+      "adobe_category_name": "Plants and Flowers",
+      "engine": "not yet: needs its own section names, motion (sway) and card layout before the first plant (see _system/log/PLAN.md)",
+      "shutterstock_categories": [
+        "Nature",
+        "Arts"
+      ],
+      "keywords": [
+        "plant",
+        "nature",
+        "botanical"
+      ]
+    }
+  }
+}

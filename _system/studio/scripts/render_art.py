@@ -1,4 +1,4 @@
-"""Voxel Fauna · the render menu's cover: a pixel-art fox, the title in block letters, a few floating voxels.
+"""Voxel Isometric · the render menu's cover: a pixel-art fox, the title in block letters, a few floating voxels.
 
     cover(color=True, block="█", width=80)  ->  [lines]   (ANSI true colour when `color`, plain blocks when not)
     mini(color=True, block="█")             ->  [lines]   (three rows: a small cube strip for the corner of a panel)
@@ -34,6 +34,12 @@ FONT = {
     "A": (".XXX.", "X...X", "XXXXX", "X...X", "X...X"),
     "U": ("X...X", "X...X", "X...X", "X...X", ".XXX."),
     "N": ("X...X", "XX..X", "X.X.X", "X..XX", "X...X"),
+    "I": ("XXXXX", "..X..", "..X..", "..X..", "XXXXX"),
+    "S": (".XXXX", "X....", ".XXX.", "....X", "XXXX."),
+    "M": ("X...X", "XX.XX", "X.X.X", "X...X", "X...X"),
+    "T": ("XXXXX", "..X..", "..X..", "..X..", "..X.."),
+    "R": ("XXXX.", "X...X", "XXXX.", "X..X.", "X...X"),
+    "C": (".XXXX", "X....", "X....", "X....", ".XXXX"),
 }
 SPARKS = (            # (row, column in cells from the fox's left edge, colour): voxels floating around the fox
     (1, -6, (94, 234, 212)), (3, -9, (45, 212, 191)), (6, -5, (153, 246, 228)), (9, -8, (94, 234, 212)),
@@ -100,10 +106,10 @@ def cover(color=True, block="█", width=80):
     lines.append("")
     lines += [_center(r, width) for r in title_rows("VOXEL", (255, 160, 60), (248, 100, 40), color, block)]
     lines.append("")
-    lines += [_center(r, width) for r in title_rows("FAUNA", (94, 234, 212), (20, 160, 150), color, block)]
+    lines += [_center(r, width) for r in title_rows("ISOMETRIC", (94, 234, 212), (20, 160, 150), color, block, px=1, gap=1)]
     lines.append("")
-    tag = "isometric voxel animals · built, rigged and animated in Blender · offline"
-    by = "a Nilant side collection · powered by ihdyo"
+    tag = "isometric voxel art · fauna, flora and more · built, rigged and animated in Blender · offline"
+    by = "powered by ihdyo"
     lines.append(_center(_paint(tag, (160, 168, 180), color), width))
     lines.append(_center(_paint(by, (110, 118, 130), color), width))
     return lines

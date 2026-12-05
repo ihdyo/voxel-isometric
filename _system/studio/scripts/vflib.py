@@ -32,7 +32,7 @@ TEMP_DIR = os.path.join(ROOT, "_temp")             # where exports are copied to
 
 
 def read_settings():
-    """_for human_/module/settings.json: flat {"paths.animals": ..., "collect.layout": ...}, written by the settings
+    """_for human_/module/settings.json: flat {"paths.voxels": ..., "collect.layout": ...}, written by the settings
     screen of voxel.bat (studio.py). Missing or unreadable = {} (every setting has a default in studio.py)."""
     try:
         data = json.load(open(SETTINGS_FILE, encoding="utf-8-sig"))
@@ -55,27 +55,89 @@ def read_text(name):
         return ""
 
 
-def _animals_dir():
-    """Where the animal folders live: VF_ANIMALS, then the setting paths.animals (_for human_/module/settings.json:
-    this PC's path to the 02 Animals folder), then 02 Animals beside this project. The first one that exists wins."""
-    cands = [os.environ.get("VF_ANIMALS", ""), str(read_settings().get("paths.animals") or "").strip().strip('"'),
-             os.path.join(ROOT, "02 Animals")]
+LIBRARY = "Voxel Isometric"        # the whole project; each category has its own collection name (categories.json)
+
+
+def _voxels_dir():
+    """Where the categories live (02 Voxels/01 Fauna, 02 Voxels/02 Flora, ...): VF_VOXELS, then the setting paths.voxels
+    (_for human_/module/settings.json: this PC's path to the 02 Voxels folder), then 02 Voxels beside this project. The
+    first one that exists wins."""
+    cands = [os.environ.get("VF_VOXELS", ""), str(read_settings().get("paths.voxels") or "").strip().strip('"'),
+             os.path.join(ROOT, "02 Voxels")]
     for c in cands:
         if c and os.path.isdir(c):
             return os.path.abspath(c)
-    return os.path.join(ROOT, "02 Animals")
+    return os.path.join(ROOT, "02 Voxels")
 
 
-ANIMALS = _animals_dir()
-TEMPLATE = os.path.join(ANIMALS, "_Template")
+VOXELS = _voxels_dir()
 DESIGN = os.path.join(ROOT, "03 Design")
 FONTS = os.path.join(DESIGN, "Fonts")
 PUBLISH = os.path.join(ROOT, "05 Publish")
-REGISTRY = os.path.join(PUBLISH, "Voxel Fauna · Registry.xlsx")
 DATA = os.path.join(ROOT, "_system", "data")
 LOG = os.path.join(ROOT, "_system", "log")
 CACHE = os.path.join(ROOT, "_system", "cache")
 SKILL = os.path.join(ROOT, ".claude", "skills", "voxel-animal-production", "SKILL.md")
+
+
+# ---- categories (fauna, flora, and whatever comes next): _system/data/categories.json ----------------------------------
+def _load_categories():
+    """{key: dict} in file order; each entry gets 'key' and 'dir' (its folder in 02 Voxels). A folder in 02 Voxels that
+    is not listed in categories.json is not a category (the file is the single place to add one)."""
+    try:
+        raw = json.load(open(os.path.join(ROOT, "_system", "data", "categories.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        raw = {}
+    out = {}
+    for key, c in (raw.get("categories") or {}).items():
+        out[key] = dict(c, key=key, dir=os.path.join(VOXELS, c["folder"]))
+    return out, raw.get("default") or next(iter(out), "fauna")
+
+
+CATEGORIES, DEFAULT_CATEGORY = _load_categories()
+
+
+def category(key=None):
+    """One category's settings (None = the default). Unknown keys stop with the list of the known ones."""
+    key = key or DEFAULT_CATEGORY
+    if key not in CATEGORIES:
+        raise SystemExit(f"unknown category '{key}' (known: {', '.join(CATEGORIES)}; add one in _system/data/categories.json)")
+    return CATEGORIES[key]
+
+
+def category_of(folder):
+    """The category key of an item folder (by the 02 Voxels subfolder it sits in)."""
+    parent = os.path.basename(os.path.dirname(os.path.abspath(folder)))
+    for key, c in CATEGORIES.items():
+        if c["folder"] == parent:
+            return key
+    raise SystemExit(f"{folder} is not inside a category folder of {rel(VOXELS)}")
+
+
+def template_dir(key=None):
+    t = os.path.join(category(key)["dir"], "_Template")
+    if not os.path.isdir(t):
+        raise SystemExit(f"category '{category(key)['key']}' has no _Template yet ({rel(t)}): the first item of a new "
+                         "category defines it (see 02 Voxels/README.md, 'Add a category')")
+    return t
+
+
+def preview_dir(key=None):
+    """The review lineups of a category (vf.py lineups)."""
+    return os.path.join(category(key)["dir"], "_preview")
+
+
+def collection(key=None):
+    """The category's collection name: Voxel Fauna, Voxel Flora, ..."""
+    return category(key)["collection"]
+
+
+def registry_path(key=None):
+    """The information workbook of a category (05 Publish/Voxel Fauna · Registry.xlsx)."""
+    return os.path.join(PUBLISH, f"{collection(key)} · Registry.xlsx")
+
+
+REGISTRY = registry_path()          # the default category's (fauna): kept for the callers that only know animals
 LOCK = os.path.join(DATA, "standards.lock.json")
 DEFAULT_BLENDER = r"C:\Users\ihdyo\AppData\Local\Programs\Blender 5.3.0\blender-5.3.0-windows-x64\blender.exe"
 
@@ -173,15 +235,36 @@ def delta_e(a, b):
 
 
 # ---- animals --------------------------------------------------------------------------------------------------------
-def animal_dirs():
-    return sorted(d for d in glob.glob(os.path.join(ANIMALS, "[0-9]" * 6 + " · *")) if os.path.isdir(d))
+def animal_dirs(key=None):
+    """Every item folder of one category (key given) or of all of them, in code order. (Named for the first category:
+    an item of any category is still an 'animal' to the callers; the engine treats them alike until a category needs
+    something of its own.)"""
+    keys = [key] if key else list(CATEGORIES)
+    found = []
+    for k in keys:
+        found += [d for d in glob.glob(os.path.join(category(k)["dir"], "[0-9]" * 6 + " · *")) if os.path.isdir(d)]
+    return sorted(found, key=lambda d: os.path.basename(d))
 
 
 def find(code):
     hits = [d for d in animal_dirs() if os.path.basename(d).startswith(code + " · ")]
     if not hits:
-        raise SystemExit(f"no animal folder for {code} in 02 Animals/ (run: vf.py list)")
+        raise SystemExit(f"no item folder for {code} in {rel(VOXELS)}/ (run: vf.py list)")
     return hits[0]
+
+
+def volumes(key=None):
+    """[(volume number, [item folders])] of one category: its items in code order, volume_size to a volume (Gumroad
+    volumes and the stock CSVs are cut the same way: volume 1 = the first 100 items of the category)."""
+    c = category(key)
+    dirs = animal_dirs(c["key"])
+    n = int(c.get("volume_size") or 100)
+    return [(i // n + 1, dirs[i:i + n]) for i in range(0, len(dirs), n)]
+
+
+def volume_label(dirs):
+    """'000001 - 000100': the first and last code of a volume."""
+    return f"{os.path.basename(dirs[0])[:CODE_DIGITS]} - {os.path.basename(dirs[-1])[:CODE_DIGITS]}"
 
 
 def load(folder):
