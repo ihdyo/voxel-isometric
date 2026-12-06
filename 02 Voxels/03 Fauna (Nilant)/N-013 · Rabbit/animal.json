@@ -1,0 +1,47 @@
+{
+  "code": "N-013",
+  "common": "Rabbit",
+  "scientific": "Oryctolagus cuniculus",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#E7E5E4",
+      "white": "#FAFAF9",
+      "inner": "#FCCEE8",
+      "nose": "#FDA5D5",
+      "eye": "#171717"
+    },
+    "background": "#B6E2B6",
+    "background_name": "clover green",
+    "background_oklch": [
+      0.87,
+      0.076,
+      144.9
+    ],
+    "size": {
+      "real_m": 0.45
+    }
+  },
+  "motion": {
+    "plan": "hopper",
+    "actions": [
+      "pose",
+      "idle",
+      "hop",
+      "graze",
+      "look"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_beasts.rabbit · earth, farm (hop)",
+    "model": "new model in the Voxel Fauna style"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes)",
+    "2026-12-06 Renumbered N-013 (was 000313; owner: the Nilant folders start from N-001)"
+  ]
+}

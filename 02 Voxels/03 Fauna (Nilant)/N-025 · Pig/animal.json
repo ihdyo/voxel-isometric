@@ -1,0 +1,46 @@
+{
+  "code": "N-025",
+  "common": "Pig",
+  "scientific": "Sus domesticus",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "pink": "#FDA5D5",
+      "snout": "#FB64B6",
+      "dark": "#C6005C",
+      "eye": "#171717"
+    },
+    "background": "#B2E3BB",
+    "background_name": "mint",
+    "background_oklch": [
+      0.871,
+      0.075,
+      150.1
+    ],
+    "size": {
+      "real_m": 1.3
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "graze",
+      "sniff"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_world.pig · farm",
+    "model": "on the shape of the Voxel Fauna hippo and wombat, in Nilant's pig colours"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes), model rebuilt in the Voxel Fauna style",
+    "2026-12-06 Renumbered N-025 (was 000325; owner: the Nilant folders start from N-001)"
+  ]
+}

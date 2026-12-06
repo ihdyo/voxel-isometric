@@ -20,7 +20,9 @@ prompts until they are done.
 
 ## Library layout (2026-12-05)
 - `02 Voxels/<NN Category>/<code> · <Name>/` holds every item; **the code is one running six-digit number across all
-  categories**, so `vf.py <command> <code>` needs no category; the folder is the category (`vflib.category_of`).
+  sold categories**, so `vf.py <command> <code>` needs no category; the folder is the category (`vflib.category_of`). A
+  category with a `code_prefix` in `categories.json` counts its own items: Fauna (Nilant) is `N-001`, `N-002`, ...
+  (owner 2026-12-06; `vflib.code_format`, `next_code(key)`).
 - `_system/data/categories.json` is the one list of categories (folder, collection, volume size, stock categories,
   keywords); `vflib.CATEGORIES`, `vflib.volumes(key)`, `vflib.template_dir(key)` read it. `vf.py new --category <key>`.
 - **Volumes:** 100 items of a category, in code order. `vf.py publish` writes the Adobe Stock and Shutterstock CSV of the
@@ -28,15 +30,22 @@ prompts until they are done.
   versions with a listing (`05 Publish/Gumroad/`; versions and prices `_system/data/gumroad.json`).
 - `_for human_/key-prompt.md` is one prompt for every kind of object: the brief's `Category:` line picks Part B (fauna),
   C (flora) or D (any other kind), on top of Part A (common).
+- **Internal categories** (`"internal": true` in `categories.json`): `02 Voxels/03 Fauna (Nilant)/` (2026-12-06), the animals of the
+  Nilant videos in the voxel style, neutral pose and face (plain black square eyes, no expression; each on the nearest Voxel
+  Fauna animal's shape, owner 2026-12-06), rigged at 60 fps by `vf_rig_video.py` (the category's `motion_engine`: `vf_rig.py` +
+  graze, trot, peck, look, paddle). Only `animal.json` (names, look, motion, `nilant`) and `blender/model.py`: no cards, docs, stock,
+  Gumroad or registry; the rig `.blend` is the deliverable. `vf.py lineups --category nilant` writes its review sheets.
 
 ## Consistency contract (the same result whichever model or person works here)
 1. **`python _system/studio/scripts/vf.py verify` before calling any work done.** It checks the standards lock, that
    the skill's standards table matches the code, every animal's files (sources, reference-photo log, voxel brief vs palette,
    card copy fits) and which `.blend` files are stale.
 2. **The standards are locked** in `_system/data/standards.lock.json`: `vf_standards.py` (every number), `vf_voxel.py`,
-   `vf_scene.py`, `vf_job.py`, `infographic.py`. Change one only for a reason, show the owner before/after stills
+   `vf_scene.py`, `vf_job.py`, `infographic.py` (and `vflib.LOCKED_FILES`: `vf_color`, `vf_rig`, `vf_export`, `package.py`,
+   `vf_rig_video.py`). Change one only for a reason, show the owner before/after stills
    (`vf.py selftest`, `vf.py selftest --compare`, an animal's preview), and only after the OK run
-   `vf.py lock "what and why"` then `vf.py standards --write`. Never relock to make `verify` pass.
+   `vf.py lock "what and why"` then `vf.py standards --write`; an OK that covers some files only:
+   `vf.py lock "what and why" --only <file> ...` (the others keep their lock). Never relock to make `verify` pass.
 3. **Built files come from scripts:** an animal's `.blend` from its `blender/model.py` (`vf.py build`), the images from
    the built `.blend` (`vf.py preview|final`, `voxel.bat`), `overview.md` and `blender/README.md` from `vf.py`, the
    registry rows from `vf.py register`, publish-log rows from `vf.py log`. Never edit a built file by hand.
@@ -50,6 +59,14 @@ prompts until they are done.
    every other section over it, `STACK_LEVELS`), and `vf.py check` rejects any other name. A new kind of section is
    added to the standards (and the motion library) first, never invented in one model. Fix a render problem in the
    engine for every animal, never in one animal's model or files.
+
+## Status (2026-12-06)
+- **Fauna (Nilant)** (owner's prompt): 28 animals `N-001`–`N-028` (Nilant's list, from its code; renumbered from
+  `000301`–`000328` the same day, owner: "should start from N-001"), built, rigged (rig check PASS) and looped at LOW at
+  60 fps; neutral faces, each on a Voxel Fauna shape, the zebra's and horse's manes rebuilt after the fauna zebra's; the owner
+  approved them ("yes looks good. lock now"): `vf_rig_video.py` locked alone, then (owner: "relock") **every locked file
+  relocked on 2026-12-06** (standards v2.3, 10 files), approving the changes since 2026-11-21 to `vf_standards`, `vf_color`,
+  `infographic`, `vf_rig` and `package.py`. `verify`: 100 problems, all 000001–000100 without reference photographs.
 
 ## Status (2026-12-05)
 - **Restructured by the owner's list of 2026-12-05:** repo renamed Voxel Isometric (GitHub and local); `02 Animals` is now
@@ -177,7 +194,7 @@ prompts until they are done.
 - **Downloads** (photos, fonts, anything) only after the owner approves the batch; log fonts in `04 Library/README.md`.
 - **Naming (Nilant/Kodey style):** numbered top folders `NN Name`; human-facing files `Voxel Isometric · Title` (a
   category's own files `Voxel Fauna · Title`); item folders `NNNNNN · Common Name` inside `02 Voxels/<NN Category>/`
-  (six-digit code, `000001 · Red Fox`); exports named by Image ID `VF-<code>-<item>.<ext>` (`VF-000001-MASTER-DYN.png`).
+  (six-digit code, `000001 · Red Fox`; Fauna (Nilant) `N-001 · Niyu`); exports named by Image ID `VF-<code>-<item>.<ext>` (`VF-000001-MASTER-DYN.png`).
 - **Language:** English everywhere.
 
 ## Map
@@ -185,12 +202,12 @@ prompts until they are done.
 |---|---|
 | `00 TODO/` | the owner's brief and scratch prompts (not part of the pipeline) |
 | `01 Guide/` | `Voxel Isometric · Production Workflow`, `· Platforms` (Adobe Stock, Shutterstock, Gumroad), `· Prerequisites` |
-| `02 Voxels/` | `README.md` (categories, codes, volumes, add a category); `01 Fauna/` (`_Template/`, `_preview/` the review lineups per 25 animals, and one folder per species `NNNNNN · Common Name/`: `overview.md` (generated), `animal.json`, `docs/animal-info.md`, `docs/references.md`, `docs/voxel-model.md`, `assets/photos/`, `blender/model.py` + the built `.blend` + `build.json` + `README.md` (+ the animation rig `· Rig.blend`, `· Rig.glb`, `rig.json`), `export/` (`VF-<code>-MASTER-DYN.png`, `-MASTER-BLOCK.png`, `-LOOP.gif`, `-CARD-EN.pdf`, `-CARD-ID.pdf`, `-STOCK.jpg`)); `02 Flora/` (the plants, same shape) |
+| `02 Voxels/` | `README.md` (categories, codes, volumes, add a category); `01 Fauna/` (`_Template/`, `_preview/` the review lineups per 25 animals, and one folder per species `NNNNNN · Common Name/`: `overview.md` (generated), `animal.json`, `docs/animal-info.md`, `docs/references.md`, `docs/voxel-model.md`, `assets/photos/`, `blender/model.py` + the built `.blend` + `build.json` + `README.md` (+ the animation rig `· Rig.blend`, `· Rig.glb`, `rig.json`), `export/` (`VF-<code>-MASTER-DYN.png`, `-MASTER-BLOCK.png`, `-LOOP.gif`, `-CARD-EN.pdf`, `-CARD-ID.pdf`, `-STOCK.jpg`)); `02 Flora/` (the plants, same shape); `03 Fauna (Nilant)/` (internal: the Nilant video animals, `animal.json` + `blender/` only, `_preview/` the review sheets and GIFs) |
 | `03 Design/` | `DESIGN-SYSTEM.md`, `Color/` (the colour rules; hex only), `Fonts/` (Poppins, OFL), `Logo/` (the owner's ihdyo mark, for the card back), `Reference/` (approved look sheets) |
 | `04 Library/` | licence and download log |
 | `05 Publish/` | `Voxel Fauna · Registry.xlsx` (the animal information), `Platforms/Voxel Isometric · <Platform>.xlsx` (Adobe Stock, Shutterstock, Gumroad: Read Me, Items, Publish Log; Gumroad also Volumes), `Voxel Isometric · Publish Log.md`, `Voxel Isometric · Publishing Checklist.md`, `Stock/` (a CSV per platform per volume + `<Platform>/<code> · <Platform>.csv` per item), `Gumroad/` (per volume: Basic, Plus, Pro zips + the listing) |
 | `_for human_/` | the owner's manual tools: `voxel.bat` (double-click, **the one script**: ASCII header, one-key hotkeys B build, L LOW, U ULTRA, R rig, P package, E export copy, A approve, N new, 1 one animal, D dashboard, F files, V verify, T tools, O open, S settings, H help), **`key-prompt.md`** (attach it with one item's `docs/voxel-model.md` to Claude Sonnet (browser) to write that item's `model.py`; Parts A common, B fauna, C flora, D any other kind), `Voxel Isometric · How to Use.md`, `STATUS.md` (status of every item, written by `vf.py`), `module/` (the data besides the code: `header.txt` the ASCII art, `settings.json` every variable, `options.json`, `python_path.txt`; see `module/README.md`) |
-| `_system/studio/blender/` | engine (bpy): `vf_standards.py`, `vf_voxel.py` (the grid), `vf_scene.py` (meshes, stage, cameras, profiles, passes, composite), `vf_job.py` (one Blender run: build, or open a .blend and render), `vf_rig.py` (the animation rig and motion library, locked), `vf_export.py` (the ULTRA export renders: masters and loop), `selftest_model.py` |
+| `_system/studio/blender/` | engine (bpy): `vf_standards.py`, `vf_voxel.py` (the grid), `vf_scene.py` (meshes, stage, cameras, profiles, passes, composite), `vf_job.py` (one Blender run: build, or open a .blend and render), `vf_rig.py` (the animation rig and motion library, locked), `vf_rig_video.py` (the Nilant video acts, locked 2026-12-06), `vf_export.py` (the ULTRA export renders: masters and loop), `selftest_model.py` |
 | `_system/studio/scripts/` | `vf.py` (command line), `studio.py` (the program behind voxel.bat: home screen and hotkeys, settings table, job screens, picker, command line), `render_jobs.py` (what each step runs on the chosen items; the package in pieces; the export copy), `render_art.py` (the cover), `vflib.py` (paths, categories, volumes), `infographic.py` (card system), `package.py` (GIF, A5 cards; locked), `registry.py`, `stock.py` (stock JPEG and per-item CSVs, `CSV_FORMATS`), `publish.py` (volumes: stock CSVs, Gumroad zips and listing) |
 | `_system/data/`, `_system/log/`, `_system/cache/` | standards lock, brand, `categories.json`, `gumroad.json`; WORKLOG / DECISIONS / PLAN; previews, plates, job logs (git-ignored) |
 | `.claude/skills/` | `voxel-animal-production` (ours, canonical, covers every category); `bsk-*` generic Blender craft (MIT, from Nilant) |
@@ -201,7 +218,7 @@ prompts until they are done.
 `final <code> [--low]` (the two masters and the loop frames; resumes) · `package <code> [--low]` · `package-all` · `package-pending [code]` · `render-all LOW|ULTRA` · `info <code> [--profile LOW|ULTRA]` (re-lay the cards only) ·
 `overview <code>` · `register <code>` · `stock <code>` · `publish [--category fauna] [--volume N] [--parts csv,zip,listing] [--tiers basic,plus,pro] [--partial]` · `log <code|Image ID> <platform> <action>` ·
 `registry` (the Animals sheet from every animal.json) · `lineups [--batch 000026-000050]` (the review sheets per 25 animals in `02 Voxels/01 Fauna/_preview`) · `selftest [--ultra] [--ratios 1x1] [--compare]` · `rig <code> [--force] [--no-preview]` (animation rig + GIF loops) ·
-`rig-all [--jobs 3]` (+ the motion lineup) · `rig-check [<code>]` (T-pose renders + bend test) · `verify` · `lock "<what and why>"` · `standards [--write]`.
+`rig-all [--jobs 3]` (+ the motion lineup) · `rig-check [<code>]` (T-pose renders + bend test) · `verify` · `lock "<what and why>" [--only <file> ...]` · `standards [--write]`.
 `_for human_/voxel.bat` runs everything from one menu (`voxel.bat set` lists every setting; `voxel.bat vf <cmd>` runs this engine). Blender is found through `BLENDER`, then the
 setting `paths.blender` (`_for human_/module/settings.json`), then `module/blender_path.txt`, then the regular 5.3.0 install Nilant uses. The voxels
 folder is `VF_VOXELS`, then the setting `paths.voxels`, then `02 Voxels`. `voxel.bat` > E copies finished files into `paths.export`

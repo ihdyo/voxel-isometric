@@ -1,0 +1,41 @@
+{
+ "code": "N-015",
+ "rigged": "2026-12-06T13:26:41",
+ "blender": "5.3.0",
+ "still_built": "2026-12-06T13:25:42",
+ "motion_hash": "bf676cfa48006db0",
+ "rig_engine": "45b7864f57e0bf1b",
+ "plan": "swimmer",
+ "bones": 7,
+ "fps": 60,
+ "actions": {
+  "pose": 1,
+  "idle": 120,
+  "swim": 80
+ },
+ "blend": "N-015 \u00b7 Fish \u00b7 Rig.blend",
+ "glb": "N-015 \u00b7 Fish \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 2.224703220368348,
+  "box_size": [
+   1.5572922542578436,
+   1.4496556967496872
+  ]
+ },
+ "vertices": 684,
+ "groups": [
+  "body",
+  "flipper_l",
+  "flipper_r",
+  "head",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "vf_rig.py (approved 2026-11-17) + the video acts of vf_rig_video.py (proposed 2026-12-06, not approved)"
+}

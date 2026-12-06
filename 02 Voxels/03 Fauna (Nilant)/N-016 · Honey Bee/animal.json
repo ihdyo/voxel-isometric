@@ -1,0 +1,44 @@
+{
+  "code": "N-016",
+  "common": "Honey Bee",
+  "scientific": "Apis mellifera",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "yellow": "#FFD230",
+      "black": "#171717",
+      "wing": "#DFF2FE",
+      "white": "#FAFAF9"
+    },
+    "background": "#CFCFFE",
+    "background_name": "lavender",
+    "background_oklch": [
+      0.87,
+      0.065,
+      285.0
+    ],
+    "size": {
+      "real_m": 0.015
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "flap"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_beasts.bee · farm (fly), hive, alexandria (rest)",
+    "model": "new model in the Voxel Fauna style"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes)",
+    "2026-12-06 Renumbered N-016 (was 000316; owner: the Nilant folders start from N-001)"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "code": "N-001",
+  "common": "Niyu",
+  "scientific": "Canis familiaris",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "white": "#FAFAF9",
+      "cream": "#FFF7ED",
+      "orange": "#FF6900",
+      "orange2": "#FF8904",
+      "black": "#171717",
+      "eye": "#171717",
+      "nose": "#FB64B6",
+      "inner": "#FDA5D5"
+    },
+    "background": "#BFD5FD",
+    "background_name": "periwinkle",
+    "background_oklch": [
+      0.87,
+      0.061,
+      262.4
+    ],
+    "size": {
+      "real_m": 1.1
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "trot",
+      "look",
+      "sniff"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_beasts.niyu (brand: avatar, logo; on screen)",
+    "model": "Nilant's Niyu (forma/niyu.forma: white, the calico patches, pointed ears) in the Voxel Fauna style"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes), model rebuilt in the Voxel Fauna style",
+    "2026-12-06 Renumbered N-001 (was 000301; owner: the Nilant folders start from N-001)"
+  ]
+}

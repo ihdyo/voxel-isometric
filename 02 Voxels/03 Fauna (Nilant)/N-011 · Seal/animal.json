@@ -1,0 +1,48 @@
+{
+  "code": "N-011",
+  "common": "Seal",
+  "scientific": "Phoca vitulina",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#90A1B9",
+      "belly": "#E2E8F0",
+      "spots": "#45556C",
+      "eye": "#171717"
+    },
+    "background": "#F2CE9D",
+    "background_name": "pale sand",
+    "background_oklch": [
+      0.87,
+      0.075,
+      75.1
+    ],
+    "size": {
+      "real_m": 1.6
+    }
+  },
+  "motion": {
+    "plan": "swimmer",
+    "actions": [
+      "pose",
+      "idle",
+      "waddle",
+      "swim",
+      "look"
+    ],
+    "fps": 60,
+    "options": {
+      "tail_side": 1
+    }
+  },
+  "nilant": {
+    "builder": "sets/arctic.seal · arctic",
+    "model": "new model in the Voxel Fauna style"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Renumbered N-011 (was 000311; owner: the Nilant folders start from N-001)"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "code": "N-026",
+  "common": "Red Fox",
+  "scientific": "Vulpes vulpes",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "fur": "#F54900",
+      "white": "#FAFAF9",
+      "dark": "#292524",
+      "eye": "#0A0A0A"
+    },
+    "background": "#99E4DF",
+    "background_name": "forest-mist teal",
+    "background_oklch": [
+      0.869,
+      0.075,
+      190.8
+    ],
+    "size": {
+      "real_m": 1.1
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "trot",
+      "look",
+      "sniff"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_world.fox",
+    "model": "model from 000001 · Red Fox (Voxel Fauna), in a neutral pose"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes)",
+    "2026-12-06 Renumbered N-026 (was 000326; owner: the Nilant folders start from N-001)"
+  ]
+}

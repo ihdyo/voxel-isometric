@@ -1,0 +1,44 @@
+{
+ "code": "N-007",
+ "rigged": "2026-12-06T13:17:16",
+ "blender": "5.3.0",
+ "still_built": "2026-12-06T13:16:22",
+ "motion_hash": "34f4c9a93d40dfcb",
+ "rig_engine": "45b7864f57e0bf1b",
+ "plan": "walker",
+ "bones": 9,
+ "fps": 60,
+ "actions": {
+  "pose": 1,
+  "idle": 120,
+  "walk": 120,
+  "look": 180
+ },
+ "blend": "N-007 \u00b7 Turtle \u00b7 Rig.blend",
+ "glb": "N-007 \u00b7 Turtle \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 2.8361443620170035,
+  "box_size": [
+   1.9853010534119022,
+   1.5991667062044144
+  ]
+ },
+ "vertices": 1044,
+ "groups": [
+  "body",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "neck",
+  "tail"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "vf_rig.py (approved 2026-11-17) + the video acts of vf_rig_video.py (proposed 2026-12-06, not approved)"
+}

@@ -1,0 +1,47 @@
+{
+  "code": "N-022",
+  "common": "Dog",
+  "scientific": "Canis familiaris",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#E17100",
+      "white": "#FAFAF9",
+      "ear": "#973C00",
+      "nose": "#171717"
+    },
+    "background": "#A4DDFF",
+    "background_name": "sky blue",
+    "background_oklch": [
+      0.87,
+      0.075,
+      235.0
+    ],
+    "size": {
+      "real_m": 1.0
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "trot",
+      "look",
+      "sniff"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_props.dog · farm, mind (trot), geneva (rest)",
+    "model": "on the shape of 000017 Gray Wolf of Voxel Fauna, in Nilant's dog colours"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes), model rebuilt in the Voxel Fauna style",
+    "2026-12-06 Renumbered N-022 (was 000322; owner: the Nilant folders start from N-001)"
+  ]
+}

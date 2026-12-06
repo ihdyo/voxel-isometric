@@ -1,0 +1,50 @@
+{
+ "code": "N-010",
+ "rigged": "2026-12-06T13:20:17",
+ "blender": "5.3.0",
+ "still_built": "2026-12-06T13:19:39",
+ "motion_hash": "cc5f99b5accad310",
+ "rig_engine": "45b7864f57e0bf1b",
+ "plan": "walker",
+ "bones": 15,
+ "fps": 60,
+ "actions": {
+  "pose": 1,
+  "idle": 120,
+  "walk": 120,
+  "sniff": 120
+ },
+ "blend": "N-010 \u00b7 Polar Bear \u00b7 Rig.blend",
+ "glb": "N-010 \u00b7 Polar Bear \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 5.3500191860566515,
+  "box_size": [
+   3.7450134302396556,
+   3.650458412943408
+  ]
+ },
+ "vertices": 4294,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "shin_fl",
+  "shin_fr",
+  "shin_hl",
+  "shin_hr",
+  "snout",
+  "torso"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "vf_rig.py (approved 2026-11-17) + the video acts of vf_rig_video.py (proposed 2026-12-06, not approved)"
+}

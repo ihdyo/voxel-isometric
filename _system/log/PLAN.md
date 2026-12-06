@@ -116,3 +116,23 @@ and expression of the animals like walking, and other animation that usualy the 
   packs; adjust after the first sales. The licence text and the Gumroad cover are the owner's.
 - [ ] Relock the standards after the owner has seen the cards without the logo (`package.py`, and the earlier drift in
   `vf_standards`, `vf_color`, `infographic`, `vf_rig`): `vf.py lock "..."`, `vf.py standards --write`.
+
+## 2026-12-06 · Open after the 199 records
+- [x] Records and mds of Fauna volume 2 (`000102`–`000201`) and Flora volume 1 (`000202`–`000300`; the Saguaro is `000101`): created, validated.
+- [ ] **Research step for the 199** (the facts are drafts from general knowledge): read each species page and IUCN assessment, replace the two
+  lookup sources, verify the figures and the IUCN codes (see each `notes`), fill `conservation.assessed` and `trend`.
+- [ ] **Models** (prompted later by the owner with `_for human_/key-prompt.md` + the item's `docs/voxel-model.md`), then build, preview, rig,
+  the two approvals. Until then `vf.py verify` reports each new item as having no reference photographs (as for any Research item).
+- [ ] `vf.py registry` and `vf.py lineups` were not re-run for the new items (the Registry workbook and `STATUS.md` still list 100 animals).
+## 2026-12-06 · Open: Fauna (Nilant)
+- [x] `02 Voxels/03 Fauna (Nilant)/`: 28 animals (`N-001`–`N-028`, renumbered from `000301`–`000328`), modelled, built, rigged
+  (rig check PASS) and looped at LOW, 60 fps.
+- [x] The owner's second look (2026-12-06): neutral faces (plain black square eyes), eleven models on Voxel Fauna shapes,
+  the zebra's and horse's necks upright with the fauna zebra's mane, the codes `N-001`–`N-028`.
+- [x] **The owner looked at the loops** and approved them (2026-12-06: "yes looks good. lock now"): `vf_rig_video.py` added to
+  `vflib.LOCKED_FILES` and locked alone (`vf.py lock "..." --only vf_rig_video.py`).
+- [x] The five locked files changed since 2026-11-21 (`vf_standards`, `vf_color`, `infographic`, `vf_rig`, `package.py`)
+  relocked with the rest on the owner's word (2026-12-06: "relock").
+- [ ] Use them in Nilant: link or append `blender/<code> · <Name> · Rig.blend` (armature `VF · armature`, one action per act) in place of
+  the Forma builders (`nilant_beasts.*`, `nilant_props.*`, `nilant_world.*`); Nilant's `creature()` drives its own walk cycles today, so
+  the actions need a small adapter there (Nilant's repo, not this one). Scale: 1 voxel = 0.1 m.

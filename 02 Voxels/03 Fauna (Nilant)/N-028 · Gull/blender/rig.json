@@ -1,0 +1,42 @@
+{
+ "code": "N-028",
+ "rigged": "2026-12-06T13:40:08",
+ "blender": "5.3.0",
+ "still_built": "2026-12-06T13:39:17",
+ "motion_hash": "a33e4792ed4f6cee",
+ "rig_engine": "45b7864f57e0bf1b",
+ "plan": "bird",
+ "bones": 7,
+ "fps": 60,
+ "actions": {
+  "pose": 1,
+  "idle": 120,
+  "flap": 120,
+  "look": 180
+ },
+ "blend": "N-028 \u00b7 Gull \u00b7 Rig.blend",
+ "glb": "N-028 \u00b7 Gull \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 2.9945950794640908,
+  "box_size": [
+   2.0962165556248635,
+   1.7727729380130768
+  ]
+ },
+ "vertices": 768,
+ "groups": [
+  "beak",
+  "body",
+  "head",
+  "tail",
+  "wing_l",
+  "wing_r"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "vf_rig.py (approved 2026-11-17) + the video acts of vf_rig_video.py (proposed 2026-12-06, not approved)"
+}

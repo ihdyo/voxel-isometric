@@ -1,0 +1,46 @@
+{
+  "code": "N-027",
+  "common": "Chicken",
+  "scientific": "Gallus gallus domesticus",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "white": "#FAFAF9",
+      "comb": "#FB2C36",
+      "beak": "#FFB900",
+      "shade": "#E7E5E4",
+      "eye": "#171717"
+    },
+    "background": "#A4DDFF",
+    "background_name": "sky blue",
+    "background_oklch": [
+      0.87,
+      0.075,
+      235.0
+    ],
+    "size": {
+      "real_m": 0.45
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "peck",
+      "hop",
+      "flap"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_world.chicken · farm",
+    "model": "new model in the Voxel Fauna style"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Renumbered N-027 (was 000327; owner: the Nilant folders start from N-001)"
+  ]
+}

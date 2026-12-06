@@ -1,0 +1,46 @@
+{
+  "code": "N-007",
+  "common": "Turtle",
+  "scientific": "Testudo hermanni",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "shell": "#7CCF00",
+      "plate": "#497D00",
+      "skin": "#5EA500",
+      "dark": "#3D6300",
+      "eye": "#171717"
+    },
+    "background": "#FAC9A3",
+    "background_name": "sand",
+    "background_oklch": [
+      0.87,
+      0.075,
+      59.4
+    ],
+    "size": {
+      "real_m": 0.45
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "look"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_beasts.turtle · animals (walk)",
+    "model": "new model in the Voxel Fauna style"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes)",
+    "2026-12-06 Renumbered N-007 (was 000307; owner: the Nilant folders start from N-001)"
+  ]
+}

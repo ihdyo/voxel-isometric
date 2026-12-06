@@ -233,6 +233,8 @@ def volume_zips(folder):
 def run(category=None, volume=None, parts=("csv", "zip", "listing"), partial=False, tiers=None, log=print):
     """Build the chosen parts of the chosen volume(s) of one category. Returns a list of problems (empty = all fine)."""
     cat = VL.category(category)
+    if cat.get("internal"):
+        return [f"{cat['label']} is internal (assets for our own videos): it is never published"]
     problems = []
     vols = VL.volumes(cat["key"])
     if not vols:

@@ -1,0 +1,48 @@
+{
+  "code": "N-008",
+  "common": "Camel",
+  "scientific": "Camelus dromedarius",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#E17100",
+      "shade": "#BB4D00",
+      "light": "#FEF3C6",
+      "pack": "#FF637E",
+      "band": "#FFF7ED",
+      "hoof": "#461901",
+      "eye": "#171717"
+    },
+    "background": "#A4DDFF",
+    "background_name": "desert sky",
+    "background_oklch": [
+      0.87,
+      0.075,
+      235.0
+    ],
+    "size": {
+      "real_m": 3.0
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "look"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_beasts.camel · history (walk)",
+    "model": "on the shape of 000050 Bactrian Camel of Voxel Fauna, one hump, Nilant's saddle cloth"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes), model rebuilt in the Voxel Fauna style",
+    "2026-12-06 Renumbered N-008 (was 000308; owner: the Nilant folders start from N-001)"
+  ]
+}

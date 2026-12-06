@@ -1,0 +1,48 @@
+{
+  "code": "N-003",
+  "common": "African Elephant",
+  "scientific": "Loxodonta africana",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "skin": "#99A1AF",
+      "shade": "#6A7282",
+      "tusk": "#FFFBEB",
+      "nail": "#E7E5E4",
+      "white": "#FAFAF9",
+      "eye": "#171717"
+    },
+    "background": "#F2CD9D",
+    "background_name": "dry-grass gold",
+    "background_oklch": [
+      0.869,
+      0.075,
+      74.4
+    ],
+    "size": {
+      "real_m": 6.0
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "graze",
+      "fan"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_beasts.elephant · animals (graze)",
+    "model": "model from 000011 · African Elephant (Voxel Fauna), in a neutral pose"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes)",
+    "2026-12-06 Renumbered N-003 (was 000303; owner: the Nilant folders start from N-001)"
+  ]
+}

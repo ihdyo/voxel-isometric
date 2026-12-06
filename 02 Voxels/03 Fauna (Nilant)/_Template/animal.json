@@ -1,0 +1,38 @@
+{
+  "code": "{{CODE}}",
+  "common": "{{COMMON}}",
+  "scientific": "{{SCIENTIFIC}}",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "main": "#A6A09B",
+      "light": "#F5F5F4",
+      "dark": "#292524",
+      "eye": "#171717"
+    },
+    "background": "#A1DEFD",
+    "background_name": "sky blue",
+    "background_oklch": [
+      0.869,
+      0.075,
+      231.0
+    ],
+    "size": {
+      "real_m": null
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "the Nilant builder this replaces (nilant_beasts.<name>, nilant_props.<name>, ...) and the sets and acts that use it",
+    "model": "new model in the Voxel Fauna style"
+  }
+}

@@ -1,0 +1,123 @@
+{
+ "code": "N-009",
+ "built": "2026-12-06T13:18:29",
+ "blender": "5.3.0",
+ "model_hash": "c1b5619b83107f28",
+ "look_hash": "f98591f35c0c8cc9",
+ "build_standards": {
+  "_system/studio/blender/vf_standards.py": "c878450764209479",
+  "_system/studio/blender/vf_voxel.py": "3a8c897aadf8a319",
+  "_system/studio/blender/vf_scene.py": "a377dedbb887c485"
+ },
+ "standards_version": "2.3",
+ "rig": "iso_top",
+ "geometry": "mob",
+ "model": {
+  "errors": [],
+  "notes": [
+   "posed size 40.0 x 15.0 x 25.0 voxels (L x W x H), 7200 voxels, colours dark, fur, muzzle, nose, parts body, ear_l, ear_r, head, leg_fl, leg_fr, leg_hl, leg_hr, shin_fl, shin_fr, shin_hl, shin_hr, snout, torso; turned ear_l, ear_r"
+  ],
+  "size": [
+   40,
+   15,
+   25
+  ],
+  "voxels": 7200
+ },
+ "frames": {
+  "ILL 1x1": {
+   "ortho_scale": 5.050762750548716,
+   "view": [
+    5.050762750548716,
+    5.050762750548716
+   ],
+   "box_size": [
+    3.535533925384101,
+    3.3884542286396027
+   ]
+  },
+  "ILL 9x16": {
+   "ortho_scale": 7.665114201374745,
+   "view": [
+    4.3116267382732945,
+    7.665114201374745
+   ],
+   "box_size": [
+    3.535533925384101,
+    3.3884542286396027
+   ]
+  },
+  "ILL 16x9": {
+   "ortho_scale": 8.85870386572445,
+   "view": [
+    8.85870386572445,
+    4.983020924470003
+   ],
+   "box_size": [
+    3.535533925384101,
+    3.3884542286396027
+   ]
+  },
+  "INF 1x1": {
+   "ortho_scale": 9.24291933616913,
+   "view": [
+    9.24291933616913,
+    9.24291933616913
+   ],
+   "box_size": [
+    3.535533925384101,
+    3.3884542286396027
+   ]
+  },
+  "INF 9x16": {
+   "ortho_scale": 13.864379004253694,
+   "view": [
+    7.798713189892703,
+    13.864379004253694
+   ],
+   "box_size": [
+    3.535533925384101,
+    3.3884542286396027
+   ]
+  },
+  "INF 16x9": {
+   "ortho_scale": 8.539937017835992,
+   "view": [
+    8.539937017835992,
+    4.803714572532746
+   ],
+   "box_size": [
+    3.535533925384101,
+    3.3884542286396027
+   ]
+  }
+ },
+ "renders": {
+  "LOW": {
+   "ILL 1x1": {
+    "seconds": 2.1,
+    "size": [
+     1024,
+     1024
+    ],
+    "at": "2026-12-06"
+   },
+   "ILL 9x16": {
+    "seconds": 0.5,
+    "size": [
+     576,
+     1024
+    ],
+    "at": "2026-12-06"
+   },
+   "ILL 16x9": {
+    "seconds": 0.5,
+    "size": [
+     1024,
+     576
+    ],
+    "at": "2026-12-06"
+   }
+  }
+ }
+}

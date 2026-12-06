@@ -1,0 +1,124 @@
+{
+ "code": "N-001",
+ "built": "2026-12-06T13:08:32",
+ "blender": "5.3.0",
+ "model_hash": "3e16c1f90f8911de",
+ "look_hash": "a478f69bc41f9f33",
+ "build_standards": {
+  "_system/studio/blender/vf_standards.py": "c878450764209479",
+  "_system/studio/blender/vf_voxel.py": "3a8c897aadf8a319",
+  "_system/studio/blender/vf_scene.py": "a377dedbb887c485"
+ },
+ "standards_version": "2.3",
+ "rig": "iso_top",
+ "geometry": "mob",
+ "model": {
+  "errors": [],
+  "notes": [
+   "448 voxels are not mirrored across y = 0 (fine for a pose or a marking; check it is meant)",
+   "posed size 31.6 x 13.8 x 29.0 voxels (L x W x H), 3036 voxels, colours black, cream, eye, inner, nose, orange, orange2, white, parts body, ear_l, ear_r, head, leg_fl, leg_fr, leg_hl, leg_hr, muzzle, shin_fl, shin_fr, shin_hl, shin_hr, tail; turned ear_l, ear_r, tail"
+  ],
+  "size": [
+   29,
+   13,
+   29
+  ],
+  "voxels": 3036
+ },
+ "frames": {
+  "ILL 1x1": {
+   "ortho_scale": 4.1696199881178995,
+   "view": [
+    4.1696199881178995,
+    4.1696199881178995
+   ],
+   "box_size": [
+    2.5902337106916633,
+    2.9187339916825294
+   ]
+  },
+  "ILL 9x16": {
+   "ortho_scale": 5.615682841607942,
+   "view": [
+    3.1588215984044674,
+    5.615682841607942
+   ],
+   "box_size": [
+    2.5902337106916633,
+    2.9187339916825294
+   ]
+  },
+  "ILL 16x9": {
+   "ortho_scale": 7.630677102437986,
+   "view": [
+    7.630677102437986,
+    4.292255870121367
+   ],
+   "box_size": [
+    2.5902337106916633,
+    2.9187339916825294
+   ]
+  },
+  "INF 1x1": {
+   "ortho_scale": 7.9616311829856246,
+   "view": [
+    7.9616311829856246,
+    7.9616311829856246
+   ],
+   "box_size": [
+    2.5902337106916633,
+    2.9187339916825294
+   ]
+  },
+  "INF 9x16": {
+   "ortho_scale": 11.942446774478434,
+   "view": [
+    6.717626310644119,
+    11.942446774478434
+   ],
+   "box_size": [
+    2.5902337106916633,
+    2.9187339916825294
+   ]
+  },
+  "INF 16x9": {
+   "ortho_scale": 6.626897100456999,
+   "view": [
+    6.626897100456999,
+    3.727629619007062
+   ],
+   "box_size": [
+    2.5902337106916633,
+    2.9187339916825294
+   ]
+  }
+ },
+ "renders": {
+  "LOW": {
+   "ILL 1x1": {
+    "seconds": 2.9,
+    "size": [
+     1024,
+     1024
+    ],
+    "at": "2026-12-06"
+   },
+   "ILL 9x16": {
+    "seconds": 0.7,
+    "size": [
+     576,
+     1024
+    ],
+    "at": "2026-12-06"
+   },
+   "ILL 16x9": {
+    "seconds": 0.8,
+    "size": [
+     1024,
+     576
+    ],
+    "at": "2026-12-06"
+   }
+  }
+ }
+}

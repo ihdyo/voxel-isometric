@@ -1,0 +1,48 @@
+{
+  "code": "N-019",
+  "common": "Cat",
+  "scientific": "Felis catus",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#FFB86A",
+      "stripe": "#FF6900",
+      "belly": "#FFEDD4",
+      "nose": "#FFA1AD",
+      "inner": "#FFCCD3",
+      "eye": "#171717"
+    },
+    "background": "#9CE0F7",
+    "background_name": "powder blue",
+    "background_oklch": [
+      0.869,
+      0.075,
+      221.1
+    ],
+    "size": {
+      "real_m": 0.75
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "trot",
+      "look"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_beasts.cat · farm, lineup (rest, walk)",
+    "model": "on the shape of the Voxel Fauna big cats and fox, in Nilant's tabby colours"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes), model rebuilt in the Voxel Fauna style",
+    "2026-12-06 Renumbered N-019 (was 000319; owner: the Nilant folders start from N-001)"
+  ]
+}

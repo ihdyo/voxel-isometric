@@ -1,0 +1,47 @@
+{
+  "code": "N-020",
+  "common": "Horse",
+  "scientific": "Equus caballus",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#BB4D00",
+      "mane": "#461901",
+      "hoof": "#262626",
+      "blaze": "#FEF3C6",
+      "eye": "#171717"
+    },
+    "background": "#BBE1B2",
+    "background_name": "pasture green",
+    "background_oklch": [
+      0.87,
+      0.075,
+      139.7
+    ],
+    "size": {
+      "real_m": 2.4
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "trot",
+      "graze"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_props.horse · farm (graze), farmsnow (walk)",
+    "model": "built like the Nilant zebra (Voxel Fauna zebra and okapi), in Nilant's horse colours"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes), model rebuilt in the Voxel Fauna style",
+    "2026-12-06 Renumbered N-020 (was 000320; owner: the Nilant folders start from N-001)"
+  ]
+}

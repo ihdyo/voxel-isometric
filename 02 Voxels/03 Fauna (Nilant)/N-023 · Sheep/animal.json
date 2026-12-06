@@ -1,0 +1,46 @@
+{
+  "code": "N-023",
+  "common": "Sheep",
+  "scientific": "Ovis aries",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "wool": "#FAFAF9",
+      "face": "#57534D",
+      "shade": "#E7E5E4",
+      "hoof": "#292524",
+      "eye": "#171717"
+    },
+    "background": "#BBE1B2",
+    "background_name": "meadow green",
+    "background_oklch": [
+      0.87,
+      0.075,
+      139.7
+    ],
+    "size": {
+      "real_m": 1.4
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "graze"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_world.sheep · farm",
+    "model": "on the shape of 000022 Mountain Goat of Voxel Fauna, in Nilant's sheep colours"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes), model rebuilt in the Voxel Fauna style",
+    "2026-12-06 Renumbered N-023 (was 000323; owner: the Nilant folders start from N-001)"
+  ]
+}

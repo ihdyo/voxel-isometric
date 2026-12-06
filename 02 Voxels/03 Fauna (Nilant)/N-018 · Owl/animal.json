@@ -1,0 +1,46 @@
+{
+  "code": "N-018",
+  "common": "Owl",
+  "scientific": "Strix aluco",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#BB4D00",
+      "dark": "#973C00",
+      "face": "#FEF3C6",
+      "light": "#FEE685",
+      "eye": "#171717"
+    },
+    "background": "#B8D7FF",
+    "background_name": "dusk blue",
+    "background_oklch": [
+      0.87,
+      0.065,
+      254.9
+    ],
+    "size": {
+      "real_m": 0.4
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "flap",
+      "look"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_beasts.owl · lineup",
+    "model": "new model in the Voxel Fauna style"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes)",
+    "2026-12-06 Renumbered N-018 (was 000318; owner: the Nilant folders start from N-001)"
+  ]
+}

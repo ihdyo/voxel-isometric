@@ -1,0 +1,123 @@
+{
+ "code": "N-006",
+ "built": "2026-12-06T13:14:47",
+ "blender": "5.3.0",
+ "model_hash": "de565fe0c46f848b",
+ "look_hash": "7d571790dea9d4f4",
+ "build_standards": {
+  "_system/studio/blender/vf_standards.py": "c878450764209479",
+  "_system/studio/blender/vf_voxel.py": "3a8c897aadf8a319",
+  "_system/studio/blender/vf_scene.py": "a377dedbb887c485"
+ },
+ "standards_version": "2.3",
+ "rig": "iso_top",
+ "geometry": "mob",
+ "model": {
+  "errors": [],
+  "notes": [
+   "posed size 29.6 x 13.8 x 35.9 voxels (L x W x H), 2963 voxels, colours antler, back, belly, coat, dark, eye, white, parts body, ear_l, ear_r, head, horn_l, horn_r, leg_fl, leg_fr, leg_hl, leg_hr, muzzle, neck, shin_fl, shin_fr, shin_hl, shin_hr, tail; turned ear_l, ear_r, horn_l, horn_r, tail"
+  ],
+  "size": [
+   29,
+   13,
+   36
+  ],
+  "voxels": 2963
+ },
+ "frames": {
+  "ILL 1x1": {
+   "ortho_scale": 4.847539876188551,
+   "view": [
+    4.847539876188551,
+    4.847539876188551
+   ],
+   "box_size": [
+    2.4748738088305586,
+    3.3932779133319855
+   ]
+  },
+  "ILL 9x16": {
+   "ortho_scale": 5.365580073345385,
+   "view": [
+    3.018138791256779,
+    5.365580073345385
+   ],
+   "box_size": [
+    2.4748738088305586,
+    3.3932779133319855
+   ]
+  },
+  "ILL 16x9": {
+   "ortho_scale": 8.871314806096693,
+   "view": [
+    8.871314806096693,
+    4.99011457842939
+   ],
+   "box_size": [
+    2.4748738088305586,
+    3.3932779133319855
+   ]
+  },
+  "INF 1x1": {
+   "ortho_scale": 9.256077232220367,
+   "view": [
+    9.256077232220367,
+    9.256077232220367
+   ],
+   "box_size": [
+    2.4748738088305586,
+    3.3932779133319855
+   ]
+  },
+  "INF 9x16": {
+   "ortho_scale": 13.884115848330545,
+   "view": [
+    7.809815164685931,
+    13.884115848330545
+   ],
+   "box_size": [
+    2.4748738088305586,
+    3.3932779133319855
+   ]
+  },
+  "INF 16x9": {
+   "ortho_scale": 7.7043346975041525,
+   "view": [
+    7.7043346975041525,
+    4.333688267346086
+   ],
+   "box_size": [
+    2.4748738088305586,
+    3.3932779133319855
+   ]
+  }
+ },
+ "renders": {
+  "LOW": {
+   "ILL 1x1": {
+    "seconds": 2.1,
+    "size": [
+     1024,
+     1024
+    ],
+    "at": "2026-12-06"
+   },
+   "ILL 9x16": {
+    "seconds": 0.5,
+    "size": [
+     576,
+     1024
+    ],
+    "at": "2026-12-06"
+   },
+   "ILL 16x9": {
+    "seconds": 0.4,
+    "size": [
+     1024,
+     576
+    ],
+    "at": "2026-12-06"
+   }
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+  "code": "N-015",
+  "common": "Fish",
+  "scientific": "Carassius auratus",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#FF8904",
+      "fin": "#FFD6A7",
+      "eye": "#171717"
+    },
+    "background": "#9EDFFA",
+    "background_name": "pond blue",
+    "background_oklch": [
+      0.869,
+      0.075,
+      225.7
+    ],
+    "size": {
+      "real_m": 0.2
+    }
+  },
+  "motion": {
+    "plan": "swimmer",
+    "actions": [
+      "pose",
+      "idle",
+      "swim"
+    ],
+    "fps": 60,
+    "options": {
+      "tail_side": 1
+    }
+  },
+  "nilant": {
+    "builder": "nilant_beasts.fish · berg, earth, lakeice (swim)",
+    "model": "new model in the Voxel Fauna style"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes)",
+    "2026-12-06 Renumbered N-015 (was 000315; owner: the Nilant folders start from N-001)"
+  ]
+}

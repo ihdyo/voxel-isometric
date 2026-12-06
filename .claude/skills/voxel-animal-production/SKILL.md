@@ -13,6 +13,13 @@ and 16:9) remain the review sheets. It reuses Nilant's directory conventions and
 (`A:\WORK!!\_startup\Nilant`), adapted for still images. **Never rely on conversation history: this skill,
 `CLAUDE.md` and the files are the instructions.**
 
+**Internal categories** (`"internal": true`, today `02 Voxels/03 Fauna (Nilant)/`, owner 2026-12-06) are assets for our own videos,
+not products: the same models, build, rig and LOW previews, but a **neutral pose** (standing square, head straight ahead, both sides
+alike) and a **neutral face** (plain black square eyes, no whites, glints, brows, lashes or mouth lines; owner 2026-12-06), each on the
+shape of the nearest Voxel Fauna animal, the colours of the thing they replace, the category's `motion_engine` (`vf_rig_video.py`: this skill's motion
+library plus graze, trot, peck, look, paddle, keyed at `motion.fps`, 60 for Nilant; locked 2026-12-06), and none of sections 5–6 (no cards, card text,
+documents, sources, registry, stock or Gumroad). The deliverable is the rig `.blend`; review with `vf.py lineups --category <key>`.
+
 ## 0. Before touching any animal (every session)
 1. Read this skill, `CLAUDE.md`, `_system/log/DECISIONS.md` (newest rows win) and `_system/log/PLAN.md`.
 2. `python _system/studio/scripts/vf.py list`, then open the finished animals' `overview.md` and their previews or
@@ -20,7 +27,7 @@ and 16:9) remain the review sheets. It reuses Nilant's directory conventions and
 3. `python _system/studio/scripts/vf.py verify` must pass before and after your work.
 4. Reuse the engine and the standards as they are. Do not change a standard (camera, voxel size, light, colour,
    materials, profiles, sizes, layouts, copy rules) without the owner's approval: show before/after stills, then
-   `vf.py lock "what and why"` and `vf.py standards --write`.
+   `vf.py lock "what and why"` and `vf.py standards --write` (an OK for some files only: `--only <file> ...`).
 5. Every animal passes two owner approvals: the LOW preview (`vf.py approve <code> preview`) before any ULTRA render,
    and the finished animal (`vf.py approve <code> final`). Never approve on the owner's behalf. The owner asked for
    the ten examples 000001 to 000010 at once (2026-11-16), then five more (000011 to 000015) and ten more
@@ -347,7 +354,7 @@ rendering).
 
 ## 6. Registry, publish log, IDs and stock
 - Animal code: six digits, `000001`, `000002`, … (owner, 2026-11-21: "remove the yy id completely and make it 6
-  digits"; was `YY-SEQ`, `26-001`); the folder `02 Voxels/01 Fauna/000001 · Red Fox` (the code is one running number across every category; the folder is the category). Image ID `VF-<code>-<item>`
+  digits"; was `YY-SEQ`, `26-001`); the folder `02 Voxels/01 Fauna/000001 · Red Fox` (the code is one running number across every sold category; the folder is the category; an internal category with a `code_prefix` counts its own: Fauna (Nilant) `N-001`, owner 2026-12-06). Image ID `VF-<code>-<item>`
   (`VF-000001-MASTER-DYN`); the export file is `export/<Image ID>.<ext>`.
 - **The registry lists the animals; the platforms have their own workbooks** (owner, 2026-11-21: "the registry excel
   should list the animal info. the platform target should listed in different excel files"):

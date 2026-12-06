@@ -312,7 +312,7 @@ def refresh_animals(folders=None):
     """Every item's row in its category's registry (rebuilt from each animal.json); typed Notes are kept. The platform
     workbooks are untouched (an item gets its platform rows at `vf.py register`, once its package exists)."""
     n = 0
-    for key in VL.CATEGORIES:
+    for key in VL.public_keys():               # an internal category (03 Fauna (Nilant)) is never registered
         mine = [d for d in (folders or VL.animal_dirs(key)) if VL.category_of(d) == key]
         if not mine:
             continue

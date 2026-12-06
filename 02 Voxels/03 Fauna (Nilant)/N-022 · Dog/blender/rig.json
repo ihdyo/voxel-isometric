@@ -1,0 +1,53 @@
+{
+ "code": "N-022",
+ "rigged": "2026-12-06T13:33:53",
+ "blender": "5.3.0",
+ "still_built": "2026-12-06T13:32:19",
+ "motion_hash": "ed5e822557ba89e7",
+ "rig_engine": "45b7864f57e0bf1b",
+ "plan": "walker",
+ "bones": 16,
+ "fps": 60,
+ "actions": {
+  "pose": 1,
+  "idle": 120,
+  "walk": 120,
+  "trot": 60,
+  "look": 180,
+  "sniff": 120
+ },
+ "blend": "N-022 \u00b7 Dog \u00b7 Rig.blend",
+ "glb": "N-022 \u00b7 Dog \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 3.3517470138608325,
+  "box_size": [
+   2.3462229097025826,
+   2.23917687125504
+  ]
+ },
+ "vertices": 1678,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "shin_fl",
+  "shin_fr",
+  "shin_hl",
+  "shin_hr",
+  "snout",
+  "tail",
+  "tail_tip"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "vf_rig.py (approved 2026-11-17) + the video acts of vf_rig_video.py (proposed 2026-12-06, not approved)"
+}

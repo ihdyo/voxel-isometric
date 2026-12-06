@@ -1,0 +1,43 @@
+{
+  "code": "N-010",
+  "common": "Polar Bear",
+  "scientific": "Ursus maritimus",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "fur": "#FFFBEB",
+      "dark": "#171717"
+    },
+    "background": "#B0D9FF",
+    "background_name": "arctic-sea blue",
+    "background_oklch": [
+      0.87,
+      0.068,
+      245.5
+    ],
+    "size": {
+      "real_m": 2.2
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "sniff"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "sets/arctic.polar_bear · arctic",
+    "model": "model from 000009 · Polar Bear (Voxel Fauna), in a neutral pose"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes)",
+    "2026-12-06 Renumbered N-010 (was 000310; owner: the Nilant folders start from N-001)"
+  ]
+}

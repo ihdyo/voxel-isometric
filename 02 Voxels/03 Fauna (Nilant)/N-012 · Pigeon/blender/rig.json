@@ -1,0 +1,48 @@
+{
+ "code": "N-012",
+ "rigged": "2026-12-06T13:22:33",
+ "blender": "5.3.0",
+ "still_built": "2026-12-06T13:21:14",
+ "motion_hash": "629f80af71e0b16b",
+ "rig_engine": "45b7864f57e0bf1b",
+ "plan": "bird",
+ "bones": 11,
+ "fps": 60,
+ "actions": {
+  "pose": 1,
+  "idle": 120,
+  "peck": 120,
+  "hop": 120,
+  "flap": 120,
+  "look": 180
+ },
+ "blend": "N-012 \u00b7 Pigeon \u00b7 Rig.blend",
+ "glb": "N-012 \u00b7 Pigeon \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 3.121752196124622,
+  "box_size": [
+   1.9749335206550924,
+   2.1852265372872353
+  ]
+ },
+ "vertices": 1190,
+ "groups": [
+  "beak",
+  "body",
+  "foot_l",
+  "foot_r",
+  "head",
+  "leg_l",
+  "leg_r",
+  "tail",
+  "wing_l",
+  "wing_r"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "vf_rig.py (approved 2026-11-17) + the video acts of vf_rig_video.py (proposed 2026-12-06, not approved)"
+}

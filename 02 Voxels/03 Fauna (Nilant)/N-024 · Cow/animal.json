@@ -1,0 +1,46 @@
+{
+  "code": "N-024",
+  "common": "Cow",
+  "scientific": "Bos taurus",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "white": "#FAFAF9",
+      "patch": "#292524",
+      "muzzle": "#FDA5D5",
+      "horn": "#FEF3C6",
+      "eye": "#171717"
+    },
+    "background": "#BBE1B2",
+    "background_name": "pasture green",
+    "background_oklch": [
+      0.87,
+      0.075,
+      139.7
+    ],
+    "size": {
+      "real_m": 2.5
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "graze"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_world.cow · farm",
+    "model": "on the shape of 000054 Highland Cattle of Voxel Fauna, in Nilant's Holstein colours"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes), model rebuilt in the Voxel Fauna style",
+    "2026-12-06 Renumbered N-024 (was 000324; owner: the Nilant folders start from N-001)"
+  ]
+}

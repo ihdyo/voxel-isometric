@@ -1,5 +1,5 @@
 {
-  "_about": "The categories of Voxel Isometric: one entry per kind of thing we build. A category's items live in 02 Voxels/<folder>/ as '<code> · <Common name>/'. Codes are one running six-digit number across the whole library (000001 ... ), so a code names exactly one item and an Image ID VF-<code>-... is unique everywhere; the folder says which category it is. Volumes (Gumroad, stock CSVs) are counted inside a category, in code order, volume_size items each. Add a category here, give it a folder in 02 Voxels/ and a section in _for human_/key-prompt.md.",
+  "_about": "The categories of Voxel Isometric: one entry per kind of thing we build. A category's items live in 02 Voxels/<folder>/ as '<code> · <Common name>/'. Codes are one running six-digit number across the sold categories (000001 ... ), so a code names exactly one item and an Image ID VF-<code>-... is unique everywhere; the folder says which category it is. A category with a code_prefix counts its own items instead, code_digits wide (Fauna (Nilant): N-001, N-002, ...; owner 2026-12-06). Volumes (Gumroad, stock CSVs) are counted inside a category, in code order, volume_size items each. Add a category here, give it a folder in 02 Voxels/ and a section in _for human_/key-prompt.md.",
   "default": "fauna",
   "categories": {
     "fauna": {
@@ -44,6 +44,21 @@
         "nature",
         "botanical"
       ]
+    },
+    "nilant": {
+      "folder": "03 Fauna (Nilant)",
+      "label": "Fauna (Nilant)",
+      "collection": "Voxel Fauna (Nilant)",
+      "noun": "animal",
+      "plural": "animals",
+      "status": "internal",
+      "internal": true,
+      "code_prefix": "N-",
+      "code_digits": 3,
+      "use": "Animal assets for the Nilant videos (owner, 2026-12-06): the animals Nilant's sets and model library use, in the voxel style, rigged and animated; the deliverable is the rig .blend. No cards, no card text, no documents, no stock, no Gumroad, no registry.",
+      "key_prompt": "B",
+      "motion_engine": "vf_rig_video.py",
+      "engine": "ready: models and rig as fauna; motion vf_rig.py plus the video acts of vf_rig_video.py (graze, trot, peck, look), keyed at 60 fps"
     }
   }
 }

@@ -244,3 +244,79 @@ two files; commit to GitHub.
   `Filename,Description,Keywords,Categories,Editorial,Mature content,illustration`, LF, `Animals/Wildlife,Arts`), `publish.py`
   (volume CSVs, Gumroad zips by version, the listing), `vf.py publish`, `gumroad.json` (versions and prices),
   `registry.py` (three platforms, a Volumes sheet for Gumroad). The 202 generated CSVs are byte-identical to the owner's.
+
+## 2026-12-06 · Records only: Fauna volume 2 and Flora volume 1 (Claude, the owner's prompt)
+- **Asked:** "create 101-201 fauna records and 1-100 flora records. just create the records first and its mds. the model is later
+  prompted but not now." Codes are one running number, `000101` is the Saguaro, so the records are `000102`–`000201` (fauna, 100) and
+  `000202`–`000300` (flora, 99; with the Saguaro that is the 100 of volume 1). See the DECISIONS row of today.
+- **Fauna (100):** 000102 Leopard … 000201 Common Cuttlefish: carnivorans, hoofed and heavy mammals, primates, small mammals, marsupials,
+  a bat, a sirenian, birds, lizards, snakes, a crocodilian, a turtle, amphibians, fish and sharks, insects, arachnids, a crustacean and a
+  cephalopod, each on one of the body plans of the production skill (motion plan and actions set in `animal.json → motion`).
+  **Flora (99):** 000202 English Oak … 000300 Pumpkin: broadleaf trees, conifers, palms and cycads, cacti, succulents, carnivorous plants,
+  flowers, water plants, shrubs, ferns, grasses and crops, on the plant plans of Part C (tree, conifer, palm, cactus, rosette, flower,
+  bush, grass, stalk, groundfruit, trap, fern, pad; all `sitter` + idle).
+- **Made with a throwaway generator** (not in the repo): compact per-species data (names, palette, card copy, stats, brief) turned into the
+  five files per item and validated with `vf.check_animal` (limits, palette vs brief, background contrast ΔE ≥ 20, card fit): 199 records,
+  0 errors. The template's `blender/model.py` stub was removed from each new folder so `verify` does not read a placeholder as a model.
+- **Open (the research step, per item):** read the species page and the IUCN assessment and replace sources 1–2; verify every figure and
+  the IUCN code (the ones I was least sure of carry a line in `notes`); fill `conservation.assessed` and `trend`; then the models, one at a time.
+  No photographs: removed for every item (owner), so the new records have no photo sections. The Indonesian copy (`i18n.id`) was generated the same day.
+  `i18n.id` is a draft translation of the unverified English copy for all 199 (checked against the card limits and the 9x16 fact box); re-translate any line whose English changes in the research step.
+## 2026-12-06 · Fauna (Nilant): the animals of the Nilant videos in the voxel style (Claude, the owner's prompt)
+- **Asked:** a new folder "Fauna (Nilant)" listing the fauna Nilant uses, generated in the voxel style, rigged and animated with the poses
+  a Nilant video needs; no card text and no over-description; the deliverable is the `.blend`; LOW render previews to look at.
+- **The list** came from Nilant's code (`explained-by-nilant/_system/studio/blender`: `nilant_beasts`, `nilant_props`, `nilant_world`,
+  `sets/arctic`, `nilant_live.bird`) and the acts its sets ask of each animal (`L.creature(..., act=...)`): 28 animals, `000301`–`000328`
+  in `02 Voxels/03 Fauna (Nilant)/` (README there: code, animal, actions, the Nilant builder it replaces and the sets that use it).
+- **Category `nilant`** (`_system/data/categories.json`, `"internal": true`, `"motion_engine": "vf_rig_video.py"`): `vflib.is_internal`,
+  `public_keys`; `vf.py check` asks an internal item for names, look, model and motion only; registry, publish, register, stock, overview
+  and the fauna batches skip it; previews render the 1:1 still only; `vf.py lineups --category nilant` writes the stills, rig check,
+  motion and one all-actions GIF per animal into its `_preview/`.
+- **Models:** the six Voxel Fauna already has (lion, elephant, zebra, giraffe, polar bear, red fox) copied in a neutral pose (standing
+  square, the head straight ahead, symmetric: a set turns and moves them); rabbit, frog, octopus on the fauna shapes in Nilant's colours;
+  19 new (Niyu the golden retriever, deer, turtle, camel, brown bear, seal, pigeon, fish, honey bee, owl, cat, horse, duck, dog, sheep,
+  cow, pig, chicken, gull), in Nilant's colours as hexes, each inside its size budget, `check` 0 errors.
+- **Motion:** `_system/studio/blender/vf_rig_video.py` (new, not locked) = `vf_rig.py` untouched plus five acts named after Nilant's:
+  graze (neck and head down, nibble, chew, glance; an elephant plucks with its trunk), trot, peck, look (a lion turns with its mane),
+  paddle (a duck afloat); every action keyed at `motion.fps` = 60 (frame counts scaled from 24 fps, same seconds). The Voxel Fauna rigs
+  are not affected (their rig state still hashes `vf_rig.py` alone).
+- **Built and checked:** all 28 built, rigged and looped at LOW at 60 fps; rig check PASS on all 28 (6 to 19 bones). Every action was
+  reviewed frame by frame and fixed where it read wrong: the elephant's graze became the trunk pluck, the neckless grazers (cow, pig,
+  sheep) dip 40°, the lion's mane copied with the fauna's camera turn was set straight, the deer's dark back moved to its top face.
+  `vf.py verify`: nothing on `000301`–`000328`; its 105 problems all predate this work (5 locked files changed since 2026-11-21, 100
+  Voxel Fauna animals without reference photos). For the owner: `02 Voxels/03 Fauna (Nilant)/_preview/` (illustrations, rig check,
+  motion GIF, `actions/` one GIF per animal with all its actions). Open: the deer's and horse's grazes stop at mid-leg height (the neck
+  is short for the legs); the owner's look decides whether that needs a longer neck or a deeper bend.
+## 2026-12-06 · Fauna (Nilant): neutral faces, Voxel Fauna shapes, the manes, codes N-001 (Claude, the owner's two prompts)
+- **Asked:** "the voxel animal for nilant shouldnt be having the expression face … horse and zebra, i think the neck is ugly …
+  the cat also ugly formatted. some animals not in my style of voxel fauna. fix it"; then "the horse and zebra hair is ugly
+  formatted, fix them. then also the folder inside fauna for nilant should start from N-001 (nilant 001)".
+- **Faces:** every face is plain black square eyes (2 x 2, 1 x 1 on a head five wide or less, white on the bee): the lion's,
+  elephant's, giraffe's, turtle's, bears', rabbit's, frog's, fish's, bee's, octopus's, owl's, duck's and fox's whites, glints,
+  pupils, lashes, smiles and mouth lines removed; unused palette keys dropped.
+- **Models on Voxel Fauna shapes (11 rebuilt):** Niyu as Nilant's own model (`forma/niyu.forma`: white, black and orange
+  calico); the deer on the reindeer; the camel on the Bactrian camel; the pigeon on the puffin; the cat on the big cats; the
+  dog on the wolf; the sheep on the mountain goat; the cow on the highland cattle; the pig on the hippo and wombat; the zebra
+  and horse on `000025 · Plains Zebra` with the neck straight and upright and the head held level in front of its top. The
+  manes: the zebra's the fauna zebra's striped brush (three wide, over the top of the neck and down its back); the horse's a
+  slim dark crest lying along the back and top of the neck with the neck's back edge dark, on over the poll to a forelock
+  (a first try with the zebra's full brush read as a dark slab behind the head).
+- **Codes `N-001`–`N-028`** (the old order; `000301` → `N-001` … `000328` → `N-028`): `categories.json` → nilant
+  `code_prefix` "N-", `code_digits` 3; `vflib.code_format(key)`, `animal_dirs` globs each category's own pattern,
+  `next_code(key)` counts per prefix (the sold categories go on at `000301`, Fauna (Nilant) at `N-029`); `vf.py new` passes
+  the category. Each item's built files were removed, the code set in `animal.json` (with a history line) and the model's
+  docstring, the folder renamed, the old preview cache and action GIFs dropped, then all 28 rebuilt.
+- **Built and checked:** all 28 built, rigged and looped at LOW (rig check PASS 28/28); the loops of the rebuilt models
+  reviewed frame by frame (Niyu, zebra, horse, deer, camel, pigeon, cat, dog, sheep, cow, pig); `vf.py lineups --category
+  nilant` rewrote `_preview/` (illustrations, rig check, motion, 28 action GIFs named `N-0NN · …`). `vf.py verify`: 105
+  problems, the same as before and none on `N-001`–`N-028` (5 locked files changed since 2026-11-21, 100 Voxel Fauna
+  animals without reference photos). Docs: CLAUDE.md, `02 Voxels/README.md`, the Nilant README, SKILL.md, DECISIONS.
+- **Open:** the owner's look at `_preview/`; on the OK, `vf_rig_video.py` into the lock. The deer's and horse's grazes still
+  stop near mid-leg (the necks are short for the legs).
+- **Locked** (owner: "yes looks good. lock now"): `vf_rig_video.py` added to `vflib.LOCKED_FILES` and locked alone with the new
+  `vf.py lock "..." --only <file>` (it updates only the files named and records the lock under `partial` in
+  `standards.lock.json`; `verify` names each file's own lock date). The five files changed since the lock of 2026-11-21 were
+  not relocked (they wait for the owner's look). `vf.py standards --write` run; `verify`: 105 problems, as before.
+- **Relocked** (owner: "relock"): `vf.py lock "..."`, every locked file (10) at its current state, standards v2.3 dated
+  2026-12-06; `vf.py standards --write`. `verify`: 100 problems, all Voxel Fauna 000001–000100 without reference photographs
+  (`assets/photos/` emptied in the working tree before this session).

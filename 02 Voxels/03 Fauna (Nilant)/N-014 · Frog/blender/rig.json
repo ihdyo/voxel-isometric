@@ -1,0 +1,44 @@
+{
+ "code": "N-014",
+ "rigged": "2026-12-06T13:25:29",
+ "blender": "5.3.0",
+ "still_built": "2026-12-06T13:24:06",
+ "motion_hash": "77123d3f552d447c",
+ "rig_engine": "45b7864f57e0bf1b",
+ "plan": "hopper",
+ "bones": 9,
+ "fps": 60,
+ "actions": {
+  "pose": 1,
+  "idle": 120,
+  "hop": 120,
+  "look": 180
+ },
+ "blend": "N-014 \u00b7 Frog \u00b7 Rig.blend",
+ "glb": "N-014 \u00b7 Frog \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 3.4375720225052477,
+  "box_size": [
+   2.406300415753673,
+   2.3729939721524715
+  ]
+ },
+ "vertices": 1176,
+ "groups": [
+  "body",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "shin_hl",
+  "shin_hr"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "vf_rig.py (approved 2026-11-17) + the video acts of vf_rig_video.py (proposed 2026-12-06, not approved)"
+}

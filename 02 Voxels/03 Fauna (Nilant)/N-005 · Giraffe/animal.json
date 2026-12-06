@@ -1,0 +1,46 @@
+{
+  "code": "N-005",
+  "common": "Giraffe",
+  "scientific": "Giraffa camelopardalis",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "patch": "#BB4D00",
+      "base": "#FEF3C6",
+      "mane": "#973C00",
+      "dark": "#292524",
+      "eye": "#0A0A0A"
+    },
+    "background": "#9EDFF9",
+    "background_name": "savanna-sky blue",
+    "background_oklch": [
+      0.869,
+      0.075,
+      225.1
+    ],
+    "size": {
+      "real_m": 5.0
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "graze"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_beasts.giraffe · animals (graze, walk)",
+    "model": "model from 000010 · Giraffe (Voxel Fauna), in a neutral pose"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes)",
+    "2026-12-06 Renumbered N-005 (was 000305; owner: the Nilant folders start from N-001)"
+  ]
+}

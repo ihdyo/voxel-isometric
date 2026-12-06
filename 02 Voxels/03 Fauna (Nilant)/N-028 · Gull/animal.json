@@ -1,0 +1,47 @@
+{
+  "code": "N-028",
+  "common": "Gull",
+  "scientific": "Larus argentatus",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "white": "#FAFAF9",
+      "wing": "#D6D3D1",
+      "tip": "#171717",
+      "beak": "#FFB900",
+      "spot": "#FB2C36",
+      "feet": "#FDA5D5",
+      "eye": "#171717"
+    },
+    "background": "#9EDFFA",
+    "background_name": "sea sky",
+    "background_oklch": [
+      0.869,
+      0.075,
+      225.7
+    ],
+    "size": {
+      "real_m": 0.6
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "flap",
+      "look"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_live.bird (the gulls and birds over the sets: fly)",
+    "model": "new model in the Voxel Fauna style"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Renumbered N-028 (was 000328; owner: the Nilant folders start from N-001)"
+  ]
+}

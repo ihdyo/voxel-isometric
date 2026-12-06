@@ -1,0 +1,124 @@
+{
+ "code": "N-024",
+ "built": "2026-12-06T13:34:55",
+ "blender": "5.3.0",
+ "model_hash": "141d4fea73e0ee6a",
+ "look_hash": "7943e95a29365330",
+ "build_standards": {
+  "_system/studio/blender/vf_standards.py": "c878450764209479",
+  "_system/studio/blender/vf_voxel.py": "3a8c897aadf8a319",
+  "_system/studio/blender/vf_scene.py": "a377dedbb887c485"
+ },
+ "standards_version": "2.3",
+ "rig": "iso_top",
+ "geometry": "mob",
+ "model": {
+  "errors": [],
+  "notes": [
+   "328 voxels are not mirrored across y = 0 (fine for a pose or a marking; check it is meant)",
+   "posed size 36.5 x 15.0 x 21.0 voxels (L x W x H), 4551 voxels, colours eye, horn, muzzle, patch, white, parts body, ear_l, ear_r, head, horn_l, horn_r, leg_fl, leg_fr, leg_hl, leg_hr, muzzle, shin_fl, shin_fr, shin_hl, shin_hr, tail; turned tail"
+  ],
+  "size": [
+   35,
+   15,
+   21
+  ],
+  "voxels": 4551
+ },
+ "frames": {
+  "ILL 1x1": {
+   "ortho_scale": 4.444671375517128,
+   "view": [
+    4.444671375517128,
+    4.444671375517128
+   ],
+   "box_size": [
+    3.1112699628619893,
+    3.0618552565574646
+   ]
+  },
+  "ILL 9x16": {
+   "ortho_scale": 6.745300732492118,
+   "view": [
+    3.7942316620268164,
+    6.745300732492118
+   ],
+   "box_size": [
+    3.1112699628619893,
+    3.0618552565574646
+   ]
+  },
+  "ILL 16x9": {
+   "ortho_scale": 8.004850343941083,
+   "view": [
+    8.004850343941083,
+    4.502728318466859
+   ],
+   "box_size": [
+    3.1112699628619893,
+    3.0618552565574646
+   ]
+  },
+  "INF 1x1": {
+   "ortho_scale": 8.352032887499906,
+   "view": [
+    8.352032887499906,
+    8.352032887499906
+   ],
+   "box_size": [
+    3.1112699628619893,
+    3.0618552565574646
+   ]
+  },
+  "INF 9x16": {
+   "ortho_scale": 12.528049331249855,
+   "view": [
+    7.047027748828044,
+    12.528049331249855
+   ],
+   "box_size": [
+    3.1112699628619893,
+    3.0618552565574646
+   ]
+  },
+  "INF 16x9": {
+   "ortho_scale": 7.515144837830892,
+   "view": [
+    7.515144837830892,
+    4.227268971279877
+   ],
+   "box_size": [
+    3.1112699628619893,
+    3.0618552565574646
+   ]
+  }
+ },
+ "renders": {
+  "LOW": {
+   "ILL 1x1": {
+    "seconds": 1.4,
+    "size": [
+     1024,
+     1024
+    ],
+    "at": "2026-12-06"
+   },
+   "ILL 9x16": {
+    "seconds": 0.4,
+    "size": [
+     576,
+     1024
+    ],
+    "at": "2026-12-06"
+   },
+   "ILL 16x9": {
+    "seconds": 0.4,
+    "size": [
+     1024,
+     576
+    ],
+    "at": "2026-12-06"
+   }
+  }
+ }
+}

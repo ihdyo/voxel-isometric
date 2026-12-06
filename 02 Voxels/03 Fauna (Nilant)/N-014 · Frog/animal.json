@@ -1,0 +1,46 @@
+{
+  "code": "N-014",
+  "common": "Frog",
+  "scientific": "Rana temporaria",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "skin": "#7CCF00",
+      "dark": "#3D6300",
+      "mid": "#5EA500",
+      "belly": "#D8F999",
+      "eye": "#171717"
+    },
+    "background": "#F9C1E0",
+    "background_name": "lily pink",
+    "background_oklch": [
+      0.87,
+      0.075,
+      344.4
+    ],
+    "size": {
+      "real_m": 0.09
+    }
+  },
+  "motion": {
+    "plan": "hopper",
+    "actions": [
+      "pose",
+      "idle",
+      "hop",
+      "look"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_beasts.frog · farm (rest)",
+    "model": "new model in the Voxel Fauna style"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes)",
+    "2026-12-06 Renumbered N-014 (was 000314; owner: the Nilant folders start from N-001)"
+  ]
+}

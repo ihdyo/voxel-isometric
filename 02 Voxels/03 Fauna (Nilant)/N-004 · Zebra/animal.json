@@ -1,0 +1,46 @@
+{
+  "code": "N-004",
+  "common": "Zebra",
+  "scientific": "Equus quagga",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "white": "#FAFAF9",
+      "stripe": "#171717",
+      "muzzle": "#44403B",
+      "eye": "#171717"
+    },
+    "background": "#F3CD9E",
+    "background_name": "savanna gold",
+    "background_oklch": [
+      0.871,
+      0.075,
+      72.7
+    ],
+    "size": {
+      "real_m": 2.8
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "trot",
+      "graze"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_beasts.zebra · animals (graze)",
+    "model": "000025 Plains Zebra of Voxel Fauna, the neck rebuilt straight and upright (owner 2026-12-06)"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes), model rebuilt in the Voxel Fauna style",
+    "2026-12-06 Renumbered N-004 (was 000304; owner: the Nilant folders start from N-001)"
+  ]
+}

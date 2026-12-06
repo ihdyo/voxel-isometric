@@ -1,0 +1,46 @@
+{
+  "code": "N-002",
+  "common": "Lion",
+  "scientific": "Panthera leo",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#FFB86A",
+      "mane": "#973C00",
+      "muzzle": "#FFEDD4",
+      "nose": "#44403B",
+      "eye": "#0A0A0A"
+    },
+    "background": "#B9B3E8",
+    "background_name": "dusk lavender",
+    "background_oklch": [
+      0.79,
+      0.075,
+      290.3
+    ],
+    "size": {
+      "real_m": 2.8
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "look"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_beasts.lion · animals (rest)",
+    "model": "model from 000008 · Lion (Voxel Fauna), in a neutral pose"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes)",
+    "2026-12-06 Renumbered N-002 (was 000302; owner: the Nilant folders start from N-001)"
+  ]
+}

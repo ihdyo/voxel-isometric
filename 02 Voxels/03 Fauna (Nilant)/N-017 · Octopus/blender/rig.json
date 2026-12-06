@@ -1,0 +1,46 @@
+{
+ "code": "N-017",
+ "rigged": "2026-12-06T13:28:22",
+ "blender": "5.3.0",
+ "still_built": "2026-12-06T13:27:28",
+ "motion_hash": "34f4c9a93d40dfcb",
+ "rig_engine": "45b7864f57e0bf1b",
+ "plan": "walker",
+ "bones": 11,
+ "fps": 60,
+ "actions": {
+  "pose": 1,
+  "idle": 120,
+  "walk": 120,
+  "look": 180
+ },
+ "blend": "N-017 \u00b7 Octopus \u00b7 Rig.blend",
+ "glb": "N-017 \u00b7 Octopus \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 4.096845993772149,
+  "box_size": [
+   2.5947609093854584,
+   2.8677921956405044
+  ]
+ },
+ "vertices": 2036,
+ "groups": [
+  "arm_l",
+  "arm_r",
+  "body",
+  "foot_l",
+  "foot_r",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "vf_rig.py (approved 2026-11-17) + the video acts of vf_rig_video.py (proposed 2026-12-06, not approved)"
+}

@@ -1,0 +1,46 @@
+{
+  "code": "N-009",
+  "common": "Brown Bear",
+  "scientific": "Ursus arctos",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "fur": "#973C00",
+      "dark": "#461901",
+      "muzzle": "#E17100",
+      "nose": "#171717"
+    },
+    "background": "#B2E3BB",
+    "background_name": "pine green",
+    "background_oklch": [
+      0.871,
+      0.075,
+      150.1
+    ],
+    "size": {
+      "real_m": 2.2
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "sniff",
+      "look"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_beasts.bear · earth (walk)",
+    "model": "new model in the Voxel Fauna style"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes)",
+    "2026-12-06 Renumbered N-009 (was 000309; owner: the Nilant folders start from N-001)"
+  ]
+}

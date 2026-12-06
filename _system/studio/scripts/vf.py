@@ -43,7 +43,8 @@
                               bent in turn moves its section and everything below it and nothing else; T-pose and
                               bent renders, sections coloured by bone, bones on top -> anim/VF-<code>-RIG-check.png
   verify                      standards lock, the skill's standards table, every animal's check and build
-  lock "<what and why>"       re-fingerprint the standards after the owner's OK (logs a DECISIONS row)
+  lock "<what and why>"       re-fingerprint the standards after the owner's OK (logs a DECISIONS row);
+                              --only <file> ... locks just those files, the others keep their lock
   standards [--write]         the standards table (--write puts it into the skill)
 """
 import argparse
@@ -123,13 +124,18 @@ def check_animal(folder, animal, strict=False):
     """Returns (errors, warnings). strict = the final gate (photos, docs, sources all required)."""
     E, W = [], []
     real = animal.get("code") != "00-000"
-    for k in ("code", "common", "scientific", "status", "look", "info", "sources"):
+    # an internal category (03 Fauna (Nilant): rigged assets for our own videos) has no cards, sources, documents,
+    # photos, stock metadata or exports: only the look, the model and the motion are checked
+    internal = real and bool(folder) and VL.is_internal(folder)
+    need = ("code", "common", "scientific", "status", "look", "motion") if internal else \
+        ("code", "common", "scientific", "status", "look", "info", "sources")
+    for k in need:
         if k not in animal:
             E.append(f"animal.json: missing '{k}'")
     if E:
         return E, W
     lim = ST.INFO_LIMITS
-    if len(animal["common"]) > lim["common"]:
+    if len(animal["common"]) > lim["common"] and not internal:
         E.append(f"common name longer than {lim['common']} characters")
     sci = animal["scientific"].split()
     if len(sci) < 2 or not sci[0][:1].isupper() or not sci[1].islower():
@@ -156,6 +162,8 @@ def check_animal(folder, animal, strict=False):
         has_model = bool(folder) and os.path.exists(os.path.join(folder, "blender", "model.py"))
         (E if has_model else W).append("look.size.real_m is missing (the real longest dimension in metres sets the "
                                        "voxel budget)")
+    if internal:
+        return _check_model_motion(folder, animal, pal, E, W, internal=True)
     # no game or brand name in the stock metadata (the look is blocky-mob style, never a named game)
     import stock as SK
     hits = SK.trademark_hits(animal)
@@ -210,28 +218,7 @@ def check_animal(folder, animal, strict=False):
         E.append(f"conservation code '{cons['code']}' is not an IUCN code ({', '.join(ST.INFO_STYLE['status'])})")
     elif not _srcs(cons):
         E.append("conservation status has no source")
-    # model
-    model = os.path.join(folder, "blender", "model.py") if folder else None
-    if model and os.path.exists(model):
-        try:
-            g = VL.VX.load_model(model)
-            e, notes = g.report(VL.budget(animal)[:2], ST.POSE["max_angle"], ST.POSE["plates"])
-            E += [f"model: {x}" for x in e]
-            W += [f"model: {x}" for x in notes if "not mirrored" in x]
-            miss = [c for c in g.colors() if c not in pal]
-            if miss:
-                E.append(f"model uses colour keys missing from look.palette: {miss}")
-            # section names (_for human_/key-prompt.md Part A rule 5): the rig's motions and the loop stacking (limbs behind the body,
-            # everything else over it) go by them, so a section with any other name would move and layer wrongly
-            bad = sorted(p for p in g.joints if p.split("_")[0] not in ST.SECTION_STEMS)
-            if bad:
-                E.append(f"model: section(s) {bad} not named from vf_standards.SECTION_STEMS (_for human_/key-prompt.md Part A rule 5: "
-                         f"{', '.join(ST.SECTION_STEMS)}); limbs ({', '.join(ST.STACK_LIMBS)}) are drawn behind the "
-                         "body in the loops, every other section over it")
-        except Exception as ex:
-            E.append(f"model.py: {type(ex).__name__}: {ex}")
-    elif real:
-        (E if animal["status"] != "Research" else W).append("blender/model.py is missing")
+    _check_model(folder, animal, pal, E, W, real)
     # documents and photos
     if real:
         doc = os.path.join(folder, "docs", "animal-info.md")
@@ -262,22 +249,7 @@ def check_animal(folder, animal, strict=False):
     except Exception as ex:
         E.append(f"information artwork: {ex}")
     # exports
-    # motion (the animation rig): every animal with a model is rigged and animated (owner, 2026-11-17: "for future
-    # generation of animals, ensure it have everything until it rigged and animated"), so the plan and the actions
-    # are required once model.py exists; a known plan and actions from the library
-    mo = animal.get("motion")
-    if folder and os.path.exists(os.path.join(folder, "blender", "model.py")) and \
-            not ((mo or {}).get("plan") and (mo or {}).get("actions")):
-        E.append("motion: choose motion.plan (walker, sitter, bird, swimmer, sprawler, hopper) and motion.actions "
-                 "(pose, idle, the gait, the species specials) in animal.json")
-    if mo is not None:
-        import vf_rig as VR
-        if mo.get("plan") and mo["plan"] not in VR.PLANS:
-            E.append(f"motion.plan '{mo['plan']}' is not one of {', '.join(VR.PLANS)}")
-        bad = [x for x in (mo.get("actions") or []) + list(mo.get("frames") or {}) + list(mo.get("base") or {})
-               if x not in VR.ACTIONS]
-        if bad:
-            E.append(f"motion: unknown actions {bad} (library: {', '.join(VR.ACTIONS)})")
+    _check_motion(folder, animal, E)
     # the Indonesian card copy (owner, 2026-11-17: "provide the english and bahasa indonesia for animal info"): needed
     # for the ID card once the owner approved the preview
     if (animal.get("approvals") or {}).get("preview"):
@@ -302,6 +274,80 @@ def check_animal(folder, animal, strict=False):
                 with Image.open(p) as im:
                     if im.size != (PK.EXPORT["master"],) * 2:
                         E.append(f"{os.path.basename(p)} is {im.size}, expected {PK.EXPORT['master']} square")
+    return E, W
+
+
+def _check_model(folder, animal, pal, E, W, real):
+    """The model: it loads, fits the budget, uses palette keys only and names its sections from SECTION_STEMS."""
+    model = os.path.join(folder, "blender", "model.py") if folder else None
+    if model and os.path.exists(model):
+        try:
+            g = VL.VX.load_model(model)
+            e, notes = g.report(VL.budget(animal)[:2], ST.POSE["max_angle"], ST.POSE["plates"])
+            E += [f"model: {x}" for x in e]
+            W += [f"model: {x}" for x in notes if "not mirrored" in x]
+            miss = [c for c in g.colors() if c not in pal]
+            if miss:
+                E.append(f"model uses colour keys missing from look.palette: {miss}")
+            # section names (_for human_/key-prompt.md Part A rule 5): the rig's motions and the loop stacking (limbs behind the body,
+            # everything else over it) go by them, so a section with any other name would move and layer wrongly
+            bad = sorted(p for p in g.joints if p.split("_")[0] not in ST.SECTION_STEMS)
+            if bad:
+                E.append(f"model: section(s) {bad} not named from vf_standards.SECTION_STEMS (_for human_/key-prompt.md Part A rule 5: "
+                         f"{', '.join(ST.SECTION_STEMS)}); limbs ({', '.join(ST.STACK_LIMBS)}) are drawn behind the "
+                         "body in the loops, every other section over it")
+        except Exception as ex:
+            E.append(f"model.py: {type(ex).__name__}: {ex}")
+    elif real:
+        (E if animal["status"] != "Research" else W).append("blender/model.py is missing")
+
+
+def motion_engine(folder):
+    """The rig script of an item's category: vf_rig.py (the approved motion), or the category's "motion_engine"
+    (vf_rig_video.py: vf_rig.py plus the video acts, at the video's frame rate)."""
+    try:
+        name = VL.category(VL.category_of(folder)).get("motion_engine") if folder else None
+    except SystemExit:
+        name = None
+    return name or "vf_rig.py"
+
+
+def motion_library(folder):
+    """The motion module whose PLANS and ACTIONS an item may use."""
+    if motion_engine(folder) == "vf_rig_video.py":
+        import vf_rig_video as VR
+    else:
+        import vf_rig as VR
+    return VR
+
+
+def _check_motion(folder, animal, E):
+    # motion (the animation rig): every animal with a model is rigged and animated (owner, 2026-11-17: "for future
+    # generation of animals, ensure it have everything until it rigged and animated"), so the plan and the actions
+    # are required once model.py exists; a known plan and actions from the library
+    mo = animal.get("motion")
+    if folder and os.path.exists(os.path.join(folder, "blender", "model.py")) and \
+            not ((mo or {}).get("plan") and (mo or {}).get("actions")):
+        E.append("motion: choose motion.plan (walker, sitter, bird, swimmer, sprawler, hopper) and motion.actions "
+                 "(pose, idle, the gait, the species specials) in animal.json")
+    if mo is not None:
+        VR = motion_library(folder)
+        if mo.get("plan") and mo["plan"] not in VR.PLANS:
+            E.append(f"motion.plan '{mo['plan']}' is not one of {', '.join(VR.PLANS)}")
+        bad = [x for x in (mo.get("actions") or []) + list(mo.get("frames") or {}) + list(mo.get("base") or {})
+               if x not in VR.ACTIONS]
+        if bad:
+            E.append(f"motion: unknown actions {bad} (library: {', '.join(VR.ACTIONS)})")
+        if mo.get("fps") is not None and (not isinstance(mo["fps"], int) or not 12 <= mo["fps"] <= 120):
+            E.append(f"motion.fps {mo['fps']!r}: a whole number of frames a second, 12 to 120")
+
+
+def _check_model_motion(folder, animal, pal, E, W, internal=False):
+    """What an internal item (03 Fauna (Nilant)) needs besides its look: the model and the motion."""
+    _check_model(folder, animal, pal, E, W, True)
+    _check_motion(folder, animal, E)
+    if internal and (animal.get("motion") or {}).get("fps") is None:
+        W.append("motion.fps is not set: the actions are keyed at 24 fps (Nilant's footage is 60)")
     return E, W
 
 
@@ -411,7 +457,8 @@ def targets(animal, profile, folder):
         dest = os.path.join(VL.CACHE, "preview", code)
     plates = os.path.join(VL.CACHE, "plates", code, profile)
     t = []
-    for kind in ST.KINDS:
+    kinds = ["ILL"] if VL.is_internal(folder) else ST.KINDS       # an internal item has no information artworks
+    for kind in kinds:
         for r in ST.RATIOS:
             final = os.path.join(dest, VL.image_id(code, kind, r) + ".png")
             raw = final if kind == "ILL" else os.path.join(plates, f"INF-{r}.png")
@@ -471,7 +518,8 @@ def contact_sheet(paths_by_kind, target, title):
     rows = []
     for kind in ("ILL", "INF"):
         ims = [Image.open(p).convert("RGB") for p in paths_by_kind.get(kind, []) if os.path.exists(p)]
-        rows.append([im.resize((round(im.width * cell_h / im.height), cell_h)) for im in ims])
+        if ims:
+            rows.append([im.resize((round(im.width * cell_h / im.height), cell_h)) for im in ims])
     width = max(sum(i.width for i in r) + pad * (len(r) + 1) for r in rows if r)
     sheet = Image.new("RGB", (width, head + len(rows) * (cell_h + pad) + pad), "white")
     d = ImageDraw.Draw(sheet)
@@ -868,6 +916,22 @@ def cmd_info(a):
 RIG_ENGINE = "_system/studio/blender/vf_rig.py"
 
 
+def engine_files(folder):
+    """The scripts a rig is built with: vf_rig.py, plus the category's motion engine when it has its own."""
+    eng = motion_engine(folder)
+    return [RIG_ENGINE] + ([f"_system/studio/blender/{eng}"] if eng != "vf_rig.py" else [])
+
+
+def engine_hash(folder):
+    """vf_rig.py's hash for an approved-motion item (as before); vf_rig.py's and the motion engine's for the others."""
+    hs = [VL.file_hash(os.path.join(VL.ROOT, f)) for f in engine_files(folder)]
+    return hs[0] if len(hs) == 1 else hashlib.sha256("+".join(hs).encode()).hexdigest()[:16]
+
+
+def rig_fps(animal):
+    return int((animal.get("motion") or {}).get("fps") or ST.MOTION["fps"])
+
+
 def rig_paths(folder, animal):
     base = os.path.splitext(VL.blend_path(folder, animal))[0]
     return base + " · Rig.blend", base + " · Rig.glb"
@@ -892,8 +956,8 @@ def rig_state(folder, animal):
         why.append("the still .blend was rebuilt")
     if r.get("motion_hash") != motion_hash(animal):
         why.append("motion changed")
-    if r.get("rig_engine") != VL.file_hash(os.path.join(VL.ROOT, RIG_ENGINE)):
-        why.append("vf_rig.py changed")
+    if r.get("rig_engine") != engine_hash(folder):
+        why.append(f"{' or '.join(engine_files(folder))} changed".replace("_system/studio/blender/", ""))
     if not os.path.exists(glb):
         why.append("no .glb")
     return ("stale" if why else "current"), why
@@ -916,16 +980,21 @@ def write_gif(frames, target, fps):
     return target
 
 
-def rig_readme(animal):
+def rig_readme(animal, folder=None):
+    video = bool(folder) and motion_engine(folder) != "vf_rig.py"
     return (f"{collection_of(animal)} · {animal['code']} · {animal['common']} ({animal['scientific']}) · rig\n\n"
             "Built by `python _system/studio/scripts/vf.py rig <code>` from the still .blend beside it (never edit by\n"
-            "hand: change model.py or animal.json -> motion and rig again). The motion is approved (owner, 2026-11-17).\n\n"
-            "Armature 'VF · armature': root (on the ground, carries grounding and hops) -> body -> one bone per jointed\n"
+            "hand: change model.py or animal.json -> motion and rig again). "
+            + ("The motion library is vf_rig.py (approved\n2026-11-17) plus the video acts of vf_rig_video.py "
+               "(graze, trot, peck, look; proposed 2026-12-06).\n\n" if video else
+               "The motion is approved (owner, 2026-11-17).\n\n")
+            + "Armature 'VF · armature': root (on the ground, carries grounding and hops) -> body -> one bone per jointed\n"
             "section on its hinge, parented like the joints in model.py. Mesh 'VF · animal': every section, each\n"
             "vertex weighted 1.0 to its bone (vertex groups), Armature modifier. Rest pose = the model as drawn\n"
             "(T-pose); the action 'pose' is the approved still.\n"
-            "Actions (24 fps, looping): see the armature's custom property vf_actions. Pick one in the Action\n"
-            "editor and play; the scene 'ANIM 1x1' is framed on everything every action does.\n")
+            f"Actions ({rig_fps(animal)} fps, looping, in place: the root stays on the spot, a set moves the armature\n"
+            "along its path): see the armature's custom property vf_actions. Pick one in the Action editor (or lay\n"
+            "them as NLA strips) and play; the scene 'ANIM 1x1' is framed on everything every action does.\n")
 
 
 def do_rig(folder, animal, force=False, preview=True):
@@ -942,11 +1011,11 @@ def do_rig(folder, animal, force=False, preview=True):
     out(f"  rig {code} · {animal['common']}: {', '.join(why) if state != 'current' else 'previews'}")
     blend, glb = rig_paths(folder, animal)
     job = dict(open=VL.blend_path(folder, animal), model=os.path.join(folder, "blender", "model.py"),
-               motion=animal.get("motion") or {}, readme=rig_readme(animal), blend=blend, glb=glb,
+               motion=animal.get("motion") or {}, readme=rig_readme(animal, folder), blend=blend, glb=glb,
                check=dict(dir=check_dir(code)))
-    if preview:
-        job["preview"] = dict(dir=os.path.join(anim_dir(code), "frames"), step=2)
-    res = VL.run_blender(job, f"{code}-rig", script="vf_rig.py")
+    if preview:                                # the previews at 12 fps whatever the keyed rate (24 -> every 2nd)
+        job["preview"] = dict(dir=os.path.join(anim_dir(code), "frames"), step=max(1, round(rig_fps(animal) / 12)))
+    res = VL.run_blender(job, f"{code}-rig", script=motion_engine(folder))
     chk = res.get("check") or {}
     sheet = check_sheet(animal, chk)
     out(f"  rig check {code}: {'PASS' if chk.get('ok') else 'FAIL'} -> {VL.rel(sheet)}")
@@ -954,14 +1023,16 @@ def do_rig(folder, animal, force=False, preview=True):
     rig = res.get("rig") or {}
     data = dict(code=code, rigged=datetime.datetime.now().isoformat(timespec="seconds"), blender=res.get("blender"),
                 still_built=b.get("built"), motion_hash=motion_hash(animal),
-                rig_engine=VL.file_hash(os.path.join(VL.ROOT, RIG_ENGINE)), plan=rig.get("plan"),
+                rig_engine=engine_hash(folder), plan=rig.get("plan"),
                 bones=rig.get("bones"), fps=res.get("fps"),
                 actions={n: v.get("frames") for n, v in (rig.get("actions") or {}).items()},
                 blend=os.path.basename(blend), glb=os.path.basename(glb), frame=res.get("frame"),
                 vertices=rig.get("vertices"), groups=rig.get("groups"),
                 check=dict(ok=chk.get("ok"), weights_ok=chk.get("weights_ok"), missing=chk.get("missing"),
                            failing=[r["bone"] for r in chk.get("rows", []) if not r.get("ok")]),
-                status="APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked")
+                status="APPROVED motion (owner, 2026-11-17); vf_rig.py and vf_standards.MOTION are locked"
+                if motion_engine(folder) == "vf_rig.py" else
+                "vf_rig.py (approved 2026-11-17) + the video acts of vf_rig_video.py (proposed 2026-12-06, not approved)")
     json.dump(data, open(rj, "w", encoding="utf-8"), indent=1, default=str)
     gifs = {}
     step = res.get("step") or 2
@@ -1034,6 +1105,8 @@ def batches():
     """[(label "000001-000025", [folders])] in groups of 25 by code."""
     groups = {}
     for d in VL.animal_dirs():
+        if VL.is_internal(d):                  # an internal category has its own sheets (asset_lineups)
+            continue
         n = int(os.path.basename(d)[:VL.CODE_DIGITS])
         groups.setdefault((n - 1) // BATCH, []).append(d)
     return [(f"{k * BATCH + 1:0{VL.CODE_DIGITS}d}-{(k + 1) * BATCH:0{VL.CODE_DIGITS}d}", v) for k, v in sorted(groups.items())]
@@ -1088,7 +1161,83 @@ def write_lineups(only=None):
     return done
 
 
+def actions_gif(target, an, cell=240, cap=144):
+    """One item's every action side by side in one looping GIF (each cell loops on its own length; the GIF runs the
+    least common multiple of their lengths, up to `cap` frames), the action's name over each cell."""
+    from PIL import Image, ImageDraw, ImageFont
+    rj = os.path.join(VL.find(an["code"]), "blender", "rig.json")
+    acts = [n for n in json.load(open(rj, encoding="utf-8")).get("actions", {}) if n != "pose"]
+    cells = []
+    for act in acts:
+        fd = os.path.join(anim_dir(an["code"]), "frames", act)
+        fs = sorted(os.path.join(fd, f) for f in os.listdir(fd) if f.endswith(".png")) if os.path.isdir(fd) else []
+        if fs:
+            cells.append((act, fs))
+    if not cells:
+        return None
+    n = 1
+    for _, fs in cells:
+        n = n * len(fs) // math.gcd(n, len(fs))
+    n = min(n, cap)
+    head = 30
+    font = ImageFont.truetype(os.path.join(VL.FONTS, "Poppins-SemiBold.ttf"), 15)
+    cache = {}
+
+    def tile(p):
+        if p not in cache:
+            im = Image.open(p).convert("RGB")
+            m = round(im.width * 0.04)
+            cache[p] = im.crop((m, m, im.width - m, im.height - m)).resize((cell, cell), Image.LANCZOS)
+        return cache[p]
+
+    frames = []
+    for i in range(n):
+        sheet = Image.new("RGB", (len(cells) * cell, cell + head), "white")
+        dr = ImageDraw.Draw(sheet)
+        for k, (act, fs) in enumerate(cells):
+            dr.text((k * cell + 8, 6), f"{an['common']} · {act}" if k == 0 else act, font=font, fill="black")
+            sheet.paste(tile(fs[i % len(fs)]), (k * cell, head))
+        frames.append(sheet.quantize(colors=255, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE))
+    os.makedirs(os.path.dirname(target), exist_ok=True)
+    frames[0].save(target, save_all=True, append_images=frames[1:], duration=round(1000 / 12), loop=0, disposal=1)
+    return target
+
+
+def asset_lineups(key):
+    """The review sheets of an internal category (03 Fauna (Nilant)) in its _preview: the LOW stills, the rig check,
+    the signature loops of all of them, and one GIF per item with every action side by side."""
+    c = VL.category(key)
+    dirs = VL.animal_dirs(key)
+    pre = VL.preview_dir(key)
+    os.makedirs(pre, exist_ok=True)
+    col = c["collection"]
+    done = []
+    anims = [VL.load(d) for d in dirs]
+    if anims:
+        done.append(image_lineup(os.path.join(pre, f"{col} · illustrations (LOW preview).jpg"),
+                                 [(f"{a['code']} {a['common']}", os.path.join(VL.CACHE, "preview", a["code"],
+                                                                                f"VF-{a['code']}-ILL-1x1.png"))
+                                  for a in anims], cols=7, cell=(320, 320)))
+    rigged = [d for d in dirs if os.path.exists(os.path.join(d, "blender", "rig.json"))]
+    if rigged:
+        try:
+            done.append(check_lineup(os.path.join(pre, f"{col} · rig check (T-pose).jpg"), dirs=rigged))
+            done.append(motion_lineup(os.path.join(pre, f"{col} · motion (LOW preview).gif"), dirs=rigged, cols=7))
+        except SystemExit as e:
+            out(f"  {key}: {e}")
+        for d in rigged:
+            an = VL.load(d)
+            g = actions_gif(os.path.join(pre, "actions", f"{an['code']} · {an['common']} · actions (LOW preview).gif"), an)
+            if g:
+                done.append(g)
+    return done
+
+
 def cmd_lineups(a):
+    if getattr(a, "category", None) and VL.category(a.category).get("internal"):
+        for p in asset_lineups(a.category):
+            out(f"-> {VL.rel(p)}")
+        return 0
     for p in write_lineups(a.batch):
         out(f"-> {VL.rel(p)}")
     return 0
@@ -1287,6 +1436,8 @@ def write_blender_readme(folder, animal):
 
 
 def write_overview(folder, animal):
+    if VL.is_internal(folder):                 # an internal asset keeps no overview (owner 2026-12-06: no card text,
+        return None                            # no description beyond what the model needs)
     code = animal["code"]
     import package as PK
     items = PK.EXPORT["items"]
@@ -1372,7 +1523,7 @@ def write_render_readme():
         ult = sum(os.path.exists(PK.export_file(d, an["code"], s)) for s, _, _ in PK.EXPORT["items"])
         n_final += ult == n_items
         ap = an.get("approvals") or {}
-        rows.append(f"| {an['code']} | {VL.category(VL.category_of(d))['label']} | {an['common']} | {state} | {low}/6 | "
+        rows.append(f"| {an['code']} | {VL.category(VL.category_of(d))['label']} | {an['common']} | {state} | {low}/{len(T)} | "
                     f"{ap.get('preview') or '-'} | {ult}/{n_items} | "
                     f"{ap.get('final') or '-'} |")
     lines = [f"# {VL.LIBRARY} · render status", "",
@@ -1399,7 +1550,7 @@ def cmd_new(a):
             out(f"{a.common} already exists: {os.path.basename(d)} (one folder per {cat['noun']})")
             return 1
     template = VL.template_dir(cat["key"])
-    code = VL.next_code()
+    code = VL.next_code(cat["key"])
     folder = os.path.join(cat["dir"], f"{code} · {a.common}")
     shutil.copytree(template, folder)
     animal = VL.load(folder)
@@ -1430,6 +1581,9 @@ def cmd_list(a):
 def cmd_register(a):
     import registry
     folder = VL.find(a.code)
+    if VL.is_internal(folder):
+        out(f"{a.code} is in an internal category (assets for our own videos): never registered")
+        return 1
     animal = VL.load(folder)
     E, _ = check_animal(folder, animal, strict=True)
     if E:
@@ -1457,6 +1611,9 @@ def cmd_registry(a):
 def cmd_stock(a):
     import stock
     folder = VL.find(a.code)
+    if VL.is_internal(folder):
+        out(f"{a.code} is in an internal category (assets for our own videos): no stock files")
+        return 1
     animal = VL.load(folder)
     only = [s.strip() for s in a.only.split(",")] if a.only else None
     for line in stock.package(folder, animal, only):
@@ -1652,8 +1809,11 @@ def cmd_verify(a):
     else:
         lock = json.load(open(VL.LOCK, encoding="utf-8"))
         for f, h in VL.fingerprint().items():
-            if lock["files"].get(f) != h:
-                fails.append(f"{f} changed since the lock of {lock['locked']} ({lock['reason'][:80]})")
+            if f not in lock["files"]:
+                fails.append(f"{f} is not in the lock yet (vf.py lock \"...\" --only {os.path.basename(f)} after the owner's OK)")
+            elif lock["files"][f] != h:
+                when, why = lock_date(lock, f)
+                fails.append(f"{f} changed since the lock of {when} ({why[:80]})")
     if standards_md() not in open(VL.SKILL, encoding="utf-8").read():
         fails.append("the skill's standards table is out of date (vf.py standards --write)")
     n = 0
@@ -1691,11 +1851,43 @@ def cmd_verify(a):
     return 1 if fails else 0
 
 
+def lock_date(lock, f):
+    """The date and reason of the lock that holds a file's hash: the last partial lock naming it, else the full lock."""
+    for e in reversed(lock.get("partial") or []):
+        if f in e["files"]:
+            return e["locked"], e["reason"]
+    return lock["locked"], lock["reason"]
+
+
 def cmd_lock(a):
+    p = os.path.join(VL.LOG, "DECISIONS.md")
+    if a.only:
+        # lock only the files named (the owner's OK covers them alone); every other file keeps the hash, date and
+        # reason of the lock it had (owner 2026-12-06: "lock now" for the Nilant motion, while five other locked files
+        # still wait for the owner's look)
+        if not os.path.exists(VL.LOCK):
+            raise SystemExit("no standards lock yet: the first lock is a full one (vf.py lock \"...\")")
+        fp = VL.fingerprint()
+        files = []
+        for name in a.only:
+            hits = [f for f in VL.LOCKED_FILES if f == name.replace("\\", "/") or os.path.basename(f) == name]
+            if not hits:
+                raise SystemExit(f"{name} is not a locked file (vflib.LOCKED_FILES: "
+                                 f"{', '.join(os.path.basename(f) for f in VL.LOCKED_FILES)})")
+            files += hits
+        data = json.load(open(VL.LOCK, encoding="utf-8"))
+        for f in files:
+            data["files"][f] = fp[f]
+        data.setdefault("partial", []).append(dict(locked=TODAY, reason=a.reason, files=files))
+        json.dump(data, open(VL.LOCK, "w", encoding="utf-8"), indent=1)
+        with open(p, "a", encoding="utf-8") as fh:
+            fh.write(f"| {TODAY} | Standards lock: {', '.join(f'`{os.path.basename(f)}`' for f in files)} locked alone "
+                     f"(the other files keep the lock of {data['locked']}) | {a.reason} | `vf.py lock --only` |\n")
+        out(f"locked {', '.join(VL.rel(os.path.join(VL.ROOT, f)) for f in files)} in {VL.rel(VL.LOCK)}; logged in {VL.rel(p)}")
+        return 0
     data = dict(version=ST.STANDARDS_VERSION, locked=TODAY, reason=a.reason, rig=ST.RIG, geometry=ST.GEOMETRY,
                 files=VL.fingerprint())
     json.dump(data, open(VL.LOCK, "w", encoding="utf-8"), indent=1)
-    p = os.path.join(VL.LOG, "DECISIONS.md")
     with open(p, "a", encoding="utf-8") as f:
         f.write(f"| {TODAY} | Standards locked (v{ST.STANDARDS_VERSION}, rig {ST.RIG}, geometry {ST.GEOMETRY}) | "
                 f"{a.reason} | `vf.py lock` |\n")
@@ -1803,9 +1995,12 @@ def main():
     sub.add_parser("registry")
     p = sub.add_parser("lineups")
     p.add_argument("--batch", help="one batch label, e.g. 000026-000050")
+    p.add_argument("--category", default=None, help="an internal category (nilant): its own review sheets")
     sub.add_parser("verify")
     p = sub.add_parser("lock")
     p.add_argument("reason")
+    p.add_argument("--only", nargs="+", metavar="FILE",
+                   help="lock only these locked files (path or file name); the others keep their lock")
     p = sub.add_parser("standards")
     p.add_argument("--write", action="store_true")
     a = ap.parse_args()

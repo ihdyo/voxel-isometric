@@ -1,0 +1,47 @@
+{
+  "code": "N-021",
+  "common": "Duck",
+  "scientific": "Anas platyrhynchos domesticus",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "white": "#FAFAF9",
+      "bill": "#FFB900",
+      "eye": "#171717",
+      "shade": "#E7E5E4"
+    },
+    "background": "#A1DEFC",
+    "background_name": "pond blue",
+    "background_oklch": [
+      0.869,
+      0.075,
+      229.9
+    ],
+    "size": {
+      "real_m": 0.5
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "paddle",
+      "waddle",
+      "peck",
+      "flap"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_props.duck · city, earth, farm (swim), maptable (rest)",
+    "model": "new model in the Voxel Fauna style"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes)",
+    "2026-12-06 Renumbered N-021 (was 000321; owner: the Nilant folders start from N-001)"
+  ]
+}

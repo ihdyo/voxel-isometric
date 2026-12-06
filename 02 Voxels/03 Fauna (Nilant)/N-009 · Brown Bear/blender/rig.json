@@ -1,0 +1,51 @@
+{
+ "code": "N-009",
+ "rigged": "2026-12-06T13:19:34",
+ "blender": "5.3.0",
+ "still_built": "2026-12-06T13:18:29",
+ "motion_hash": "32a5b456283e1530",
+ "rig_engine": "45b7864f57e0bf1b",
+ "plan": "walker",
+ "bones": 15,
+ "fps": 60,
+ "actions": {
+  "pose": 1,
+  "idle": 120,
+  "walk": 160,
+  "sniff": 120,
+  "look": 180
+ },
+ "blend": "N-009 \u00b7 Brown Bear \u00b7 Rig.blend",
+ "glb": "N-009 \u00b7 Brown Bear \u00b7 Rig.glb",
+ "frame": {
+  "ortho_scale": 5.515032827532195,
+  "box_size": [
+   3.8605229792725364,
+   3.4870694681303576
+  ]
+ },
+ "vertices": 4298,
+ "groups": [
+  "body",
+  "ear_l",
+  "ear_r",
+  "head",
+  "leg_fl",
+  "leg_fr",
+  "leg_hl",
+  "leg_hr",
+  "shin_fl",
+  "shin_fr",
+  "shin_hl",
+  "shin_hr",
+  "snout",
+  "torso"
+ ],
+ "check": {
+  "ok": true,
+  "weights_ok": true,
+  "missing": [],
+  "failing": []
+ },
+ "status": "vf_rig.py (approved 2026-11-17) + the video acts of vf_rig_video.py (proposed 2026-12-06, not approved)"
+}

@@ -1,0 +1,50 @@
+{
+  "code": "N-006",
+  "common": "Deer",
+  "scientific": "Odocoileus virginianus",
+  "status": "Preview",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#E17100",
+      "back": "#BB4D00",
+      "belly": "#FEF3C6",
+      "antler": "#FEE685",
+      "dark": "#262626",
+      "white": "#FAFAF9",
+      "eye": "#171717"
+    },
+    "background": "#B2E3BB",
+    "background_name": "meadow green",
+    "background_oklch": [
+      0.871,
+      0.075,
+      150.1
+    ],
+    "size": {
+      "real_m": 2.0
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "trot",
+      "graze",
+      "look"
+    ],
+    "fps": 60
+  },
+  "nilant": {
+    "builder": "nilant_beasts.deer · animals, earth (graze, walk, rest)",
+    "model": "on the shape of 000052 Reindeer of Voxel Fauna, in Nilant's deer colours"
+  },
+  "history": [
+    "2026-12-06 Research (folder created: a Nilant video asset)",
+    "2026-12-06 Preview",
+    "2026-12-06 Neutral face (plain black square eyes), model rebuilt in the Voxel Fauna style",
+    "2026-12-06 Renumbered N-006 (was 000306; owner: the Nilant folders start from N-001)"
+  ]
+}

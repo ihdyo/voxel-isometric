@@ -1,18 +1,19 @@
 {
  "version": "2.3",
- "locked": "2026-11-21",
- "reason": "Owner said 'lock it' (2026-11-21) after the owner's list (00 TODO/readme first.txt) and its follow-ups: six-digit codes; hex colours (Tailwind removed) with card inks on vf_color.RAMP; backgrounds at one OKLCH chroma 0.06, L 0.87, the hue per animal; calmer animal colours (ANIMAL_TONE); motion v2 with the head looking at the camera (life look 7, bias 0); every head turned to the camera in the dynamic pose (the blocky pose straight); Grid.anchor (sections sunk into their parent near the hinge); nested stacking levels; tails behind the body in the loops; trunk, walking yawn, bird feet, howl lift; the face layer removed. Sheets: 02 Animals/Voxel Fauna \u00b7 2026-11-21 \u00b7 25 examples before-after (LOW).jpg, \u00b7 loop fixes before-after (LOW).jpg",
+ "locked": "2026-12-06",
+ "reason": "Full relock on the owner's word (2026-12-06: 'relock'), after the owner's look at the Nilant previews: every locked file at its current state, so the changes since the lock of 2026-11-21 are approved with it: vf_standards, vf_color, infographic and vf_rig (the render and loop fixes, codes, colours and motion of 2026-11-21 to 2026-12-05), package.py (the Nilant wordmark removed from the card, 2026-12-05) and vf_rig_video.py (the Nilant video acts, locked alone earlier the same day)",
  "rig": "iso_top",
  "geometry": "mob",
  "files": {
-  "_system/studio/blender/vf_standards.py": "ece495001a07e70d",
+  "_system/studio/blender/vf_standards.py": "c878450764209479",
   "_system/studio/blender/vf_voxel.py": "3a8c897aadf8a319",
   "_system/studio/blender/vf_scene.py": "a377dedbb887c485",
   "_system/studio/blender/vf_job.py": "168dcebaa9068659",
-  "_system/studio/blender/vf_color.py": "2d8ec59be8f4df7f",
-  "_system/studio/scripts/infographic.py": "e725768f1f7a318b",
-  "_system/studio/blender/vf_rig.py": "78ec5c9923cbc596",
+  "_system/studio/blender/vf_color.py": "e6403ad90f99435a",
+  "_system/studio/scripts/infographic.py": "f32f0556fc957dbc",
+  "_system/studio/blender/vf_rig.py": "4bfb0382aa1b12db",
   "_system/studio/blender/vf_export.py": "a3cea2a60489ba72",
-  "_system/studio/scripts/package.py": "0e6d20f15f719ea0"
+  "_system/studio/scripts/package.py": "70fa78fb6efee9c4",
+  "_system/studio/blender/vf_rig_video.py": "62dd15a22a61427d"
  }
 }

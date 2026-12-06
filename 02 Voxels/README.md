@@ -6,8 +6,9 @@ gets). A folder here that is not in that file is not a category.
 
 | Folder | Category | Collection | State |
 |---|---|---|---|
-| `01 Fauna/` | animals | Voxel Fauna | active: 100 items, `000001`–`000100` |
-| `02 Flora/` | plants | Voxel Flora | started: the first example plant (see its README) |
+| `01 Fauna/` | animals | Voxel Fauna | active: volume 1 `000001`–`000100` (built); volume 2 `000102`–`000201` (records only, 2026-12-06) |
+| `02 Flora/` | plants | Voxel Flora | started: volume 1 = the Saguaro `000101` + `000202`–`000300` (records only, 2026-12-06; see its README) |
+| `03 Fauna (Nilant)/` | animals for the Nilant videos | Voxel Fauna (Nilant) | **internal** (2026-12-06): `N-001`–`N-028` (its own count), Nilant's animals in the voxel style, rigged and animated at 60 fps; the rig `.blend` is the deliverable, never published (see its README) |
 
 ## An item
 
@@ -16,6 +17,9 @@ An item is a folder `NNNNNN · Common Name/` inside its category folder.
 - **The code is one running six-digit number across the whole library** (`000001` ... ). A code names exactly one item,
   so `vf.py build 000101` and every Image ID (`VF-000101-MASTER-DYN`) are unambiguous without naming the category. The
   folder it sits in is its category. The next code is `vf.py new`'s job (it never reuses one).
+- **An internal category may count its own items** with a prefix (`categories.json` → `code_prefix`, `code_digits`):
+  Fauna (Nilant) is `N-001 · Niyu`, `N-002 · Lion`, ... (owner, 2026-12-06), outside the running number, so the next
+  sold item still takes the next six-digit code.
 - **Volumes are counted inside a category**, in code order, 100 items to a volume: Fauna volume 1 is its first 100 items,
   Fauna volume 2 the next 100, Flora volume 1 the first 100 plants (their codes need not be contiguous). The stock CSVs and
   the Gumroad packs are cut the same way (`vf.py publish`).

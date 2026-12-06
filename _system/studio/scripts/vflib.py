@@ -114,6 +114,20 @@ def category_of(folder):
     raise SystemExit(f"{folder} is not inside a category folder of {rel(VOXELS)}")
 
 
+def is_internal(folder):
+    """True for an item of an internal category (categories.json "internal": true, e.g. 03 Fauna (Nilant)): assets
+    for our own videos, built, rigged and previewed like the rest but with no cards, no stock, no Gumroad, no registry."""
+    try:
+        return bool(CATEGORIES[category_of(folder)].get("internal"))
+    except SystemExit:
+        return False
+
+
+def public_keys():
+    """The categories that are sold (every one not marked internal)."""
+    return [k for k, c in CATEGORIES.items() if not c.get("internal")]
+
+
 def template_dir(key=None):
     t = os.path.join(category(key)["dir"], "_Template")
     if not os.path.isdir(t):
@@ -147,7 +161,8 @@ LOCKED_FILES = ["_system/studio/blender/vf_standards.py", "_system/studio/blende
                 "_system/studio/blender/vf_color.py", "_system/studio/scripts/infographic.py",
                 "_system/studio/blender/vf_rig.py",           # the motion, APPROVED by the owner 2026-11-17
                 "_system/studio/blender/vf_export.py",        # the export package, APPROVED by the owner 2026-11-17
-                "_system/studio/scripts/package.py"]
+                "_system/studio/scripts/package.py",
+                "_system/studio/blender/vf_rig_video.py"]     # the Nilant video acts, APPROVED by the owner 2026-12-06
 
 
 def rel(path):
@@ -242,7 +257,9 @@ def animal_dirs(key=None):
     keys = [key] if key else list(CATEGORIES)
     found = []
     for k in keys:
-        found += [d for d in glob.glob(os.path.join(category(k)["dir"], "[0-9]" * 6 + " · *")) if os.path.isdir(d)]
+        prefix, digits = code_format(k)
+        found += [d for d in glob.glob(os.path.join(category(k)["dir"], glob.escape(prefix) + "[0-9]" * digits + " · *"))
+                  if os.path.isdir(d)]
     return sorted(found, key=lambda d: os.path.basename(d))
 
 
@@ -293,9 +310,21 @@ CODE_DIGITS = 6                  # animal code: six digits, 000001, 000002, ... 
                                  # completely and make it 6 digits animal id"); was Nilant's YY-SEQ (26-001)
 
 
-def next_code():
-    used = [int(os.path.basename(d)[:CODE_DIGITS]) for d in animal_dirs()]
-    return f"{(max(used) + 1 if used else 1):0{CODE_DIGITS}d}"
+def code_format(key=None):
+    """(prefix, digits) of a category's codes. The sold categories share one running six-digit number (000001 ...); a
+    category with a "code_prefix" in categories.json counts its own items, "code_digits" wide (Fauna (Nilant): N-001,
+    N-002, ...; owner 2026-12-06: "the folder inside fauna for nilant should start from N-001")."""
+    c = category(key)
+    return c.get("code_prefix", ""), int(c.get("code_digits") or CODE_DIGITS)
+
+
+def next_code(key=None):
+    """The code of a new item of a category: the next number of its sequence (every category with the same prefix shares
+    one, so fauna and flora continue one running six-digit number and Fauna (Nilant) counts N-001, N-002, ...)."""
+    prefix, digits = code_format(key)
+    used = [int(os.path.basename(d)[len(prefix):len(prefix) + digits])
+            for k in CATEGORIES if code_format(k)[0] == prefix for d in animal_dirs(k)]
+    return f"{prefix}{(max(used) + 1 if used else 1):0{digits}d}"
 
 
 # ---- Blender --------------------------------------------------------------------------------------------------------
