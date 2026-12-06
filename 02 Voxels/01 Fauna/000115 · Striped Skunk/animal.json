@@ -1,0 +1,193 @@
+{
+  "code": "000115",
+  "common": "Striped Skunk",
+  "scientific": "Mephitis mephitis",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#26211F",
+      "stripe": "#F7F3EA",
+      "tail": "#EFEBE3",
+      "eye": "#0F0D0C"
+    },
+    "background": "#C8DEA8",
+    "background_name": "meadow lime",
+    "background_oklch": [
+      0.871,
+      0.076,
+      125.9
+    ],
+    "accent": null,
+    "why": "The lime of a spring meadow; it sets off the coat so the model stands out.",
+    "size": {
+      "real_m": 0.7,
+      "measure": "head-and-body 0.4–0.5 m plus a 0.2–0.3 m tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "sniff"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Skunk family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Carnivora",
+      "family": "Mephitidae",
+      "genus": "Mephitis",
+      "species": "M. mephitis"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "0.5–0.8 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "1.8–4.5 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "2–3 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Spray",
+        "value": "~3 m",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Woods, meadows, farms and suburbs across North America.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Insects, grubs, small rodents, eggs, fruit and garden scraps.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Before it sprays, it stamps its front feet, hisses and lifts its tail as a warning.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its bold black-and-white stripes say 'stay away', and predators learn to listen.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Mephitis mephitis: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Mephitis+mephitis",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Mephitis mephitis: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Mephitis%20mephitis&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "striped skunk",
+      "mephitis mephitis",
+      "skunk",
+      "black and white",
+      "stripes",
+      "north america",
+      "garden",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Sigung Belang",
+      "kicker": "Mamalia · Keluarga sigung",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "0,5–0,8 m"
+        },
+        {
+          "label": "Berat",
+          "value": "1,8–4,5 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "2–3 tahun"
+        },
+        {
+          "label": "Semprot",
+          "value": "~3 m"
+        }
+      ],
+      "habitat": "Hutan, padang rumput, ladang, dan pinggiran kota di Amerika Utara.",
+      "diet": "Serangga, larva, tikus kecil, telur, buah, dan sisa makanan kebun.",
+      "facts": [
+        "Sebelum menyemprot, ia menghentak kaki depan, mendesis, dan mengangkat ekor sebagai peringatan.",
+        "Garis hitam putihnya yang mencolok berkata 'menjauhlah', dan pemangsa belajar menurutinya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

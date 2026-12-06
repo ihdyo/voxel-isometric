@@ -1,0 +1,192 @@
+{
+  "code": "000228",
+  "common": "Italian Cypress",
+  "scientific": "Cupressus sempervirens",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#2E6A3E",
+      "trunk": "#7A6A58",
+      "cone": "#9A7A4A",
+      "light": "#5E8A4A"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 25.0,
+      "measure": "height 20–35 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Cypress family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Pinales",
+      "family": "Cupressaceae",
+      "genus": "Cupressus",
+      "species": "C. sempervirens"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "20–35 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "500+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Width",
+        "value": "slim",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "scales",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Hills of the eastern Mediterranean; planted along roads and gardens in Italy.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun and dry, rocky soil; it needs very little water once it is rooted.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its slim, flame-shaped form lines Tuscan roads and cemeteries, and it can live for centuries.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It stays green all year, and its dense foliage makes a good windbreak.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Cupressus sempervirens: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Cupressus%20sempervirens",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Cupressus sempervirens: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Cupressus%20sempervirens&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "italian cypress",
+      "cupressus sempervirens",
+      "cypress",
+      "tuscany",
+      "tree",
+      "tall tree",
+      "mediterranean",
+      "conifer",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Cemara Italia",
+      "kicker": "Pohon · Keluarga cemara",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "20–35 m"
+        },
+        {
+          "label": "Usia",
+          "value": "500+ tahun"
+        },
+        {
+          "label": "Lebar",
+          "value": "ramping"
+        },
+        {
+          "label": "Daun",
+          "value": "bersisik"
+        }
+      ],
+      "habitat": "Bukit Mediterania timur; ditanam di tepi jalan dan taman di Italia.",
+      "diet": "Matahari dan tanah kering berbatu; setelah berakar ia butuh sangat sedikit air.",
+      "facts": [
+        "Bentuknya yang ramping seperti nyala api berjajar di jalan dan pemakaman Toskana, dan bisa hidup berabad-abad.",
+        "Ia hijau sepanjang tahun, dan dedaunannya yang rapat jadi penahan angin yang baik."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

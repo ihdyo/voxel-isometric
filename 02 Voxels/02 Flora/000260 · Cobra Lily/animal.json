@@ -1,0 +1,192 @@
+{
+  "code": "000260",
+  "common": "Cobra Lily",
+  "scientific": "Darlingtonia californica",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "tube": "#6AAA4A",
+      "tongue": "#B8362A",
+      "hood": "#9AC25A",
+      "dark": "#3E7A3A"
+    },
+    "background": "#F1C3EC",
+    "background_name": "orchid",
+    "background_oklch": [
+      0.87,
+      0.075,
+      329.8
+    ],
+    "accent": null,
+    "why": "The orchid is the complement of the tube colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.6,
+      "measure": "height 30–100 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Plant · Carnivorous",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Ericales",
+      "family": "Sarraceniaceae",
+      "genus": "Darlingtonia",
+      "species": "D. californica"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "30–100 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "20+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Trap",
+        "value": "hooded",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Eats",
+        "value": "insects",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Cold, boggy streamsides and seeps in northern California and Oregon.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Cool water at its roots and insects; insects get lost inside the tube and drown.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its hooded, snake-like pitchers rise like cobras, with a forked 'tongue' of the leaf hanging down.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Insects get lost looking for the exit, because white windows on the hood trick them.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Darlingtonia californica: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Darlingtonia%20californica",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Darlingtonia californica: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Darlingtonia%20californica&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "cobra lily",
+      "darlingtonia californica",
+      "darlingtonia",
+      "carnivorous plant",
+      "pitcher plant",
+      "california",
+      "plant",
+      "snake-like"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory; check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Lili Kobra",
+      "kicker": "Tanaman · Karnivora",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "30–100 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "20+ tahun"
+        },
+        {
+          "label": "Perangkap",
+          "value": "bertudung"
+        },
+        {
+          "label": "Makan",
+          "value": "serangga"
+        }
+      ],
+      "habitat": "Tepi sungai dingin berawa dan rembesan air di California utara dan Oregon.",
+      "diet": "Air dingin di akar dan serangga; serangga tersesat di dalam tabung dan tenggelam.",
+      "facts": [
+        "Kantongnya yang bertudung seperti ular menjulang laksana kobra, dengan 'lidah' daun bercabang menjuntai.",
+        "Serangga tersesat mencari jalan keluar karena jendela putih di tudung menipunya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

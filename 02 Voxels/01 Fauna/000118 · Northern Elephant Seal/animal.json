@@ -1,0 +1,192 @@
+{
+  "code": "000118",
+  "common": "Northern Elephant Seal",
+  "scientific": "Mirounga angustirostris",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "skin": "#9A8A78",
+      "light": "#CBBFAF",
+      "dark": "#4A3E34",
+      "eye": "#120E0B"
+    },
+    "background": "#9AE2F2",
+    "background_name": "coastal sky blue",
+    "background_oklch": [
+      0.871,
+      0.075,
+      213.1
+    ],
+    "accent": null,
+    "why": "The sky blue of a sunny coast; it sets off the skin so the model stands out.",
+    "size": {
+      "real_m": 4.2,
+      "measure": "males up to 4.2 m, females 2.6–3 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "swimmer",
+    "actions": [
+      "pose",
+      "idle",
+      "waddle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · True seal family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Carnivora",
+      "family": "Phocidae",
+      "genus": "Mirounga",
+      "species": "M. angustirostris"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "2.6–4.2 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "0.6–2.3 t",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Dive time",
+        "value": "up to 2 h",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Pup",
+        "value": "1 a year",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Open Pacific Ocean and sandy beaches from Baja California to Alaska.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Squid, rays, small sharks and fish, hunted in deep, dark water.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Males grow a big floppy nose, like a short trunk, and use it to boom out loud roars.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It dives deeper than a kilometre and can hold its breath for about two hours.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Mirounga angustirostris: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Mirounga+angustirostris",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Mirounga angustirostris: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Mirounga%20angustirostris&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "northern elephant seal",
+      "mirounga angustirostris",
+      "elephant seal",
+      "seal",
+      "marine mammal",
+      "pacific",
+      "beach",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Anjing Laut Gajah",
+      "kicker": "Mamalia · Anjing laut sejati",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "2,6–4,2 m"
+        },
+        {
+          "label": "Berat",
+          "value": "0,6–2,3 ton"
+        },
+        {
+          "label": "Selam",
+          "value": "2 jam"
+        },
+        {
+          "label": "Anak",
+          "value": "1 per tahun"
+        }
+      ],
+      "habitat": "Samudra Pasifik terbuka dan pantai berpasir dari Baja California hingga Alaska.",
+      "diet": "Cumi, pari, hiu kecil, dan ikan, diburu di perairan dalam yang gelap.",
+      "facts": [
+        "Si jantan punya hidung besar yang lentur seperti belalai pendek, dipakai untuk mengaum keras.",
+        "Ia menyelam lebih dari satu kilometer dan bisa menahan napas sekitar dua jam."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

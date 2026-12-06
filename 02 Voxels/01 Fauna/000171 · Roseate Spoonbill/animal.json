@@ -1,0 +1,193 @@
+{
+  "code": "000171",
+  "common": "Roseate Spoonbill",
+  "scientific": "Platalea ajaja",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#F29AB5",
+      "neck": "#F5F0EA",
+      "bill": "#C9B99A",
+      "accent": "#E8456B"
+    },
+    "background": "#9EE5D4",
+    "background_name": "wetland aqua",
+    "background_oklch": [
+      0.87,
+      0.075,
+      177.8
+    ],
+    "accent": null,
+    "why": "The aqua of wetland shallows; it sets off the body so the model stands out.",
+    "size": {
+      "real_m": 0.8,
+      "measure": "standing height 66–86 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "flap"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Bird · Ibis and spoonbill",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Aves",
+      "order": "Pelecaniformes",
+      "family": "Threskiornithidae",
+      "genus": "Platalea",
+      "species": "P. ajaja"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "66–86 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Wingspan",
+        "value": "1.2–1.3 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "1.2–1.8 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Bill",
+        "value": "spoon-like",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Coastal marshes, mangroves and mudflats from the southern US to Argentina.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Small fish, shrimp and insects, swept up by swinging its bill from side to side.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its pink colour comes from the shrimp and other crustaceans it eats.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It sweeps its flat, spoon-shaped bill through shallow water and snaps shut on whatever touches it.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Platalea ajaja: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Platalea+ajaja",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Platalea ajaja: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Platalea%20ajaja&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "roseate spoonbill",
+      "platalea ajaja",
+      "spoonbill",
+      "pink bird",
+      "wading bird",
+      "wetland",
+      "mangrove",
+      "bird",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Ibis Sendok Merah Muda",
+      "kicker": "Burung · Ibis dan ibis sendok",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "66–86 cm"
+        },
+        {
+          "label": "Rentang",
+          "value": "1,2–1,3 m"
+        },
+        {
+          "label": "Berat",
+          "value": "1,2–1,8 kg"
+        },
+        {
+          "label": "Paruh",
+          "value": "sendok"
+        }
+      ],
+      "habitat": "Rawa pesisir, bakau, dan dataran lumpur dari AS selatan hingga Argentina.",
+      "diet": "Ikan kecil, udang, dan serangga, disapu dengan mengayun paruh ke kiri dan kanan.",
+      "facts": [
+        "Warna merah mudanya berasal dari udang dan krustasea lain yang ia makan.",
+        "Ia menyapu paruh pipih berbentuk sendok di air dangkal dan menjepit apa pun yang tersentuh."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

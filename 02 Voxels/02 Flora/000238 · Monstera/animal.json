@@ -1,0 +1,192 @@
+{
+  "code": "000238",
+  "common": "Monstera",
+  "scientific": "Monstera deliciosa",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#2E7A3E",
+      "stem": "#7AA04A",
+      "root": "#8A6A48",
+      "light": "#5AB05A"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.2,
+      "measure": "height of a potted plant about 1.2 m; in the wild it climbs up to 20 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Plant · Arum family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Alismatales",
+      "family": "Araceae",
+      "genus": "Monstera",
+      "species": "M. deliciosa"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "to 20 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "to 90 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Holes",
+        "value": "natural",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Home",
+        "value": "Mexico",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rainforests of southern Mexico and Central America, climbing up trees.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Bright, indirect light and humid air; it climbs trees using thick aerial roots.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "The holes and splits in its leaves may help it handle strong wind and rain, and share light with lower leaves.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its fruit tastes like pineapple and banana, which gives it the name 'deliciosa'.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Monstera deliciosa: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Monstera%20deliciosa",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Monstera deliciosa: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Monstera%20deliciosa&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "monstera",
+      "monstera deliciosa",
+      "swiss cheese plant",
+      "houseplant",
+      "tropical plant",
+      "leaves",
+      "plant",
+      "green",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Monstera",
+      "kicker": "Tanaman · Keluarga talas",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "hingga 20 m"
+        },
+        {
+          "label": "Daun",
+          "value": "90 cm"
+        },
+        {
+          "label": "Lubang",
+          "value": "alami"
+        },
+        {
+          "label": "Asal",
+          "value": "Meksiko"
+        }
+      ],
+      "habitat": "Hutan hujan Meksiko selatan dan Amerika Tengah, memanjat pohon.",
+      "diet": "Cahaya terang tidak langsung dan udara lembap; ia memanjat pohon dengan akar udara tebal.",
+      "facts": [
+        "Lubang dan belahan di daunnya mungkin membantu menghadapi angin dan hujan, serta berbagi cahaya.",
+        "Buahnya berasa seperti nanas dan pisang, makanya bernama 'deliciosa'."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "code": "000106",
+  "common": "Ocelot",
+  "scientific": "Leopardus pardalis",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#D9A35A",
+      "spot": "#2A1D16",
+      "belly": "#F6EAD5",
+      "eye": "#7A8A2E"
+    },
+    "background": "#A8E4C5",
+    "background_name": "rainforest mint",
+    "background_oklch": [
+      0.869,
+      0.075,
+      161.8
+    ],
+    "accent": null,
+    "why": "The mint of the rainforest canopy; it sets off the coat so the model stands out.",
+    "size": {
+      "real_m": 1.4,
+      "measure": "head-and-body 0.7–1 m plus a 0.3–0.45 m tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Cat family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Carnivora",
+      "family": "Felidae",
+      "genus": "Leopardus",
+      "species": "L. pardalis"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Body",
+        "value": "0.7–1 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "8–16 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Tail",
+        "value": "30–45 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Hunts",
+        "value": "at night",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rainforests, scrub and swamps from Texas to northern Argentina.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Rodents, rabbits, iguanas, fish and birds.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its chain-like spots are like a fingerprint: no two ocelots look alike.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Ocelots swim well and climb trees, but they hunt mostly on the ground at night.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Leopardus pardalis: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Leopardus+pardalis",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Leopardus pardalis: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Leopardus%20pardalis&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "ocelot",
+      "leopardus pardalis",
+      "spotted cat",
+      "wild cat",
+      "rainforest cat",
+      "jungle",
+      "americas",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Oselot",
+      "kicker": "Mamalia · Keluarga kucing",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "0,7–1 m"
+        },
+        {
+          "label": "Berat",
+          "value": "8–16 kg"
+        },
+        {
+          "label": "Ekor",
+          "value": "30–45 cm"
+        },
+        {
+          "label": "Berburu",
+          "value": "malam hari"
+        }
+      ],
+      "habitat": "Hutan hujan, semak, dan rawa dari Texas hingga Argentina utara.",
+      "diet": "Tikus, kelinci, iguana, ikan, dan burung.",
+      "facts": [
+        "Bintik berantainya seperti sidik jari: tak ada dua oselot yang sama.",
+        "Oselot pandai berenang dan memanjat, tetapi lebih banyak berburu di tanah pada malam hari."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "code": "000262",
+  "common": "Sunflower",
+  "scientific": "Helianthus annuus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "petal": "#F7C41F",
+      "centre": "#5A3A22",
+      "stem": "#4F9A3A",
+      "dark": "#8A5A22"
+    },
+    "background": "#B5D8FE",
+    "background_name": "cornflower",
+    "background_oklch": [
+      0.87,
+      0.065,
+      250.7
+    ],
+    "accent": null,
+    "why": "The cornflower is the complement of the petal colour, so the model pops against it.",
+    "size": {
+      "real_m": 2.0,
+      "measure": "height 1.5–3 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Flower · Daisy family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Asterales",
+      "family": "Asteraceae",
+      "genus": "Helianthus",
+      "species": "H. annuus"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "1.5–3 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "1 season",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Head",
+        "value": "to 30 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Seeds",
+        "value": "1000+",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Open, sunny fields and roadsides of North America; farmed worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Full sun and deep soil; its tall stem and big leaves drink lots of water.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Young sunflowers follow the sun across the sky each day, a habit called heliotropism.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "The big flower head is really hundreds of tiny flowers, and each becomes a seed.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Helianthus annuus: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Helianthus%20annuus",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Helianthus annuus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Helianthus%20annuus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "sunflower",
+      "helianthus annuus",
+      "flower",
+      "yellow flower",
+      "summer",
+      "seeds",
+      "garden",
+      "plant",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Bunga Matahari",
+      "kicker": "Bunga · Keluarga aster",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "1,5–3 m"
+        },
+        {
+          "label": "Usia",
+          "value": "1 musim"
+        },
+        {
+          "label": "Kepala",
+          "value": "30 cm"
+        },
+        {
+          "label": "Biji",
+          "value": "1000+"
+        }
+      ],
+      "habitat": "Ladang dan tepi jalan terbuka yang cerah di Amerika Utara; ditanam di seluruh dunia.",
+      "diet": "Matahari penuh dan tanah dalam; batang tinggi dan daun besarnya minum banyak air.",
+      "facts": [
+        "Bunga matahari muda mengikuti matahari melintasi langit tiap hari, kebiasaan yang disebut heliotropisme.",
+        "Kepala bunganya yang besar sebenarnya ratusan bunga kecil, dan masing-masing menjadi biji."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

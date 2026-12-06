@@ -1,0 +1,192 @@
+{
+  "code": "000132",
+  "common": "Pygmy Hippo",
+  "scientific": "Choeropsis liberiensis",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "hide": "#5C6470",
+      "belly": "#C9A8A0",
+      "dark": "#2B2F36",
+      "eye": "#150F0E"
+    },
+    "background": "#A4E5CB",
+    "background_name": "swamp mint",
+    "background_oklch": [
+      0.871,
+      0.075,
+      167.9
+    ],
+    "accent": null,
+    "why": "The mint of swamp water; it sets off the hide so the model stands out.",
+    "size": {
+      "real_m": 1.8,
+      "measure": "head-and-body 1.5–1.8 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Hippo family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Artiodactyla",
+      "family": "Hippopotamidae",
+      "genus": "Choeropsis",
+      "species": "C. liberiensis"
+    },
+    "conservation": {
+      "code": "EN",
+      "status": "Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "1.5–1.8 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Shoulder",
+        "value": "75–100 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "180–275 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~35 yrs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rainforests and swamps of Liberia and neighbouring West African countries.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Ferns, leaves, fallen fruit and water plants, foraged at night.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its eyes and nostrils sit on the sides of its head, not on top like a big hippo's.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It weighs about a tenth of a common hippo and is a shy forest creature that is active at night.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Choeropsis liberiensis: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Choeropsis+liberiensis",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Choeropsis liberiensis: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Choeropsis%20liberiensis&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "pygmy hippo",
+      "choeropsis liberiensis",
+      "hippo",
+      "small hippo",
+      "rainforest",
+      "west africa",
+      "wildlife",
+      "pygmy"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kuda Nil Kerdil",
+      "kicker": "Mamalia · Keluarga kuda nil",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "1,5–1,8 m"
+        },
+        {
+          "label": "Bahu",
+          "value": "75–100 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "180–275 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "~35 tahun"
+        }
+      ],
+      "habitat": "Hutan hujan dan rawa di Liberia dan negara tetangga di Afrika Barat.",
+      "diet": "Pakis, daun, buah jatuh, dan tanaman air, dicari pada malam hari.",
+      "facts": [
+        "Mata dan lubang hidungnya ada di sisi kepala, bukan di atas seperti kuda nil besar.",
+        "Beratnya sekitar sepersepuluh kuda nil biasa, dan ia pemalu serta aktif di malam hari."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

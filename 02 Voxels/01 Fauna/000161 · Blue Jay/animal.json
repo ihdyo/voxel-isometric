@@ -1,0 +1,192 @@
+{
+  "code": "000161",
+  "common": "Blue Jay",
+  "scientific": "Cyanocitta cristata",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "back": "#5B8FD6",
+      "chest": "#F1F2F4",
+      "collar": "#1F2430",
+      "wing": "#2F5FA8"
+    },
+    "background": "#FAC9A3",
+    "background_name": "apricot",
+    "background_oklch": [
+      0.87,
+      0.075,
+      59.4
+    ],
+    "accent": null,
+    "why": "The apricot is the complement of the back colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.3,
+      "measure": "length 22–30 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "flap"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Bird · Crow family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Aves",
+      "order": "Passeriformes",
+      "family": "Corvidae",
+      "genus": "Cyanocitta",
+      "species": "C. cristata"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "22–30 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Wingspan",
+        "value": "34–43 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "70–100 g",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~7 yrs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Woodlands, parks and suburbs of eastern and central North America.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Acorns, nuts, seeds, fruit and insects; it hides spare nuts for later.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It can copy the call of a hawk, maybe to scare other birds off a feeder.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its blue isn't a pigment: tiny structures in the feathers scatter light to make the colour.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Cyanocitta cristata: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Cyanocitta+cristata",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Cyanocitta cristata: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Cyanocitta%20cristata&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "blue jay",
+      "cyanocitta cristata",
+      "jay",
+      "songbird",
+      "crest",
+      "north america",
+      "garden bird",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Blue Jay",
+      "kicker": "Burung · Keluarga gagak",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "22–30 cm"
+        },
+        {
+          "label": "Rentang",
+          "value": "34–43 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "70–100 g"
+        },
+        {
+          "label": "Usia",
+          "value": "~7 tahun"
+        }
+      ],
+      "habitat": "Hutan, taman, dan pinggiran kota di Amerika Utara bagian timur dan tengah.",
+      "diet": "Biji ek, kacang, biji, buah, dan serangga; ia menyimpan kacang untuk nanti.",
+      "facts": [
+        "Ia bisa menirukan suara elang, mungkin untuk mengusir burung lain dari tempat makan.",
+        "Birunya bukan pigmen: struktur kecil di bulunya menyebarkan cahaya hingga tampak biru."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

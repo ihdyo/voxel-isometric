@@ -1,0 +1,192 @@
+{
+  "code": "000270",
+  "common": "Corn Poppy",
+  "scientific": "Papaver rhoeas",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "bloom": "#E0302A",
+      "stem": "#6AAA4A",
+      "centre": "#2A1E1E",
+      "bud": "#8A9A4A"
+    },
+    "background": "#9BE5DB",
+    "background_name": "aqua",
+    "background_oklch": [
+      0.871,
+      0.075,
+      185.3
+    ],
+    "accent": null,
+    "why": "The aqua is the complement of the bloom colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.5,
+      "measure": "height 30–70 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Flower · Poppy family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Ranunculales",
+      "family": "Papaveraceae",
+      "genus": "Papaver",
+      "species": "P. rhoeas"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "30–70 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "1 season",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Petals",
+        "value": "4",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Seeds",
+        "value": "thousands",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Fields, roadsides and disturbed ground across Europe, Asia and North Africa.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Full sun and bare, turned-over soil; seeds sleep for years until the ground is disturbed.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its seeds can wait in the soil for decades, and bloom when the ground is dug up.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It became a symbol of remembrance after poppies grew over the battlefields of the First World War.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Papaver rhoeas: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Papaver%20rhoeas",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Papaver rhoeas: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Papaver%20rhoeas&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "corn poppy",
+      "papaver rhoeas",
+      "poppy",
+      "red flower",
+      "remembrance",
+      "field flower",
+      "plant",
+      "wildflower",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Poppi Jagung",
+      "kicker": "Bunga · Keluarga poppi",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "30–70 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "1 musim"
+        },
+        {
+          "label": "Kelopak",
+          "value": "4"
+        },
+        {
+          "label": "Biji",
+          "value": "ribuan"
+        }
+      ],
+      "habitat": "Ladang, tepi jalan, dan tanah yang terusik di Eropa, Asia, dan Afrika Utara.",
+      "diet": "Matahari penuh dan tanah gundul yang dibalik; bijinya tidur sampai tanah terusik.",
+      "facts": [
+        "Bijinya bisa menunggu di tanah berpuluh tahun, dan mekar saat tanah digali.",
+        "Ia menjadi simbol peringatan setelah poppi tumbuh di atas medan perang Perang Dunia Pertama."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "code": "000198",
+  "common": "Emperor Scorpion",
+  "scientific": "Pandinus imperator",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#2E2C34",
+      "claw": "#3C3A45",
+      "joint": "#7A5A38",
+      "sting": "#8A4A30"
+    },
+    "background": "#FBC9A4",
+    "background_name": "desert apricot",
+    "background_oklch": [
+      0.871,
+      0.075,
+      58.1
+    ],
+    "accent": null,
+    "why": "The apricot of desert sand at dusk; it sets off the body so the model stands out.",
+    "size": {
+      "real_m": 0.18,
+      "measure": "length 12–20 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Arachnid · Scorpion",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Arachnida",
+      "order": "Scorpiones",
+      "family": "Scorpionidae",
+      "genus": "Pandinus",
+      "species": "P. imperator"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "12–20 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "~30 g",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "6–8 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Glow",
+        "value": "blue-green",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rainforests and savannas of West Africa, hiding in burrows and under rocks.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Insects, spiders and small lizards, caught with its pincers and crushed.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It glows bright blue-green under ultraviolet light, which scientists still can't fully explain.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "A mother carries her pale babies on her back until their first moult.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Pandinus imperator: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Pandinus+imperator",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Pandinus imperator: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Pandinus%20imperator&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "emperor scorpion",
+      "pandinus imperator",
+      "scorpion",
+      "arachnid",
+      "africa",
+      "pincers",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Listed on CITES Appendix II as far as recalled; not assessed by IUCN as far as recalled: check both."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kalajengking Kaisar",
+      "kicker": "Arakhnida · Kalajengking",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "12–20 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "~30 g"
+        },
+        {
+          "label": "Usia",
+          "value": "6–8 tahun"
+        },
+        {
+          "label": "Pendar",
+          "value": "biru-hijau"
+        }
+      ],
+      "habitat": "Hutan hujan dan sabana di Afrika Barat, bersembunyi di liang dan di bawah batu.",
+      "diet": "Serangga, laba-laba, dan kadal kecil, ditangkap dengan capit lalu diremukkan.",
+      "facts": [
+        "Ia berpendar biru-hijau terang di bawah sinar ultraviolet, yang belum sepenuhnya dijelaskan ilmuwan.",
+        "Sang induk membawa anak-anaknya yang pucat di punggung hingga mereka berganti kulit pertama."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

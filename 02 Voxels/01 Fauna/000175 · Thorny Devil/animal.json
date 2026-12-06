@@ -1,0 +1,192 @@
+{
+  "code": "000175",
+  "common": "Thorny Devil",
+  "scientific": "Moloch horridus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "skin": "#C98A4A",
+      "spike": "#8A5A2A",
+      "band": "#E8C97A",
+      "eye": "#3A2A1A"
+    },
+    "background": "#A9DCFE",
+    "background_name": "cornflower",
+    "background_oklch": [
+      0.871,
+      0.071,
+      237.8
+    ],
+    "accent": null,
+    "why": "The cornflower is the complement of the skin colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.2,
+      "measure": "total length 15–21 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Reptile · Lizard",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Reptilia",
+      "order": "Squamata",
+      "family": "Agamidae",
+      "genus": "Moloch",
+      "species": "M. horridus"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "15–21 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Spikes",
+        "value": "hundreds",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Drinks",
+        "value": "via skin",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Eats",
+        "value": "ants",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Sandy deserts and scrub of central Australia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Almost only ants: thousands in one meal, licked up one at a time.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Dew and rain run along tiny grooves between its scales to its mouth, so it 'drinks' through its skin.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It has a fake 'head' on the back of its neck, shown to predators while the real head tucks down.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Moloch horridus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Moloch+horridus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Moloch horridus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Moloch%20horridus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "thorny devil",
+      "moloch horridus",
+      "spiky lizard",
+      "lizard",
+      "reptile",
+      "australia",
+      "desert",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kadal Setan Berduri",
+      "kicker": "Reptil · Kadal",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "15–21 cm"
+        },
+        {
+          "label": "Duri",
+          "value": "ratusan"
+        },
+        {
+          "label": "Minum",
+          "value": "lewat kulit"
+        },
+        {
+          "label": "Makan",
+          "value": "semut"
+        }
+      ],
+      "habitat": "Gurun berpasir dan semak di Australia tengah.",
+      "diet": "Nyaris hanya semut: ribuan dalam sekali makan, dijilat satu per satu.",
+      "facts": [
+        "Embun dan hujan mengalir di alur kecil antarsisiknya ke mulut, jadi ia 'minum' lewat kulit.",
+        "Ia punya 'kepala' palsu di tengkuk, diperlihatkan ke pemangsa sementara kepala aslinya menunduk."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

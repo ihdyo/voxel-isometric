@@ -1,0 +1,192 @@
+{
+  "code": "000208",
+  "common": "Banyan Tree",
+  "scientific": "Ficus benghalensis",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#3F8A4A",
+      "root": "#9A7A58",
+      "bark": "#7A6552",
+      "fruit": "#D8503A"
+    },
+    "background": "#FEC4BE",
+    "background_name": "coral",
+    "background_oklch": [
+      0.871,
+      0.067,
+      25.3
+    ],
+    "accent": null,
+    "why": "The coral is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 25.0,
+      "measure": "height 20–30 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Fig family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Moraceae",
+      "genus": "Ficus",
+      "species": "F. benghalensis"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "20–30 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Crown",
+        "value": "100+ m wide",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "200+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Roots",
+        "value": "hang down",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Tropical forests and village squares of India and South Asia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sunshine and rain; hanging roots reach the ground and become new trunks.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its hanging roots touch the soil and thicken into pillars, so one tree can grow into a whole grove.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It is India's national tree, and people often gather beneath it to rest and to talk.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Ficus benghalensis: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Ficus%20benghalensis",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Ficus benghalensis: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Ficus%20benghalensis&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "banyan tree",
+      "ficus benghalensis",
+      "banyan",
+      "fig tree",
+      "aerial roots",
+      "india",
+      "tree",
+      "tropical",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Beringin",
+      "kicker": "Pohon · Keluarga ara",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "20–30 m"
+        },
+        {
+          "label": "Tajuk",
+          "value": "100+ m"
+        },
+        {
+          "label": "Usia",
+          "value": "200+ tahun"
+        },
+        {
+          "label": "Akar",
+          "value": "menjuntai"
+        }
+      ],
+      "habitat": "Hutan tropis dan alun-alun desa di India dan Asia Selatan.",
+      "diet": "Sinar matahari dan hujan; akar gantungnya menyentuh tanah dan menjadi batang baru.",
+      "facts": [
+        "Akar gantungnya menyentuh tanah dan menebal jadi tiang, sehingga satu pohon bisa tumbuh menjadi hutan kecil.",
+        "Ini pohon nasional India, dan orang sering berkumpul di bawahnya untuk beristirahat dan berbincang."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "code": "000131",
+  "common": "Grevy's Zebra",
+  "scientific": "Equus grevyi",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#F3F0E8",
+      "stripe": "#26211F",
+      "muzzle": "#C9A27A",
+      "ear": "#E8DFD0"
+    },
+    "background": "#EBD19C",
+    "background_name": "savanna honey gold",
+    "background_oklch": [
+      0.87,
+      0.075,
+      84.7
+    ],
+    "accent": null,
+    "why": "The honey gold of dry savanna grass; it sets off the coat so the model stands out.",
+    "size": {
+      "real_m": 3.0,
+      "measure": "head-and-body 2.5–3 m plus a 0.4–0.75 m tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Horse family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Perissodactyla",
+      "family": "Equidae",
+      "genus": "Equus",
+      "species": "E. grevyi"
+    },
+    "conservation": {
+      "code": "EN",
+      "status": "Endangered",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "2.5–3 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Shoulder",
+        "value": "~1.5 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "350–450 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~20 yrs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Dry grasslands and scrub of northern Kenya and Ethiopia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Coarse grasses, with some leaves and bark in dry times.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It is the biggest of the three zebra species, with narrow stripes and big, round ears.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "A foal can stand within minutes and run with the herd within an hour.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Equus grevyi: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Equus+grevyi",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Equus grevyi: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Equus%20grevyi&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "grevy's zebra",
+      "equus grevyi",
+      "zebra",
+      "stripes",
+      "wild horse",
+      "kenya",
+      "ethiopia",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Zebra Grevy",
+      "kicker": "Mamalia · Keluarga kuda",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "2,5–3 m"
+        },
+        {
+          "label": "Bahu",
+          "value": "~1,5 m"
+        },
+        {
+          "label": "Berat",
+          "value": "350–450 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "~20 tahun"
+        }
+      ],
+      "habitat": "Padang rumput kering dan semak di Kenya utara dan Etiopia.",
+      "diet": "Rumput kasar, plus sedikit daun dan kulit kayu saat musim kering.",
+      "facts": [
+        "Ini zebra terbesar dari tiga jenisnya, dengan garis sempit dan telinga bulat besar.",
+        "Anaknya bisa berdiri dalam hitungan menit dan berlari bersama kawanan dalam sejam."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

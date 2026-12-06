@@ -1,0 +1,193 @@
+{
+  "code": "000246",
+  "common": "Old Man Cactus",
+  "scientific": "Cephalocereus senilis",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "hair": "#F2EFE8",
+      "body": "#6A9A4A",
+      "spine": "#E8C85A",
+      "bloom": "#E8A0B8"
+    },
+    "background": "#FEC4BE",
+    "background_name": "coral",
+    "background_oklch": [
+      0.871,
+      0.067,
+      25.3
+    ],
+    "accent": null,
+    "why": "The coral is the complement of the hair colour, so the model pops against it.",
+    "size": {
+      "real_m": 6.0,
+      "measure": "height 5–15 m; a potted plant about 1 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Cactus · Cactus family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Caryophyllales",
+      "family": "Cactaceae",
+      "genus": "Cephalocereus",
+      "species": "C. senilis"
+    },
+    "conservation": {
+      "code": "EN",
+      "status": "Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "5–15 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "100+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Hair",
+        "value": "long white",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "at night",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rocky cliffs and hillsides of central Mexico.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun and rare rain; its white hair shades the stem and catches dew.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its long white hairs look like an old man's beard and help shade it from the sun.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It only blooms after about 20 years, with pinkish flowers that open at night.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Cephalocereus senilis: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Cephalocereus%20senilis",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Cephalocereus senilis: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Cephalocereus%20senilis&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "old man cactus",
+      "cephalocereus senilis",
+      "cactus",
+      "white hair",
+      "mexico",
+      "desert",
+      "succulent",
+      "plant",
+      "fuzzy"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory: check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kaktus Kakek",
+      "kicker": "Kaktus · Keluarga kaktus",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "5–15 m"
+        },
+        {
+          "label": "Usia",
+          "value": "100+ tahun"
+        },
+        {
+          "label": "Rambut",
+          "value": "putih"
+        },
+        {
+          "label": "Mekar",
+          "value": "malam"
+        }
+      ],
+      "habitat": "Tebing dan lereng berbatu di Meksiko tengah.",
+      "diet": "Matahari dan hujan langka; rambut putihnya menaungi batang dan menangkap embun.",
+      "facts": [
+        "Rambut putihnya yang panjang mirip janggut kakek dan membantu menaunginya dari matahari.",
+        "Ia baru berbunga setelah sekitar 20 tahun, dengan bunga kemerahan yang mekar pada malam hari."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

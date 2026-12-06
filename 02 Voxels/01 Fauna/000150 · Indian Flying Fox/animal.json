@@ -1,0 +1,192 @@
+{
+  "code": "000150",
+  "common": "Indian Flying Fox",
+  "scientific": "Pteropus giganteus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "fur": "#4A3F3A",
+      "mantle": "#D9A441",
+      "face": "#2A221F",
+      "eye": "#140F0D"
+    },
+    "background": "#D4CDFE",
+    "background_name": "dusk lavender",
+    "background_oklch": [
+      0.87,
+      0.068,
+      291.5
+    ],
+    "accent": null,
+    "why": "The lavender of the evening sky; it sets off the fur so the model stands out.",
+    "size": {
+      "real_m": 1.5,
+      "measure": "wingspan 1.2–1.5 m; body 0.3–0.4 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "flap"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Fruit bat",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Chiroptera",
+      "family": "Pteropodidae",
+      "genus": "Pteropus",
+      "species": "P. giganteus"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Wingspan",
+        "value": "1.2–1.5 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "0.6–1.6 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "15–20 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Eats",
+        "value": "fruit",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Tropical forests, towns and mango groves across India and South Asia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Ripe fruit and nectar; it spits out the pulp after squeezing out the juice.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It is one of the world's biggest bats, with a wingspan of up to 1.5 m, and it rests upside down in huge day camps.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It pollinates flowers and spreads seeds, helping forests regrow.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Pteropus giganteus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Pteropus+giganteus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Pteropus giganteus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Pteropus%20giganteus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "indian flying fox",
+      "pteropus giganteus",
+      "flying fox",
+      "fruit bat",
+      "bat",
+      "megabat",
+      "india",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kalong India",
+      "kicker": "Mamalia · Kelelawar buah",
+      "stats": [
+        {
+          "label": "Rentang",
+          "value": "1,2–1,5 m"
+        },
+        {
+          "label": "Berat",
+          "value": "0,6–1,6 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "15–20 tahun"
+        },
+        {
+          "label": "Makan",
+          "value": "buah"
+        }
+      ],
+      "habitat": "Hutan tropis, kota, dan kebun mangga di India dan Asia Selatan.",
+      "diet": "Buah matang dan nektar; ampasnya diludahkan setelah sarinya diperas.",
+      "facts": [
+        "Ia salah satu kelelawar terbesar di dunia, bersayap hingga 1,5 m, dan tidur menggantung di sarang siang besar.",
+        "Ia menyerbuki bunga dan menyebar biji, membantu hutan tumbuh kembali."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

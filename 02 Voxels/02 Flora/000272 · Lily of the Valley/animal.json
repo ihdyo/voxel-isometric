@@ -1,0 +1,193 @@
+{
+  "code": "000272",
+  "common": "Lily of the Valley",
+  "scientific": "Convallaria majalis",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#4F9A5A",
+      "bell": "#F7F5EE",
+      "stem": "#8AB06A",
+      "dark": "#2E6A3A"
+    },
+    "background": "#F1C3EC",
+    "background_name": "orchid",
+    "background_oklch": [
+      0.87,
+      0.075,
+      329.8
+    ],
+    "accent": null,
+    "why": "The orchid is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.2,
+      "measure": "height 15–25 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Flower · Asparagus family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Asparagales",
+      "family": "Asparagaceae",
+      "genus": "Convallaria",
+      "species": "C. majalis"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "15–25 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "perennial",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Bells",
+        "value": "5–15",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Scent",
+        "value": "sweet",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Shady woods and hillsides across Europe and Asia; grown in shady gardens.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Cool shade and moist, humus-rich soil; it spreads by creeping underground stems.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its nodding white bells smell sweet, but the whole plant, berries included, is poisonous.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "In France it's a symbol of spring, and it's given as a gift on 1 May for good luck.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Convallaria majalis: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Convallaria%20majalis",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Convallaria majalis: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Convallaria%20majalis&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "lily of the valley",
+      "convallaria majalis",
+      "convallaria",
+      "white flower",
+      "spring",
+      "bells",
+      "garden",
+      "plant",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory; check the Red List. All parts are poisonous."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Lili Lembah",
+      "kicker": "Bunga · Keluarga asparagus",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "15–25 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "menahun"
+        },
+        {
+          "label": "Lonceng",
+          "value": "5–15"
+        },
+        {
+          "label": "Aroma",
+          "value": "manis"
+        }
+      ],
+      "habitat": "Hutan teduh dan lereng di Eropa dan Asia; ditanam di kebun teduh.",
+      "diet": "Naungan sejuk dan tanah lembap kaya humus; ia menyebar lewat batang bawah tanah yang menjalar.",
+      "facts": [
+        "Lonceng putihnya yang menunduk berbau manis, tetapi seluruh tanaman, termasuk buahnya, beracun.",
+        "Di Prancis ia simbol musim semi, dan dihadiahkan pada 1 Mei untuk keberuntungan."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

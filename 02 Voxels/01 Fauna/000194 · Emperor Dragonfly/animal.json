@@ -1,0 +1,191 @@
+{
+  "code": "000194",
+  "common": "Emperor Dragonfly",
+  "scientific": "Anax imperator",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#3C78D8",
+      "thorax": "#4DA85A",
+      "wing": "#D7E6EE",
+      "eye": "#2B6E3F"
+    },
+    "background": "#9EE5D4",
+    "background_name": "wetland aqua",
+    "background_oklch": [
+      0.87,
+      0.075,
+      177.8
+    ],
+    "accent": null,
+    "why": "The aqua of wetland shallows; it sets off the body so the model stands out.",
+    "size": {
+      "real_m": 0.08,
+      "measure": "length 7.5–8 cm; wingspan 10–11 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "flap"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Insect · Dragonfly",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Odonata",
+      "family": "Aeshnidae",
+      "genus": "Anax",
+      "species": "A. imperator"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "7.5–8 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Wingspan",
+        "value": "10–11 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Top speed",
+        "value": "30 km/h",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Eye lenses",
+        "value": "~30,000",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Ponds, lakes and slow rivers across Africa, Europe and western Asia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Flies, midges, butterflies and other insects, caught in mid-air with its legs.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its huge eyes hold up to 30,000 tiny lenses, giving near all-round vision for catching prey in flight.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It spends most of its life as a water nymph, then climbs a reed, sheds its skin and takes to the air.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Anax imperator: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Anax+imperator",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Anax imperator: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Anax%20imperator&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "emperor dragonfly",
+      "anax imperator",
+      "dragonfly",
+      "insect",
+      "pond",
+      "flying insect",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Capung Kaisar",
+      "kicker": "Serangga · Capung",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "7,5–8 cm"
+        },
+        {
+          "label": "Rentang",
+          "value": "10–11 cm"
+        },
+        {
+          "label": "Kecepatan",
+          "value": "30 km/jam"
+        },
+        {
+          "label": "Lensa mata",
+          "value": "~30.000"
+        }
+      ],
+      "habitat": "Kolam, danau, dan sungai tenang di Afrika, Eropa, dan Asia barat.",
+      "diet": "Lalat, agas, kupu-kupu, dan serangga lain, ditangkap di udara dengan kakinya.",
+      "facts": [
+        "Matanya yang besar punya hingga 30.000 lensa kecil, memberi penglihatan hampir ke segala arah.",
+        "Sebagian besar hidupnya sebagai nimfa air, lalu memanjat batang, berganti kulit, dan terbang."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

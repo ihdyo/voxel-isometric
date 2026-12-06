@@ -1,0 +1,192 @@
+{
+  "code": "000222",
+  "common": "Bald Cypress",
+  "scientific": "Taxodium distichum",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#6A9A4A",
+      "trunk": "#8A6A50",
+      "knee": "#6A5240",
+      "rust": "#C9703A"
+    },
+    "background": "#F1C3EC",
+    "background_name": "orchid",
+    "background_oklch": [
+      0.87,
+      0.075,
+      329.8
+    ],
+    "accent": null,
+    "why": "The orchid is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 30.0,
+      "measure": "height 25–40 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Cypress family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Pinales",
+      "family": "Cupressaceae",
+      "genus": "Taxodium",
+      "species": "T. distichum"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "25–40 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "600+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Needles",
+        "value": "drop",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Knees",
+        "value": "root knobs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Swamps and riverbanks of the south-eastern United States, with its feet in water.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun and wet, swampy soil; it grows happily with its roots underwater.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It grows 'knees', little knobs of root that poke above the water, and may help it breathe.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Unlike most conifers, it sheds its needles each autumn, after turning rusty orange.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Taxodium distichum: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Taxodium%20distichum",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Taxodium distichum: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Taxodium%20distichum&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "bald cypress",
+      "taxodium distichum",
+      "cypress",
+      "swamp",
+      "louisiana",
+      "conifer",
+      "tree",
+      "knees",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Cemara Rawa",
+      "kicker": "Pohon · Keluarga cemara",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "25–40 m"
+        },
+        {
+          "label": "Usia",
+          "value": "600+ tahun"
+        },
+        {
+          "label": "Jarum",
+          "value": "gugur"
+        },
+        {
+          "label": "Lutut",
+          "value": "akar benjol"
+        }
+      ],
+      "habitat": "Rawa dan tepi sungai di Amerika Serikat tenggara, dengan kakinya di air.",
+      "diet": "Matahari dan tanah rawa basah; ia tumbuh baik dengan akar terendam air.",
+      "facts": [
+        "Ia menumbuhkan 'lutut', benjolan akar yang menyembul di atas air, dan mungkin membantunya bernapas.",
+        "Tak seperti kebanyakan konifer, ia menggugurkan jarumnya tiap musim gugur setelah berubah jingga karat."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

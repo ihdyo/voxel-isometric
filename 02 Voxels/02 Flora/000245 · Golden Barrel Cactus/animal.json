@@ -1,0 +1,192 @@
+{
+  "code": "000245",
+  "common": "Golden Barrel Cactus",
+  "scientific": "Echinocactus grusonii",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#6AA03A",
+      "spine": "#F2C230",
+      "wool": "#F5ECC8",
+      "dark": "#3E6A2E"
+    },
+    "background": "#B5D8FE",
+    "background_name": "cornflower",
+    "background_oklch": [
+      0.87,
+      0.065,
+      250.7
+    ],
+    "accent": null,
+    "why": "The cornflower is the complement of the body colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.8,
+      "measure": "height 0.5–1 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Cactus · Cactus family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Caryophyllales",
+      "family": "Cactaceae",
+      "genus": "Echinocactus",
+      "species": "E. grusonii"
+    },
+    "conservation": {
+      "code": "CR",
+      "status": "Critically Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "0.5–1 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "30+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Ribs",
+        "value": "~35",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "summer",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rocky slopes of central Mexico; widely grown in gardens, rare in the wild.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Full sun and dry, gritty soil; it can go for months without water.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It is common in gardens everywhere, yet its wild home in Mexico is almost gone.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its round body is covered in golden spines that protect it from sun and thirsty animals.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Echinocactus grusonii: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Echinocactus%20grusonii",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Echinocactus grusonii: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Echinocactus%20grusonii&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "golden barrel cactus",
+      "echinocactus grusonii",
+      "mother-in-law's cushion",
+      "cactus",
+      "mexico",
+      "succulent",
+      "desert",
+      "plant"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled for wild plants; check the assessment. Common in cultivation."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kaktus Tong Emas",
+      "kicker": "Kaktus · Keluarga kaktus",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "0,5–1 m"
+        },
+        {
+          "label": "Usia",
+          "value": "30+ tahun"
+        },
+        {
+          "label": "Rusuk",
+          "value": "~35"
+        },
+        {
+          "label": "Mekar",
+          "value": "panas"
+        }
+      ],
+      "habitat": "Lereng berbatu di Meksiko tengah; banyak ditanam di taman, langka di alam liar.",
+      "diet": "Matahari penuh dan tanah kering berkerikil; ia tahan berbulan-bulan tanpa air.",
+      "facts": [
+        "Ia umum di taman di mana-mana, tetapi habitat liarnya di Meksiko hampir lenyap.",
+        "Tubuh bulatnya dipenuhi duri emas yang melindungi dari matahari dan hewan yang kehausan."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

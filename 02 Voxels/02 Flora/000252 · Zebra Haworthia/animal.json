@@ -1,0 +1,193 @@
+{
+  "code": "000252",
+  "common": "Zebra Haworthia",
+  "scientific": "Haworthiopsis attenuata",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#2E6A4A",
+      "band": "#F2F0E8",
+      "light": "#5AA06A",
+      "tip": "#8AB890"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.12,
+      "measure": "height 10–15 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Plant · Succulent",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Asparagales",
+      "family": "Asphodelaceae",
+      "genus": "Haworthiopsis",
+      "species": "H. attenuata"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "10–15 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "10+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Stripes",
+        "value": "white",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Home",
+        "value": "S. Africa",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rocky slopes of the Eastern Cape in South Africa; a popular small houseplant.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Bright indirect light and little water; it grows slowly in shade or sun.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its dark green, pointed leaves are banded with raised white pearls, like a zebra's stripes.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It grows well in small pots and low light, so it's easy to keep indoors.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Haworthiopsis attenuata: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Haworthiopsis%20attenuata",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Haworthiopsis attenuata: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Haworthiopsis%20attenuata&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "zebra haworthia",
+      "haworthiopsis attenuata",
+      "haworthia",
+      "zebra plant",
+      "succulent",
+      "houseplant",
+      "plant",
+      "rosette",
+      "south africa"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory; check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Haworthia Zebra",
+      "kicker": "Tanaman · Sukulen",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "10–15 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "10+ tahun"
+        },
+        {
+          "label": "Garis",
+          "value": "putih"
+        },
+        {
+          "label": "Asal",
+          "value": "Afrika"
+        }
+      ],
+      "habitat": "Lereng berbatu di Eastern Cape, Afrika Selatan; tanaman hias kecil populer.",
+      "diet": "Cahaya terang tidak langsung dan sedikit air; ia tumbuh lambat di tempat teduh atau cerah.",
+      "facts": [
+        "Daunnya yang hijau tua dan runcing berpita mutiara putih menonjol, seperti garis zebra.",
+        "Ia tumbuh baik di pot kecil dan cahaya redup, jadi mudah dirawat di dalam ruangan."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "code": "000209",
+  "common": "Olive Tree",
+  "scientific": "Olea europaea",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#8FA070",
+      "bark": "#7A6E62",
+      "olive": "#5A6A2E",
+      "dark": "#2E2A2A"
+    },
+    "background": "#FBC1DB",
+    "background_name": "blush",
+    "background_oklch": [
+      0.87,
+      0.074,
+      350.1
+    ],
+    "accent": null,
+    "why": "The blush is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 10.0,
+      "measure": "height 8–15 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Olive family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Lamiales",
+      "family": "Oleaceae",
+      "genus": "Olea",
+      "species": "O. europaea"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "8–15 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "500+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Fruit",
+        "value": "olives",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "silver",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Sunny Mediterranean hills and groves; planted in warm, dry regions worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun, little water and poor, stony soil; it is a tough, drought-proof tree.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Some olive trees are over a thousand years old, still twisting and still fruiting.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Olives are bitter straight from the tree; they are soaked or pressed to make them tasty.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Olea europaea: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Olea%20europaea",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Olea europaea: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Olea%20europaea&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "olive tree",
+      "olea europaea",
+      "olive",
+      "tree",
+      "mediterranean",
+      "olives",
+      "silver leaves",
+      "nature",
+      "fruit tree"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Pohon Zaitun",
+      "kicker": "Pohon · Keluarga zaitun",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "8–15 m"
+        },
+        {
+          "label": "Usia",
+          "value": "500+ tahun"
+        },
+        {
+          "label": "Buah",
+          "value": "zaitun"
+        },
+        {
+          "label": "Daun",
+          "value": "perak"
+        }
+      ],
+      "habitat": "Bukit dan kebun Mediterania yang cerah; ditanam di wilayah hangat dan kering di seluruh dunia.",
+      "diet": "Matahari, sedikit air, dan tanah miskin berbatu; ia pohon tangguh tahan kering.",
+      "facts": [
+        "Sebagian pohon zaitun berumur lebih dari seribu tahun, masih berliku dan masih berbuah.",
+        "Zaitun pahit langsung dari pohon; direndam atau dipres agar enak."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

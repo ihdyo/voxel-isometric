@@ -1,0 +1,192 @@
+{
+  "code": "000218",
+  "common": "Giant Sequoia",
+  "scientific": "Sequoiadendron giganteum",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "trunk": "#9A5A3A",
+      "leaf": "#4A7A4A",
+      "bark": "#7A4430",
+      "light": "#C9835A"
+    },
+    "background": "#A2E5CD",
+    "background_name": "mint",
+    "background_oklch": [
+      0.87,
+      0.075,
+      170.2
+    ],
+    "accent": null,
+    "why": "The mint is the complement of the trunk colour, so the model pops against it.",
+    "size": {
+      "real_m": 70.0,
+      "measure": "height 50–85 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Cypress family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Pinales",
+      "family": "Cupressaceae",
+      "genus": "Sequoiadendron",
+      "species": "S. giganteum"
+    },
+    "conservation": {
+      "code": "EN",
+      "status": "Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "50–85 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Trunk",
+        "value": "up to 8 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "3000+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Bark",
+        "value": "up to 60 cm",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Groves on the western slopes of the Sierra Nevada in California.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Winter snow, summer sun and deep soil; its roots spread wide but shallow.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It is the biggest tree on Earth by volume, and some are more than 3,000 years old.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its thick, spongy bark shrugs off fire, and heat from a blaze helps its cones open.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Sequoiadendron giganteum: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Sequoiadendron%20giganteum",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Sequoiadendron giganteum: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Sequoiadendron%20giganteum&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "giant sequoia",
+      "sequoiadendron giganteum",
+      "sequoia",
+      "big tree",
+      "california",
+      "conifer",
+      "tree",
+      "forest",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Sekuoia Raksasa",
+      "kicker": "Pohon · Keluarga cemara",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "50–85 m"
+        },
+        {
+          "label": "Batang",
+          "value": "maks 8 m"
+        },
+        {
+          "label": "Usia",
+          "value": "3000+ tahun"
+        },
+        {
+          "label": "Kulit",
+          "value": "maks 60 cm"
+        }
+      ],
+      "habitat": "Hutan kecil di lereng barat Sierra Nevada, California.",
+      "diet": "Salju musim dingin, matahari musim panas, dan tanah dalam; akarnya menyebar luas tapi dangkal.",
+      "facts": [
+        "Ia pohon terbesar di Bumi menurut volume, dan sebagian berumur lebih dari 3.000 tahun.",
+        "Kulitnya yang tebal dan seperti spons tahan api, dan panas kebakaran membantu kerucutnya terbuka."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

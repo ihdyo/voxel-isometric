@@ -1,0 +1,192 @@
+{
+  "code": "000128",
+  "common": "Wild Yak",
+  "scientific": "Bos mutus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#3B2E27",
+      "light": "#8C7A68",
+      "horn": "#D9CDB4",
+      "dark": "#1E1814"
+    },
+    "background": "#BCD6FD",
+    "background_name": "mountain periwinkle",
+    "background_oklch": [
+      0.87,
+      0.061,
+      258.4
+    ],
+    "accent": null,
+    "why": "The periwinkle of high mountain air; it sets off the coat so the model stands out.",
+    "size": {
+      "real_m": 3.2,
+      "measure": "head-and-body 2–3.4 m plus a 0.6–1 m tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Cattle family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Artiodactyla",
+      "family": "Bovidae",
+      "genus": "Bos",
+      "species": "B. mutus"
+    },
+    "conservation": {
+      "code": "VU",
+      "status": "Vulnerable",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "2–3.4 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "0.3–1 t",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~20 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Altitude",
+        "value": "3–5.5 km",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "High, cold plateaus and steppes of Tibet and the Himalayas.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Grasses, sedges and herbs, plus snow for a drink.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its big lungs and heart and oxygen-rich blood suit life in thin mountain air.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "A long skirt of hair hangs down from its belly and keeps it warm in the bitter cold.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Bos mutus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Bos+mutus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Bos mutus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Bos%20mutus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "wild yak",
+      "bos mutus",
+      "yak",
+      "himalaya",
+      "tibet",
+      "shaggy",
+      "mountain ox",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Yak Liar",
+      "kicker": "Mamalia · Keluarga sapi",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "2–3,4 m"
+        },
+        {
+          "label": "Berat",
+          "value": "0,3–1 ton"
+        },
+        {
+          "label": "Usia",
+          "value": "~20 tahun"
+        },
+        {
+          "label": "Ketinggian",
+          "value": "3–5,5 km"
+        }
+      ],
+      "habitat": "Dataran tinggi dan stepa dingin di Tibet dan Himalaya.",
+      "diet": "Rumput, rumput teki, dan herba, plus salju untuk minum.",
+      "facts": [
+        "Paru-paru dan jantungnya besar serta darahnya kaya oksigen, cocok untuk udara gunung yang tipis.",
+        "Rok rambut panjang menjuntai dari perutnya dan menghangatkannya di dingin yang menusuk."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

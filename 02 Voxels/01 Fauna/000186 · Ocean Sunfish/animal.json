@@ -1,0 +1,194 @@
+{
+  "code": "000186",
+  "common": "Ocean Sunfish",
+  "scientific": "Mola mola",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#9AA3AE",
+      "fin": "#6F7983",
+      "mouth": "#E4C9B8",
+      "eye": "#1F1F22"
+    },
+    "background": "#FEC3C2",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.87,
+      0.068,
+      19.7
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the body colour, so the model pops against it.",
+    "size": {
+      "real_m": 2.5,
+      "measure": "fin tip to fin tip about 2.5 m, longer than its body; posed on its side the height is the longest side",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "swimmer",
+    "actions": [
+      "pose",
+      "idle",
+      "swim"
+    ],
+    "options": {
+      "tail_side": 1
+    },
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Fish · Bony fish",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Actinopterygii",
+      "order": "Tetraodontiformes",
+      "family": "Molidae",
+      "genus": "Mola",
+      "species": "M. mola"
+    },
+    "conservation": {
+      "code": "VU",
+      "status": "Vulnerable",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "1.8 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "250–1000 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Eats",
+        "value": "jellyfish",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Tail",
+        "value": "none",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Temperate and tropical open seas worldwide, from the surface down to deep water.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Mostly jellyfish and other soft, drifting animals, plus small fish and algae.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It's the heaviest bony fish in the world, yet it looks like a swimming head with fins.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It lies on its side at the surface to warm up in the sun after cold, deep dives for jellyfish.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Mola mola: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Mola+mola",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Mola mola: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Mola%20mola&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "ocean sunfish",
+      "mola mola",
+      "sunfish",
+      "fish",
+      "ocean",
+      "giant fish",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Ikan Mola",
+      "kicker": "Ikan · Ikan bertulang",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "1,8 m"
+        },
+        {
+          "label": "Berat",
+          "value": "250–1000 kg"
+        },
+        {
+          "label": "Makan",
+          "value": "ubur-ubur"
+        },
+        {
+          "label": "Ekor",
+          "value": "tidak ada"
+        }
+      ],
+      "habitat": "Laut terbuka beriklim sedang dan tropis di seluruh dunia, dari permukaan hingga perairan dalam.",
+      "diet": "Sebagian besar ubur-ubur dan hewan lunak yang hanyut, plus ikan kecil dan alga.",
+      "facts": [
+        "Ia ikan bertulang terberat di dunia, tetapi tampak seperti kepala berenang dengan sirip.",
+        "Ia berbaring miring di permukaan untuk berjemur setelah menyelam dingin mencari ubur-ubur."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

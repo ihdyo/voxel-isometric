@@ -1,0 +1,191 @@
+{
+  "code": "000254",
+  "common": "Welwitschia",
+  "scientific": "Welwitschia mirabilis",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#6A7A3A",
+      "stump": "#7A6A58",
+      "cone": "#D9502A",
+      "dry": "#B8A060"
+    },
+    "background": "#DBCAFD",
+    "background_name": "lavender",
+    "background_oklch": [
+      0.869,
+      0.072,
+      300.2
+    ],
+    "accent": null,
+    "why": "The lavender is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.2,
+      "measure": "height of the stump about 1 m; leaves up to 4 m long",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Plant · Living fossil",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Gnetopsida",
+      "order": "Welwitschiales",
+      "family": "Welwitschiaceae",
+      "genus": "Welwitschia",
+      "species": "W. mirabilis"
+    },
+    "conservation": {
+      "code": "VU",
+      "status": "Vulnerable",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "1–1.5 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "1000+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "two only",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Home",
+        "value": "Namib",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Gravel plains of the Namib Desert in Namibia and Angola, where fog feeds it.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Fog and rare rain; its long taproot and wide leaves catch every drop.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It grows just two leaves in its whole life, which keep growing and split into straps as the plant ages.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Some plants are more than 1,000 years old, living on desert fog.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Welwitschia mirabilis: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Welwitschia%20mirabilis",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Welwitschia mirabilis: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Welwitschia%20mirabilis&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "welwitschia",
+      "welwitschia mirabilis",
+      "namib desert",
+      "living fossil",
+      "desert plant",
+      "plant",
+      "namibia"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory (possibly Least Concern): check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Welwitschia",
+      "kicker": "Tanaman · Fosil hidup",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "1–1,5 m"
+        },
+        {
+          "label": "Usia",
+          "value": "1000+ tahun"
+        },
+        {
+          "label": "Daun",
+          "value": "hanya dua"
+        },
+        {
+          "label": "Asal",
+          "value": "Namib"
+        }
+      ],
+      "habitat": "Dataran kerikil Gurun Namib di Namibia dan Angola, diberi makan oleh kabut.",
+      "diet": "Kabut dan hujan langka; akar tunggang panjang dan daun lebarnya menangkap tiap tetes.",
+      "facts": [
+        "Ia hanya punya dua daun seumur hidup, yang terus tumbuh dan terbelah jadi pita seiring usia.",
+        "Sebagian tanaman berumur lebih dari 1.000 tahun, hidup dari kabut gurun."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

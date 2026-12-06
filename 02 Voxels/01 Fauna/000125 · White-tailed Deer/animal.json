@@ -1,0 +1,192 @@
+{
+  "code": "000125",
+  "common": "White-tailed Deer",
+  "scientific": "Odocoileus virginianus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#A87B52",
+      "white": "#F7F3EA",
+      "antler": "#D6C6A5",
+      "dark": "#2A211B"
+    },
+    "background": "#B6E2B6",
+    "background_name": "forest leaf green",
+    "background_oklch": [
+      0.87,
+      0.076,
+      144.9
+    ],
+    "accent": null,
+    "why": "The leaf green of forest leaves; it sets off the coat so the model stands out.",
+    "size": {
+      "real_m": 2.0,
+      "measure": "head-and-body 1.5–2.2 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Deer family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Artiodactyla",
+      "family": "Cervidae",
+      "genus": "Odocoileus",
+      "species": "O. virginianus"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "1.5–2.2 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "40–140 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Top speed",
+        "value": "48 km/h",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Antlers",
+        "value": "shed yearly",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Forests, farmland and suburbs from southern Canada to South America.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Leaves, twigs, acorns, corn and apples.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "When it senses danger, it raises its tail like a white flag and bounds away.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Males grow a new set of antlers every year and drop the old ones in winter.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Odocoileus virginianus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Odocoileus+virginianus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Odocoileus virginianus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Odocoileus%20virginianus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "white-tailed deer",
+      "odocoileus virginianus",
+      "deer",
+      "whitetail",
+      "antlers",
+      "forest",
+      "north america",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Rusa Ekor Putih",
+      "kicker": "Mamalia · Keluarga rusa",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "1,5–2,2 m"
+        },
+        {
+          "label": "Berat",
+          "value": "40–140 kg"
+        },
+        {
+          "label": "Kecepatan",
+          "value": "48 km/jam"
+        },
+        {
+          "label": "Tanduk",
+          "value": "ganti/tahun"
+        }
+      ],
+      "habitat": "Hutan, ladang, dan pinggiran kota dari Kanada selatan hingga Amerika Selatan.",
+      "diet": "Daun, ranting, biji ek, jagung, dan apel.",
+      "facts": [
+        "Saat merasakan bahaya, ia mengangkat ekor seperti bendera putih dan melompat pergi.",
+        "Si jantan menumbuhkan tanduk baru setiap tahun dan menanggalkan yang lama di musim dingin."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

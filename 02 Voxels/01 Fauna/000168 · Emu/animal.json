@@ -1,0 +1,192 @@
+{
+  "code": "000168",
+  "common": "Emu",
+  "scientific": "Dromaius novaehollandiae",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "feather": "#8A6F58",
+      "neck": "#6FA3B8",
+      "dark": "#3A2E26",
+      "eye": "#C9962A"
+    },
+    "background": "#EBD19C",
+    "background_name": "savanna honey gold",
+    "background_oklch": [
+      0.87,
+      0.075,
+      84.7
+    ],
+    "accent": null,
+    "why": "The honey gold of dry savanna grass; it sets off the feather so the model stands out.",
+    "size": {
+      "real_m": 1.9,
+      "measure": "standing height 1.5–1.9 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "flap"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Bird · Flightless bird",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Aves",
+      "order": "Casuariiformes",
+      "family": "Dromaiidae",
+      "genus": "Dromaius",
+      "species": "D. novaehollandiae"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "1.5–1.9 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "30–45 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Top speed",
+        "value": "50 km/h",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "10–20 yrs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Open woodland, grassland and scrub across mainland Australia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Seeds, fruit, shoots and insects, swallowed with pebbles to help grind food.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It's Australia's biggest bird and the second-tallest bird in the world, after the ostrich.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "The father sits on the eggs for about eight weeks and hardly eats or drinks.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Dromaius novaehollandiae: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Dromaius+novaehollandiae",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Dromaius novaehollandiae: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Dromaius%20novaehollandiae&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "emu",
+      "dromaius novaehollandiae",
+      "flightless bird",
+      "australia",
+      "outback",
+      "big bird",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Emu",
+      "kicker": "Burung · Burung tak terbang",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "1,5–1,9 m"
+        },
+        {
+          "label": "Berat",
+          "value": "30–45 kg"
+        },
+        {
+          "label": "Kecepatan",
+          "value": "50 km/jam"
+        },
+        {
+          "label": "Usia",
+          "value": "10–20 tahun"
+        }
+      ],
+      "habitat": "Hutan terbuka, padang rumput, dan semak di daratan utama Australia.",
+      "diet": "Biji, buah, tunas, dan serangga, ditelan bersama kerikil untuk membantu menggiling makanan.",
+      "facts": [
+        "Ia burung terbesar Australia dan burung tertinggi kedua di dunia, setelah burung unta.",
+        "Si ayah mengerami telur sekitar delapan minggu dan nyaris tak makan atau minum."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

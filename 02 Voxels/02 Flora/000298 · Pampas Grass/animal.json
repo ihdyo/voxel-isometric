@@ -1,0 +1,192 @@
+{
+  "code": "000298",
+  "common": "Pampas Grass",
+  "scientific": "Cortaderia selloana",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#8AA878",
+      "plume": "#F2EEE6",
+      "stalk": "#C9B87A",
+      "dark": "#5A7A58"
+    },
+    "background": "#FBC1DB",
+    "background_name": "blush",
+    "background_oklch": [
+      0.87,
+      0.074,
+      350.1
+    ],
+    "accent": null,
+    "why": "The blush is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 2.5,
+      "measure": "height 2–3 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Grass · Grass family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Poales",
+      "family": "Poaceae",
+      "genus": "Cortaderia",
+      "species": "C. selloana"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "2–3 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Plumes",
+        "value": "to 1 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "20+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "sharp",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Open plains and wet lowlands of southern South America; planted in gardens worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Full sun and well-drained soil; it grows in big clumps and puts up tall plumes.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its silvery plumes can reach a metre long, and each carries thousands of tiny, wind-blown seeds.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its leaf edges are razor-sharp, so it's best admired from a distance.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Cortaderia selloana: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Cortaderia%20selloana",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Cortaderia selloana: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Cortaderia%20selloana&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "pampas grass",
+      "cortaderia selloana",
+      "cortaderia",
+      "ornamental grass",
+      "plume",
+      "grass",
+      "garden",
+      "plant",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Rumput Pampas",
+      "kicker": "Rumput · Keluarga rumput",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "2–3 m"
+        },
+        {
+          "label": "Bulu",
+          "value": "1 m maks"
+        },
+        {
+          "label": "Usia",
+          "value": "20+ tahun"
+        },
+        {
+          "label": "Daun",
+          "value": "tajam"
+        }
+      ],
+      "habitat": "Dataran terbuka dan dataran rendah basah di Amerika Selatan selatan; ditanam di taman seluruh dunia.",
+      "diet": "Matahari penuh dan tanah berdrainase baik; ia tumbuh rumpun besar dengan bulir tinggi.",
+      "facts": [
+        "Bulu peraknya bisa sepanjang semeter, dan masing-masing membawa ribuan biji kecil yang tertiup angin.",
+        "Tepi daunnya setajam silet, jadi sebaiknya dikagumi dari jauh."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

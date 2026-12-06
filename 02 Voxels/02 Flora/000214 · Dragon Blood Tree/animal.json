@@ -1,0 +1,192 @@
+{
+  "code": "000214",
+  "common": "Dragon Blood Tree",
+  "scientific": "Dracaena cinnabari",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#5E8A4A",
+      "trunk": "#9A8A7A",
+      "red": "#A6322A",
+      "dry": "#B8A058"
+    },
+    "background": "#FDC5B7",
+    "background_name": "coral",
+    "background_oklch": [
+      0.87,
+      0.067,
+      34.4
+    ],
+    "accent": null,
+    "why": "The coral is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 9.0,
+      "measure": "height 8–10 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Asparagus family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Asparagales",
+      "family": "Asparagaceae",
+      "genus": "Dracaena",
+      "species": "D. cinnabari"
+    },
+    "conservation": {
+      "code": "VU",
+      "status": "Vulnerable",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "8–10 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "200+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Sap",
+        "value": "dark red",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Home",
+        "value": "Socotra",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rocky slopes and highlands of Socotra island, Yemen, where mist feeds it.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Mist and rare rain, caught by its umbrella crown and dripped to the roots.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "When you cut the bark, it oozes a dark red resin, the 'dragon's blood', used as dye and medicine.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its umbrella crown catches mist and shades its own roots, so it can live on a dry island.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Dracaena cinnabari: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Dracaena%20cinnabari",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Dracaena cinnabari: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Dracaena%20cinnabari&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "dragon blood tree",
+      "dracaena cinnabari",
+      "socotra",
+      "dracaena",
+      "umbrella tree",
+      "tree",
+      "yemen",
+      "nature",
+      "rare tree"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Pohon Darah Naga",
+      "kicker": "Pohon · Keluarga asparagus",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "8–10 m"
+        },
+        {
+          "label": "Usia",
+          "value": "200+ tahun"
+        },
+        {
+          "label": "Getah",
+          "value": "merah tua"
+        },
+        {
+          "label": "Asal",
+          "value": "Socotra"
+        }
+      ],
+      "habitat": "Lereng berbatu dan dataran tinggi Pulau Socotra, Yaman, yang diberi makan oleh kabut.",
+      "diet": "Kabut dan hujan langka, ditangkap tajuk payungnya dan diteteskan ke akar.",
+      "facts": [
+        "Saat kulitnya dilukai, ia meneteskan getah merah tua, 'darah naga', dipakai sebagai pewarna dan obat.",
+        "Tajuk payungnya menangkap kabut dan menaungi akarnya sendiri, jadi ia bisa hidup di pulau kering."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

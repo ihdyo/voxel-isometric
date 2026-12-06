@@ -1,0 +1,191 @@
+{
+  "code": "000144",
+  "common": "Chinchilla",
+  "scientific": "Chinchilla lanigera",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "fur": "#A9A9B0",
+      "belly": "#F1EFEA",
+      "dark": "#4C4C55",
+      "eye": "#14141A"
+    },
+    "background": "#BCD6FD",
+    "background_name": "mountain periwinkle",
+    "background_oklch": [
+      0.87,
+      0.061,
+      258.4
+    ],
+    "accent": null,
+    "why": "The periwinkle of high mountain air; it sets off the fur so the model stands out.",
+    "size": {
+      "real_m": 0.5,
+      "measure": "head-and-body 22–38 cm plus a 10–15 cm tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Rodent",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Rodentia",
+      "family": "Chinchillidae",
+      "genus": "Chinchilla",
+      "species": "C. lanigera"
+    },
+    "conservation": {
+      "code": "EN",
+      "status": "Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "22–38 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "0.4–0.6 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "10–20 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Bath",
+        "value": "in dust",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rocky, dry mountain slopes of the Chilean Andes.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Grasses, seeds, leaves and bark.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its fur is so dense, with up to 60 hairs from each follicle, that parasites struggle to live in it.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It takes dust baths, not water ones, to keep its fur clean and fluffy.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Chinchilla lanigera: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Chinchilla+lanigera",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Chinchilla lanigera: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Chinchilla%20lanigera&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "chinchilla",
+      "chinchilla lanigera",
+      "rodent",
+      "fluffy",
+      "andes",
+      "chile",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Chinchilla",
+      "kicker": "Mamalia · Pengerat",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "22–38 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "0,4–0,6 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "10–20 tahun"
+        },
+        {
+          "label": "Mandi",
+          "value": "debu"
+        }
+      ],
+      "habitat": "Lereng gunung berbatu yang kering di Andes Chili.",
+      "diet": "Rumput, biji, daun, dan kulit kayu.",
+      "facts": [
+        "Bulunya begitu rapat, hingga 60 helai dari satu folikel, sehingga parasit sulit hidup di dalamnya.",
+        "Ia mandi debu, bukan air, untuk menjaga bulunya tetap bersih dan mengembang."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

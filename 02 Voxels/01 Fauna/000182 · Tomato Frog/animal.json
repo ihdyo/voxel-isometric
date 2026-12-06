@@ -1,0 +1,191 @@
+{
+  "code": "000182",
+  "common": "Tomato Frog",
+  "scientific": "Dyscophus antongilii",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "skin": "#E04A2A",
+      "belly": "#F7E2C0",
+      "dark": "#8A2A1A",
+      "eye": "#2A1A10"
+    },
+    "background": "#A4E5CB",
+    "background_name": "swamp mint",
+    "background_oklch": [
+      0.871,
+      0.075,
+      167.9
+    ],
+    "accent": null,
+    "why": "The mint of swamp water; it sets off the skin so the model stands out.",
+    "size": {
+      "real_m": 0.1,
+      "measure": "female up to 10 cm long",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "hopper",
+    "actions": [
+      "pose",
+      "idle",
+      "hop"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Amphibian · Frog",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Amphibia",
+      "order": "Anura",
+      "family": "Microhylidae",
+      "genus": "Dyscophus",
+      "species": "D. antongilii"
+    },
+    "conservation": {
+      "code": "NT",
+      "status": "Near Threatened",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "6.5–10 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "6–8 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Colour",
+        "value": "tomato red",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Home",
+        "value": "Madagascar",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Swamps, ponds and nearby forest on the north-east coast of Madagascar.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Insects, worms and other small animals, snapped up with a sticky tongue.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "When scared it puffs up and releases sticky white goo that can irritate a predator.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Females are bigger and brighter red than the orange males.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Dyscophus antongilii: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Dyscophus+antongilii",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Dyscophus antongilii: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Dyscophus%20antongilii&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "tomato frog",
+      "dyscophus antongilii",
+      "frog",
+      "red frog",
+      "madagascar",
+      "amphibian",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Katak Tomat",
+      "kicker": "Amfibi · Katak",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "6,5–10 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "6–8 tahun"
+        },
+        {
+          "label": "Warna",
+          "value": "merah"
+        },
+        {
+          "label": "Asal",
+          "value": "Madagaskar"
+        }
+      ],
+      "habitat": "Rawa, kolam, dan hutan di sekitarnya di pesisir timur laut Madagaskar.",
+      "diet": "Serangga, cacing, dan hewan kecil lain, disambar dengan lidah lengket.",
+      "facts": [
+        "Saat takut ia menggembung dan mengeluarkan lendir putih lengket yang bisa mengiritasi pemangsa.",
+        "Betinanya lebih besar dan lebih merah terang daripada jantan yang oranye."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

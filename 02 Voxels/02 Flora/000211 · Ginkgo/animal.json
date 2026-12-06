@@ -1,0 +1,193 @@
+{
+  "code": "000211",
+  "common": "Ginkgo",
+  "scientific": "Ginkgo biloba",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#F2C93A",
+      "bark": "#7A6A58",
+      "green": "#9AB84A",
+      "dark": "#5A4A3A"
+    },
+    "background": "#B5D8FE",
+    "background_name": "cornflower",
+    "background_oklch": [
+      0.87,
+      0.065,
+      250.7
+    ],
+    "accent": null,
+    "why": "The cornflower is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 25.0,
+      "measure": "height 20–35 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Living fossil",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Ginkgoopsida",
+      "order": "Ginkgoales",
+      "family": "Ginkgoaceae",
+      "genus": "Ginkgo",
+      "species": "G. biloba"
+    },
+    "conservation": {
+      "code": "EN",
+      "status": "Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "20–35 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "1000+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Age",
+        "value": "270 m yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "fan",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Native to China; planted in cities and parks around the world.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun and well-drained soil; it shrugs off pollution, pests and city air.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It is a living fossil: its relatives lived alongside dinosaurs about 270 million years ago.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its fan-shaped leaves turn pure golden yellow in autumn and drop almost all at once.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Ginkgo biloba: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Ginkgo%20biloba",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Ginkgo biloba: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Ginkgo%20biloba&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "ginkgo",
+      "ginkgo biloba",
+      "maidenhair tree",
+      "living fossil",
+      "tree",
+      "autumn",
+      "golden leaves",
+      "nature",
+      "china"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled for wild trees (2013); check the assessment."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Ginkgo",
+      "kicker": "Pohon · Fosil hidup",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "20–35 m"
+        },
+        {
+          "label": "Usia",
+          "value": "1000+ tahun"
+        },
+        {
+          "label": "Umur jenis",
+          "value": "270 jt"
+        },
+        {
+          "label": "Daun",
+          "value": "kipas"
+        }
+      ],
+      "habitat": "Asli Tiongkok; ditanam di kota dan taman di seluruh dunia.",
+      "diet": "Matahari dan tanah berdrainase baik; ia tahan polusi, hama, dan udara kota.",
+      "facts": [
+        "Ia fosil hidup: kerabatnya hidup bersama dinosaurus sekitar 270 juta tahun lalu.",
+        "Daunnya yang berbentuk kipas menguning emas murni di musim gugur dan rontok nyaris sekaligus."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

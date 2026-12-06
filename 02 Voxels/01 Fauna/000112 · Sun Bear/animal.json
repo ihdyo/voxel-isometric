@@ -1,0 +1,193 @@
+{
+  "code": "000112",
+  "common": "Sun Bear",
+  "scientific": "Helarctos malayanus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "fur": "#2B2420",
+      "chest": "#E9B64A",
+      "muzzle": "#C9A36B",
+      "eye": "#EDE3D2"
+    },
+    "background": "#A8E4C5",
+    "background_name": "rainforest mint",
+    "background_oklch": [
+      0.869,
+      0.075,
+      161.8
+    ],
+    "accent": null,
+    "why": "The mint of the rainforest canopy; it sets off the fur so the model stands out.",
+    "size": {
+      "real_m": 1.4,
+      "measure": "body length 1–1.5 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "sniff"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Bear family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Carnivora",
+      "family": "Ursidae",
+      "genus": "Helarctos",
+      "species": "H. malayanus"
+    },
+    "conservation": {
+      "code": "VU",
+      "status": "Vulnerable",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "1–1.5 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "25–65 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Size rank",
+        "value": "smallest",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Tongue",
+        "value": "up to 25 cm",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Tropical rainforests of Southeast Asia, from India and Bangladesh to Borneo and Sumatra.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Fruit, honey, insects and termites; it tears into bark with its claws.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its tongue is up to 25 cm long, perfect for scooping honey and insects out of nests.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "The pale chest patch is said to look like a rising sun, which gave it its name.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Helarctos malayanus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Helarctos+malayanus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Helarctos malayanus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Helarctos%20malayanus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "sun bear",
+      "helarctos malayanus",
+      "honey bear",
+      "small bear",
+      "rainforest",
+      "southeast asia",
+      "wildlife",
+      "bear"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Beruang Madu",
+      "kicker": "Mamalia · Keluarga beruang",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "1–1,5 m"
+        },
+        {
+          "label": "Berat",
+          "value": "25–65 kg"
+        },
+        {
+          "label": "Ukuran",
+          "value": "terkecil"
+        },
+        {
+          "label": "Lidah maks",
+          "value": "25 cm"
+        }
+      ],
+      "habitat": "Hutan hujan tropis Asia Tenggara, dari India dan Bangladesh hingga Kalimantan dan Sumatra.",
+      "diet": "Buah, madu, serangga, dan rayap; kulit kayu dirobek dengan cakarnya.",
+      "facts": [
+        "Lidahnya hingga 25 cm, pas untuk mengambil madu dan serangga dari sarang.",
+        "Bercak pucat di dadanya konon mirip matahari terbit, yang memberinya nama."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

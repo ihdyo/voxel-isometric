@@ -1,0 +1,192 @@
+{
+  "code": "000217",
+  "common": "Red Mangrove",
+  "scientific": "Rhizophora mangle",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#3E8A4A",
+      "root": "#8A4A3A",
+      "bark": "#6A5A4A",
+      "seed": "#9AC24A"
+    },
+    "background": "#FEC4BE",
+    "background_name": "coral",
+    "background_oklch": [
+      0.871,
+      0.067,
+      25.3
+    ],
+    "accent": null,
+    "why": "The coral is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 7.0,
+      "measure": "height 5–10 m, standing on its stilt roots",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Mangrove family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Rhizophoraceae",
+      "genus": "Rhizophora",
+      "species": "R. mangle"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "5–10 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Roots",
+        "value": "stilt",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Water",
+        "value": "salty",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Seeds",
+        "value": "sprouted",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Muddy tropical coasts and tidal shores of the Americas and West Africa.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun and salty tidal water; its roots filter out much of the salt.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It stands on tall, arching stilt roots, so its trunk stays dry while the tide flows below.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its seeds sprout while still on the tree, then drop like little green darts into the mud.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Rhizophora mangle: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Rhizophora%20mangle",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Rhizophora mangle: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Rhizophora%20mangle&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "red mangrove",
+      "rhizophora mangle",
+      "mangrove",
+      "stilt roots",
+      "coast",
+      "tree",
+      "tropical",
+      "swamp",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Bakau Merah",
+      "kicker": "Pohon · Keluarga bakau",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "5–10 m"
+        },
+        {
+          "label": "Akar",
+          "value": "tunjang"
+        },
+        {
+          "label": "Air",
+          "value": "asin"
+        },
+        {
+          "label": "Biji",
+          "value": "bertunas"
+        }
+      ],
+      "habitat": "Pantai tropis berlumpur dan tepi laut pasang surut di Amerika dan Afrika Barat.",
+      "diet": "Matahari dan air pasang asin; akarnya menyaring sebagian besar garam.",
+      "facts": [
+        "Ia berdiri di atas akar tunjang melengkung yang tinggi, jadi batangnya tetap kering saat pasang mengalir.",
+        "Bijinya bertunas saat masih di pohon, lalu jatuh seperti panah hijau kecil ke lumpur."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

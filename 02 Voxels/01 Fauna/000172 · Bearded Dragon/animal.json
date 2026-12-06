@@ -1,0 +1,192 @@
+{
+  "code": "000172",
+  "common": "Bearded Dragon",
+  "scientific": "Pogona vitticeps",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "skin": "#C9A06A",
+      "spike": "#8A6A42",
+      "belly": "#F2E2C0",
+      "eye": "#6A4A2A"
+    },
+    "background": "#A2DEFD",
+    "background_name": "cornflower",
+    "background_oklch": [
+      0.87,
+      0.075,
+      231.2
+    ],
+    "accent": null,
+    "why": "The cornflower is the complement of the skin colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.5,
+      "measure": "total length 40–60 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "sniff"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Reptile · Lizard",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Reptilia",
+      "order": "Squamata",
+      "family": "Agamidae",
+      "genus": "Pogona",
+      "species": "P. vitticeps"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "40–60 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "280–510 g",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~10 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Beard",
+        "value": "puffs up",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Dry woodland, desert and scrub of central Australia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Insects, small lizards, flowers and leaves.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its spiky 'beard' puffs up and turns dark when it feels threatened.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It waves one front arm slowly, like a hello, to show a rival it's no threat.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Pogona vitticeps: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Pogona+vitticeps",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Pogona vitticeps: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Pogona%20vitticeps&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "bearded dragon",
+      "pogona vitticeps",
+      "lizard",
+      "reptile",
+      "australia",
+      "desert",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Dragon Berjanggut",
+      "kicker": "Reptil · Kadal",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "40–60 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "280–510 g"
+        },
+        {
+          "label": "Usia",
+          "value": "~10 tahun"
+        },
+        {
+          "label": "Janggut",
+          "value": "gembung"
+        }
+      ],
+      "habitat": "Hutan kering, gurun, dan semak di Australia tengah.",
+      "diet": "Serangga, kadal kecil, bunga, dan daun.",
+      "facts": [
+        "'Janggutnya' yang berduri mengembang dan menghitam saat ia merasa terancam.",
+        "Ia melambaikan satu lengan depan pelan-pelan, seperti menyapa, untuk menunjukkan ke rival bahwa ia tak berbahaya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

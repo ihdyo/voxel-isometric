@@ -1,0 +1,193 @@
+{
+  "code": "000220",
+  "common": "Norway Spruce",
+  "scientific": "Picea abies",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#2E6A3E",
+      "bark": "#7A5A44",
+      "cone": "#A86A3A",
+      "snow": "#EAF1F2"
+    },
+    "background": "#FEC4BE",
+    "background_name": "coral",
+    "background_oklch": [
+      0.871,
+      0.067,
+      25.3
+    ],
+    "accent": null,
+    "why": "The coral is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 40.0,
+      "measure": "height 35–55 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Pine family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Pinales",
+      "family": "Pinaceae",
+      "genus": "Picea",
+      "species": "P. abies"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "35–55 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "300+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Cones",
+        "value": "hang down",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Needles",
+        "value": "4-sided",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Cool, wet mountain and northern forests across Europe.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Cool air, moisture and rich soil; shallow roots spread wide.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It's the classic Christmas tree in many countries, and its drooping branches shed snow easily.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its cones hang down, not up, and they're the biggest of any spruce in Europe.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Picea abies: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Picea%20abies",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Picea abies: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Picea%20abies&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "norway spruce",
+      "picea abies",
+      "spruce",
+      "christmas tree",
+      "conifer",
+      "tree",
+      "forest",
+      "pine",
+      "europe",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Spruce Norwegia",
+      "kicker": "Pohon · Keluarga pinus",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "35–55 m"
+        },
+        {
+          "label": "Usia",
+          "value": "300+ tahun"
+        },
+        {
+          "label": "Kerucut",
+          "value": "turun"
+        },
+        {
+          "label": "Jarum",
+          "value": "4 sisi"
+        }
+      ],
+      "habitat": "Hutan gunung dan utara yang sejuk dan basah di seluruh Eropa.",
+      "diet": "Udara sejuk, kelembapan, dan tanah subur; akar dangkalnya menyebar luas.",
+      "facts": [
+        "Di banyak negara ia pohon Natal klasik, dan cabangnya yang menjuntai mudah menjatuhkan salju.",
+        "Kerucutnya menggantung ke bawah, bukan ke atas, dan terbesar di antara spruce Eropa."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

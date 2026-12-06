@@ -1,0 +1,193 @@
+{
+  "code": "000153",
+  "common": "Rockhopper Penguin",
+  "scientific": "Eudyptes chrysocome",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "back": "#2A2F36",
+      "belly": "#F5F2EA",
+      "crest": "#F2C94C",
+      "eye": "#D6282A"
+    },
+    "background": "#A9DCFE",
+    "background_name": "ocean cornflower",
+    "background_oklch": [
+      0.871,
+      0.071,
+      237.8
+    ],
+    "accent": null,
+    "why": "The cornflower of open ocean water; it sets off the back so the model stands out.",
+    "size": {
+      "real_m": 0.55,
+      "measure": "standing height 45–58 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "waddle",
+      "flap"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Bird · Penguin family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Aves",
+      "order": "Sphenisciformes",
+      "family": "Spheniscidae",
+      "genus": "Eudyptes",
+      "species": "E. chrysocome"
+    },
+    "conservation": {
+      "code": "VU",
+      "status": "Vulnerable",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "45–58 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "2–3.5 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~10 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Hops",
+        "value": "cliffs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rocky shores and cliffs of subantarctic islands in the southern oceans.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Krill, squid and small fish, caught on short dives.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It hops from rock to rock with both feet together and climbs steep cliffs to reach its nest.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its yellow eyebrow plumes swish and spike up like a messy punk hairdo.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Eudyptes chrysocome: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Eudyptes+chrysocome",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Eudyptes chrysocome: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Eudyptes%20chrysocome&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "rockhopper penguin",
+      "eudyptes chrysocome",
+      "penguin",
+      "crested penguin",
+      "punk hair",
+      "southern ocean",
+      "seabird",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Penguin Jambul Kuning",
+      "kicker": "Burung · Keluarga penguin",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "45–58 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "2–3,5 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "~10 tahun"
+        },
+        {
+          "label": "Lompat",
+          "value": "tebing"
+        }
+      ],
+      "habitat": "Pantai berbatu dan tebing di pulau subantartika di samudra selatan.",
+      "diet": "Krill, cumi, dan ikan kecil, ditangkap dalam selaman singkat.",
+      "facts": [
+        "Ia melompat dari batu ke batu dengan kedua kaki rapat dan mendaki tebing curam menuju sarangnya.",
+        "Bulu alis kuningnya bergoyang dan menegak seperti gaya rambut punk yang berantakan."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

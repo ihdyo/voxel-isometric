@@ -1,0 +1,192 @@
+{
+  "code": "000232",
+  "common": "California Fan Palm",
+  "scientific": "Washingtonia filifera",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "frond": "#6A9A4A",
+      "trunk": "#9A8A7A",
+      "skirt": "#B8924A",
+      "dark": "#5A4A3A"
+    },
+    "background": "#F1C3EC",
+    "background_name": "orchid",
+    "background_oklch": [
+      0.87,
+      0.075,
+      329.8
+    ],
+    "accent": null,
+    "why": "The orchid is the complement of the frond colour, so the model pops against it.",
+    "size": {
+      "real_m": 15.0,
+      "measure": "height 12–18 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Palm · Palm family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Arecales",
+      "family": "Arecaceae",
+      "genus": "Washingtonia",
+      "species": "W. filifera"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "12–18 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "250+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Fronds",
+        "value": "fan",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Skirt",
+        "value": "shaggy",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Desert oases and canyon springs of California, Arizona and Baja California.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Hot sun and springs or wet soil at its roots; it grows where desert water surfaces.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Old fronds hang down in a shaggy skirt around the trunk, and the dry skirt can hide birds and bats.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its big fan-shaped leaves have threads along the edges, like loose strings.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Washingtonia filifera: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Washingtonia%20filifera",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Washingtonia filifera: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Washingtonia%20filifera&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "california fan palm",
+      "washingtonia filifera",
+      "fan palm",
+      "washingtonia",
+      "desert",
+      "oasis",
+      "palm tree",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory (possibly Near Threatened): check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Palem Kipas California",
+      "kicker": "Palem · Keluarga palem",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "12–18 m"
+        },
+        {
+          "label": "Usia",
+          "value": "250+ tahun"
+        },
+        {
+          "label": "Pelepah",
+          "value": "kipas"
+        },
+        {
+          "label": "Rok",
+          "value": "lebat"
+        }
+      ],
+      "habitat": "Oasis gurun dan mata air ngarai di California, Arizona, dan Baja California.",
+      "diet": "Matahari panas dan mata air atau tanah basah di akar; ia tumbuh di tempat air gurun muncul.",
+      "facts": [
+        "Pelepah tua menjuntai seperti rok lebat di batang, dan rok kering itu bisa menyembunyikan burung dan kelelawar.",
+        "Daunnya yang besar berbentuk kipas punya benang di tepinya, seperti tali lepas."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

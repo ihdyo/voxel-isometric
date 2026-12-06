@@ -1,0 +1,192 @@
+{
+  "code": "000205",
+  "common": "Sugar Maple",
+  "scientific": "Acer saccharum",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#E8742A",
+      "bark": "#6E5A48",
+      "red": "#C9362A",
+      "gold": "#F2B33A"
+    },
+    "background": "#99E2F0",
+    "background_name": "sky blue",
+    "background_oklch": [
+      0.87,
+      0.075,
+      210.9
+    ],
+    "accent": null,
+    "why": "The sky blue is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 30.0,
+      "measure": "height 25–35 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Soapberry family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Sapindaceae",
+      "genus": "Acer",
+      "species": "A. saccharum"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "25–35 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "300+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "5 lobes",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Sap",
+        "value": "sweet",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Hardwood forests of eastern Canada and the north-eastern United States.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sunshine, rain and rich, moist soil; roots draw up sugary sap in spring.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its sap boils down into maple syrup: about 40 buckets of sap make one bucket of syrup.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "In autumn its leaves flare from green to bright orange and red.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Acer saccharum: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Acer%20saccharum",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Acer saccharum: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Acer%20saccharum&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "sugar maple",
+      "acer saccharum",
+      "maple",
+      "autumn",
+      "tree",
+      "canada",
+      "maple syrup",
+      "fall colours",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Maple Gula",
+      "kicker": "Pohon · Keluarga sapindus",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "25–35 m"
+        },
+        {
+          "label": "Usia",
+          "value": "300+ tahun"
+        },
+        {
+          "label": "Daun",
+          "value": "5 cuping"
+        },
+        {
+          "label": "Getah",
+          "value": "manis"
+        }
+      ],
+      "habitat": "Hutan kayu keras di Kanada timur dan Amerika Serikat timur laut.",
+      "diet": "Sinar matahari, hujan, dan tanah subur lembap; akar menyedot getah manis di musim semi.",
+      "facts": [
+        "Getahnya dimasak jadi sirup maple: sekitar 40 ember getah menghasilkan satu ember sirup.",
+        "Di musim gugur daunnya menyala dari hijau menjadi oranye dan merah terang."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "code": "000181",
+  "common": "Fire Salamander",
+  "scientific": "Salamandra salamandra",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "skin": "#1F1D1C",
+      "spot": "#F2C230",
+      "belly": "#4A4644",
+      "eye": "#0F0E0E"
+    },
+    "background": "#B6E2B6",
+    "background_name": "forest leaf green",
+    "background_oklch": [
+      0.87,
+      0.076,
+      144.9
+    ],
+    "accent": null,
+    "why": "The leaf green of forest leaves; it sets off the skin so the model stands out.",
+    "size": {
+      "real_m": 0.2,
+      "measure": "total length 15–25 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sprawler",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Amphibian · Salamander",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Amphibia",
+      "order": "Urodela",
+      "family": "Salamandridae",
+      "genus": "Salamandra",
+      "species": "S. salamandra"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "15–25 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "40–60 g",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "20+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Colours",
+        "value": "a warning",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Damp deciduous forests of central and southern Europe, near streams.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Slugs, worms, insects and spiders, found at night after rain.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its bright yellow-and-black skin warns predators that it's poisonous: it oozes toxins from glands.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "A mother gives birth to live larvae and puts them in a stream, rather than laying eggs.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Salamandra salamandra: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Salamandra+salamandra",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Salamandra salamandra: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Salamandra%20salamandra&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "fire salamander",
+      "salamandra salamandra",
+      "salamander",
+      "amphibian",
+      "europe",
+      "forest",
+      "wildlife",
+      "warning colours"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Salamander Api",
+      "kicker": "Amfibi · Salamander",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "15–25 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "40–60 g"
+        },
+        {
+          "label": "Usia",
+          "value": "20+ tahun"
+        },
+        {
+          "label": "Warna",
+          "value": "peringatan"
+        }
+      ],
+      "habitat": "Hutan gugur lembap di Eropa tengah dan selatan, dekat sungai kecil.",
+      "diet": "Siput telanjang, cacing, serangga, dan laba-laba, dicari malam hari setelah hujan.",
+      "facts": [
+        "Kulit kuning-hitamnya yang cerah memperingatkan pemangsa bahwa ia beracun: ia mengeluarkan racun dari kelenjar.",
+        "Induknya melahirkan larva hidup dan menaruhnya di sungai, bukan bertelur."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "code": "000251",
+  "common": "Hens-and-chicks",
+  "scientific": "Sempervivum tectorum",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#6AAA6A",
+      "tip": "#A8456A",
+      "pup": "#8AC27A",
+      "stone": "#8A8A88"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.1,
+      "measure": "height 5–10 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Plant · Succulent",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Saxifragales",
+      "family": "Crassulaceae",
+      "genus": "Sempervivum",
+      "species": "S. tectorum"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "5–10 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "3+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Spreads",
+        "value": "by pups",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "once",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rocky mountain slopes of the Alps and southern Europe; planted on roofs and walls.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun, little water and thin, stony soil; it grows in cracks in rocks and walls.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "The mother plant, the 'hen', grows little chicks around her base that root and form new rosettes.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It grows on rooftops in some places, and old tales say it protects a house from lightning.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Sempervivum tectorum: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Sempervivum%20tectorum",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Sempervivum tectorum: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Sempervivum%20tectorum&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "hens-and-chicks",
+      "sempervivum tectorum",
+      "hens and chicks",
+      "sempervivum",
+      "houseleek",
+      "succulent",
+      "rosette",
+      "rock garden",
+      "plant"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory; check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Induk dan Anak Ayam",
+      "kicker": "Tanaman · Sukulen",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "5–10 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "3+ tahun"
+        },
+        {
+          "label": "Menyebar",
+          "value": "tunas"
+        },
+        {
+          "label": "Mekar",
+          "value": "sekali"
+        }
+      ],
+      "habitat": "Lereng gunung berbatu di Pegunungan Alpen dan Eropa selatan; ditanam di atap dan dinding.",
+      "diet": "Matahari, sedikit air, dan tanah tipis berbatu; ia tumbuh di celah batu dan dinding.",
+      "facts": [
+        "Tanaman induk, 'si babon', menumbuhkan anak-anak kecil di pangkalnya yang berakar dan membentuk roset baru.",
+        "Di beberapa tempat ia tumbuh di atap, dan dongeng lama bilang ia melindungi rumah dari petir."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

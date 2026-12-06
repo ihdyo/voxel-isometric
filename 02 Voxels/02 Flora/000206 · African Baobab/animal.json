@@ -1,0 +1,191 @@
+{
+  "code": "000206",
+  "common": "African Baobab",
+  "scientific": "Adansonia digitata",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "trunk": "#8A6E58",
+      "leaf": "#5E9A3A",
+      "branch": "#6A5242",
+      "pod": "#A88A5A"
+    },
+    "background": "#DBCAFD",
+    "background_name": "lavender",
+    "background_oklch": [
+      0.869,
+      0.072,
+      300.2
+    ],
+    "accent": null,
+    "why": "The lavender is the complement of the trunk colour, so the model pops against it.",
+    "size": {
+      "real_m": 15.0,
+      "measure": "height 5–25 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Mallow family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Malvaceae",
+      "genus": "Adansonia",
+      "species": "A. digitata"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "5–25 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Trunk",
+        "value": "up to 10 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "1000+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Fruit",
+        "value": "pod",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Dry savannas and woodlands of mainland Africa south of the Sahara.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun and rare rain; the swollen trunk stores up to 100,000 litres of water.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its trunk can store thousands of litres of water, so it can survive long droughts.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It drops its leaves for most of the year, so it looks like it's growing upside down.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Adansonia digitata: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Adansonia%20digitata",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Adansonia digitata: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Adansonia%20digitata&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "african baobab",
+      "adansonia digitata",
+      "baobab",
+      "tree",
+      "africa",
+      "savanna",
+      "upside down tree",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Baobab Afrika",
+      "kicker": "Pohon · Keluarga kapuk",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "5–25 m"
+        },
+        {
+          "label": "Batang",
+          "value": "maks 10 m"
+        },
+        {
+          "label": "Usia",
+          "value": "1000+ tahun"
+        },
+        {
+          "label": "Buah",
+          "value": "polong"
+        }
+      ],
+      "habitat": "Sabana kering dan hutan di Afrika daratan selatan Sahara.",
+      "diet": "Matahari dan hujan langka; batangnya yang menggembung menyimpan hingga 100.000 liter air.",
+      "facts": [
+        "Batangnya bisa menyimpan ribuan liter air, jadi ia sanggup melewati kekeringan panjang.",
+        "Ia menggugurkan daun hampir sepanjang tahun, jadi tampak seperti tumbuh terbalik."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

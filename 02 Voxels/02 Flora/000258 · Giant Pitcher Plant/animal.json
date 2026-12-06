@@ -1,0 +1,190 @@
+{
+  "code": "000258",
+  "common": "Giant Pitcher Plant",
+  "scientific": "Nepenthes rajah",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "pitcher": "#6A9A4A",
+      "rim": "#8A2A4A",
+      "lid": "#4A7A3A",
+      "leaf": "#5AB05A"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the pitcher colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.9,
+      "measure": "pitcher height about 0.4 m on a plant about 0.9 m tall",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Plant · Carnivorous",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Caryophyllales",
+      "family": "Nepenthaceae",
+      "genus": "Nepenthes",
+      "species": "N. rajah"
+    },
+    "conservation": {
+      "code": "CR",
+      "status": "Critically Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Pitcher",
+        "value": "to 41 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Holds",
+        "value": "3.5 litres",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "decades",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Home",
+        "value": "Borneo",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Cool, misty mountain slopes of Mount Kinabalu and nearby in Borneo.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Rain, mist and insects; it also catches small animals that fall into its pitchers.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its giant pitchers can hold up to about 3.5 litres of fluid, enough to drown a rat.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Tree shrews visit it to lick sweet nectar from the lid, then use the bowl as a toilet, feeding the plant.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Nepenthes rajah: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Nepenthes%20rajah",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Nepenthes rajah: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Nepenthes%20rajah&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "giant pitcher plant",
+      "nepenthes rajah",
+      "pitcher plant",
+      "carnivorous plant",
+      "borneo",
+      "plant",
+      "rare"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kantong Semar Raksasa",
+      "kicker": "Tanaman · Karnivora",
+      "stats": [
+        {
+          "label": "Kantong",
+          "value": "41 cm"
+        },
+        {
+          "label": "Isi",
+          "value": "3,5 liter"
+        },
+        {
+          "label": "Usia",
+          "value": "puluhan thn"
+        },
+        {
+          "label": "Asal",
+          "value": "Kalimantan"
+        }
+      ],
+      "habitat": "Lereng gunung sejuk berkabut di Gunung Kinabalu dan sekitarnya di Kalimantan.",
+      "diet": "Hujan, kabut, dan serangga; ia juga menangkap hewan kecil yang jatuh ke kantongnya.",
+      "facts": [
+        "Kantongnya yang raksasa menampung sekitar 3,5 liter cairan, cukup untuk menenggelamkan seekor tikus.",
+        "Tupai pohon menjilat nektar manis dari tutupnya, lalu memakai mangkuknya sebagai toilet, memberi makan tanaman."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "code": "000196",
+  "common": "Stag Beetle",
+  "scientific": "Lucanus cervus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#4A2E22",
+      "jaw": "#7A3E22",
+      "leg": "#3A2418",
+      "shine": "#8A5A3C"
+    },
+    "background": "#BDE1B1",
+    "background_name": "woodland leaf green",
+    "background_oklch": [
+      0.871,
+      0.075,
+      137.9
+    ],
+    "accent": null,
+    "why": "The leaf green of woodland shade; it sets off the body so the model stands out.",
+    "size": {
+      "real_m": 0.07,
+      "measure": "male length about 7 cm with the jaws",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Insect · Beetle",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Coleoptera",
+      "family": "Lucanidae",
+      "genus": "Lucanus",
+      "species": "L. cervus"
+    },
+    "conservation": {
+      "code": "NT",
+      "status": "Near Threatened",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Male",
+        "value": "~7 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Female",
+        "value": "~5 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Larva",
+        "value": "3–7 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Adult",
+        "value": "weeks",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Old oak woods, parks and gardens with rotting wood, across Europe.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Adults sip tree sap and ripe fruit; the grubs eat rotting wood underground.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "The male's huge 'antlers' are jaws he uses to wrestle rivals off a branch, not to bite.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It spends 3–7 years as a grub in rotting wood, but only a few weeks as a flying adult.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Lucanus cervus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Lucanus+cervus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Lucanus cervus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Lucanus%20cervus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "stag beetle",
+      "lucanus cervus",
+      "beetle",
+      "insect",
+      "antlers",
+      "oak wood",
+      "europe",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "The NT status comes from memory of the European Red List of saproxylic beetles; a global IUCN assessment may not exist: check."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kumbang Rusa",
+      "kicker": "Serangga · Kumbang",
+      "stats": [
+        {
+          "label": "Jantan",
+          "value": "~7 cm"
+        },
+        {
+          "label": "Betina",
+          "value": "~5 cm"
+        },
+        {
+          "label": "Larva",
+          "value": "3–7 tahun"
+        },
+        {
+          "label": "Dewasa",
+          "value": "minggu"
+        }
+      ],
+      "habitat": "Hutan ek tua, taman, dan kebun dengan kayu lapuk di seluruh Eropa.",
+      "diet": "Dewasa menyeruput getah pohon dan buah matang; larvanya memakan kayu lapuk di bawah tanah.",
+      "facts": [
+        "'Tanduk' besar si jantan sebenarnya rahang untuk menggulingkan saingan dari dahan, bukan untuk menggigit.",
+        "Ia 3–7 tahun jadi larva di kayu lapuk, tetapi hanya beberapa minggu jadi serangga dewasa terbang."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

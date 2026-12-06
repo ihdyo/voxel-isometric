@@ -1,0 +1,197 @@
+{
+  "code": "000185",
+  "common": "Whale Shark",
+  "scientific": "Rhincodon typus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#4E6E8E",
+      "spot": "#F5F2E6",
+      "belly": "#DAD8CC",
+      "dark": "#2E4660"
+    },
+    "background": "#A2E5CD",
+    "background_name": "tropical mint",
+    "background_oklch": [
+      0.87,
+      0.075,
+      170.2
+    ],
+    "accent": null,
+    "why": "The mint of tropical shallows; it sets off the body so the model stands out.",
+    "size": {
+      "real_m": 10.0,
+      "measure": "length 10–12 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "swimmer",
+    "actions": [
+      "pose",
+      "idle",
+      "swim",
+      "yawn"
+    ],
+    "options": {
+      "tail_side": 1
+    },
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Fish · Shark",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Chondrichthyes",
+      "order": "Orectolobiformes",
+      "family": "Rhincodontidae",
+      "genus": "Rhincodon",
+      "species": "R. typus"
+    },
+    "conservation": {
+      "code": "EN",
+      "status": "Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "10–12 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "~20 t",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "70–100 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Spots",
+        "value": "unique",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Warm tropical and subtropical seas worldwide; often gathers where plankton blooms.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Plankton, krill and tiny fish, filtered from the water by swimming with its mouth open.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It's the biggest fish in the sea, yet a gentle filter feeder with tiny teeth it never uses to hunt.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its spot pattern is unique to each shark, like a fingerprint, so scientists use it to tell them apart.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Rhincodon typus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Rhincodon+typus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Rhincodon typus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Rhincodon%20typus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "whale shark",
+      "rhincodon typus",
+      "shark",
+      "biggest fish",
+      "ocean",
+      "spots",
+      "fish",
+      "wildlife",
+      "endangered"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Hiu Paus",
+      "kicker": "Ikan · Hiu",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "10–12 m"
+        },
+        {
+          "label": "Berat",
+          "value": "~20 ton"
+        },
+        {
+          "label": "Usia",
+          "value": "70–100 thn"
+        },
+        {
+          "label": "Bintik",
+          "value": "unik"
+        }
+      ],
+      "habitat": "Laut tropis dan subtropis hangat di seluruh dunia; sering berkumpul saat plankton mekar.",
+      "diet": "Plankton, krill, dan ikan kecil, disaring dari air sambil berenang dengan mulut terbuka.",
+      "facts": [
+        "Ia ikan terbesar di laut, tetapi penyaring yang lembut, dengan gigi kecil yang tak dipakai berburu.",
+        "Pola bintiknya unik pada tiap hiu, seperti sidik jari, sehingga peneliti memakainya untuk membedakan mereka."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "code": "000120",
+  "common": "Common Warthog",
+  "scientific": "Phacochoerus africanus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "hide": "#8B7A68",
+      "mane": "#3B2F28",
+      "tusk": "#F0E6D0",
+      "eye": "#1A1410"
+    },
+    "background": "#EBD19C",
+    "background_name": "savanna honey gold",
+    "background_oklch": [
+      0.87,
+      0.075,
+      84.7
+    ],
+    "accent": null,
+    "why": "The honey gold of dry savanna grass; it sets off the hide so the model stands out.",
+    "size": {
+      "real_m": 1.8,
+      "measure": "head-and-body 0.9–1.5 m plus a 0.25–0.5 m tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "sniff"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Pig family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Artiodactyla",
+      "family": "Suidae",
+      "genus": "Phacochoerus",
+      "species": "P. africanus"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "0.9–1.5 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "50–150 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "12–18 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Top speed",
+        "value": "48 km/h",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Open savannas and light woodland of sub-Saharan Africa.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Grasses, roots, berries and bark, dug up with its tough snout.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It backs into burrows tail-first, so its tusks face any danger at the door.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It often kneels on its front 'knees' to graze or dig up roots.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Phacochoerus africanus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Phacochoerus+africanus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Phacochoerus africanus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Phacochoerus%20africanus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "common warthog",
+      "phacochoerus africanus",
+      "wild pig",
+      "hog",
+      "tusks",
+      "savanna",
+      "africa",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Babi Kutil Afrika",
+      "kicker": "Mamalia · Keluarga babi",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "0,9–1,5 m"
+        },
+        {
+          "label": "Berat",
+          "value": "50–150 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "12–18 tahun"
+        },
+        {
+          "label": "Kecepatan",
+          "value": "48 km/jam"
+        }
+      ],
+      "habitat": "Sabana terbuka dan hutan terang di Afrika sub-Sahara.",
+      "diet": "Rumput, akar, beri, dan kulit kayu, digali dengan moncongnya yang kuat.",
+      "facts": [
+        "Ia masuk liang dengan ekor lebih dulu, jadi taringnya menghadap bahaya di pintu.",
+        "Ia sering berlutut pada 'lutut' depannya untuk merumput atau menggali akar."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

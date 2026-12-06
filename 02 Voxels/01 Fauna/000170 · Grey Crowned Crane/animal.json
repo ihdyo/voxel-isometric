@@ -1,0 +1,193 @@
+{
+  "code": "000170",
+  "common": "Grey Crowned Crane",
+  "scientific": "Balearica regulorum",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#6A7480",
+      "crown": "#F2C94C",
+      "face": "#F5F0EA",
+      "wattle": "#D6283A"
+    },
+    "background": "#D5DAA1",
+    "background_name": "grassland butter yellow",
+    "background_oklch": [
+      0.871,
+      0.075,
+      112.0
+    ],
+    "accent": null,
+    "why": "The butter yellow of sunlit grassland; it sets off the body so the model stands out.",
+    "size": {
+      "real_m": 1.1,
+      "measure": "standing height about 1 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "flap"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Bird · Crane family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Aves",
+      "order": "Gruiformes",
+      "family": "Gruidae",
+      "genus": "Balearica",
+      "species": "B. regulorum"
+    },
+    "conservation": {
+      "code": "EN",
+      "status": "Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "~1 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Wingspan",
+        "value": "1.8–2 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "3.5–4 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~22 yrs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Wetlands and grasslands of eastern and southern Africa.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Seeds, grain, insects, frogs and small animals, found as it walks.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Unlike most cranes, it can perch in trees, thanks to a long hind toe that grips branches.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It's the national bird of Uganda, and its golden crown is one of the most striking in the bird world.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Balearica regulorum: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Balearica+regulorum",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Balearica regulorum: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Balearica%20regulorum&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "grey crowned crane",
+      "balearica regulorum",
+      "crane",
+      "crowned crane",
+      "wetland",
+      "africa",
+      "uganda",
+      "bird",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Bangau Mahkota Abu",
+      "kicker": "Burung · Keluarga bangau",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "~1 m"
+        },
+        {
+          "label": "Rentang",
+          "value": "1,8–2 m"
+        },
+        {
+          "label": "Berat",
+          "value": "3,5–4 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "~22 tahun"
+        }
+      ],
+      "habitat": "Lahan basah dan padang rumput di Afrika timur dan selatan.",
+      "diet": "Biji, butiran, serangga, katak, dan hewan kecil, ditemukan sambil berjalan.",
+      "facts": [
+        "Tak seperti kebanyakan bangau, ia bisa bertengger di pohon berkat jari belakang panjang yang mencengkeram dahan.",
+        "Ia burung nasional Uganda, dan mahkota emasnya salah satu yang paling mencolok di dunia burung."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

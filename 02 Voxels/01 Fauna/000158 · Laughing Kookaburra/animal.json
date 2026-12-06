@@ -1,0 +1,193 @@
+{
+  "code": "000158",
+  "common": "Laughing Kookaburra",
+  "scientific": "Dacelo novaeguineae",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "back": "#7A5C3E",
+      "belly": "#F3E7D2",
+      "stripe": "#4A3626",
+      "wing": "#4E8FD6",
+      "bill": "#D8D0BE"
+    },
+    "background": "#BDE1B1",
+    "background_name": "woodland leaf green",
+    "background_oklch": [
+      0.871,
+      0.075,
+      137.9
+    ],
+    "accent": null,
+    "why": "The leaf green of woodland shade; it sets off the back so the model stands out.",
+    "size": {
+      "real_m": 0.45,
+      "measure": "length 40–47 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "flap"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Bird · Kingfisher family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Aves",
+      "order": "Coraciiformes",
+      "family": "Alcedinidae",
+      "genus": "Dacelo",
+      "species": "D. novaeguineae"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "40–47 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "~350 g",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~15 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Call",
+        "value": "a laugh",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Woodlands and gardens of eastern Australia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Insects, worms, small snakes and lizards, pounced on from a branch.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its loud call sounds like human laughter, and the whole family joins in at dawn and dusk.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It is the biggest kingfisher in the world, but it doesn't fish.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Dacelo novaeguineae: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Dacelo+novaeguineae",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Dacelo novaeguineae: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Dacelo%20novaeguineae&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "laughing kookaburra",
+      "dacelo novaeguineae",
+      "kookaburra",
+      "kingfisher",
+      "laughing bird",
+      "australia",
+      "bird",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kookaburra Tertawa",
+      "kicker": "Burung · Keluarga raja udang",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "40–47 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "~350 g"
+        },
+        {
+          "label": "Usia",
+          "value": "~15 tahun"
+        },
+        {
+          "label": "Suara",
+          "value": "tawa"
+        }
+      ],
+      "habitat": "Hutan terbuka dan kebun di Australia timur.",
+      "diet": "Serangga, cacing, ular kecil, dan kadal, disergap dari dahan.",
+      "facts": [
+        "Kicauannya yang keras mirip tawa manusia, dan seluruh keluarga ikut bersahutan saat fajar dan senja.",
+        "Ia raja udang terbesar di dunia, tetapi ia tidak menangkap ikan."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

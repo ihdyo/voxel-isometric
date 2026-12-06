@@ -1,0 +1,192 @@
+{
+  "code": "000197",
+  "common": "Blue Morpho",
+  "scientific": "Morpho menelaus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "wing": "#2E7FE0",
+      "edge": "#1E1A24",
+      "body": "#5A3A28",
+      "spot": "#F2EFE6"
+    },
+    "background": "#FAC9A3",
+    "background_name": "apricot",
+    "background_oklch": [
+      0.87,
+      0.075,
+      59.4
+    ],
+    "accent": null,
+    "why": "The apricot is the complement of the wing colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.15,
+      "measure": "wingspan 12–20 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "flap"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Insect · Butterfly",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Lepidoptera",
+      "family": "Nymphalidae",
+      "genus": "Morpho",
+      "species": "M. menelaus"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Wingspan",
+        "value": "12–20 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~1 month",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Eats",
+        "value": "fruit juice",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blue",
+        "value": "from light",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rainforests of Central and South America, flying along rivers and forest edges.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Fermenting fruit juice, tree sap and mud; the caterpillars eat leaves.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its wings aren't blue pigment: tiny scales reflect the light, which is why they shimmer.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "The undersides are brown with eyespots, so it seems to vanish and flash back as it flaps.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Morpho menelaus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Morpho+menelaus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Morpho menelaus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Morpho%20menelaus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "blue morpho",
+      "morpho menelaus",
+      "morpho",
+      "butterfly",
+      "insect",
+      "rainforest",
+      "iridescent",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kupu-kupu Morpho Biru",
+      "kicker": "Serangga · Kupu-kupu",
+      "stats": [
+        {
+          "label": "Rentang",
+          "value": "12–20 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "~1 bulan"
+        },
+        {
+          "label": "Makan",
+          "value": "sari buah"
+        },
+        {
+          "label": "Biru",
+          "value": "dari cahaya"
+        }
+      ],
+      "habitat": "Hutan hujan Amerika Tengah dan Selatan, terbang di tepi sungai dan hutan.",
+      "diet": "Sari buah yang memfermentasi, getah pohon, dan lumpur; ulatnya memakan daun.",
+      "facts": [
+        "Sayapnya bukan pigmen biru: sisik kecil memantulkan cahaya, sehingga tampak berkilau.",
+        "Sisi bawahnya cokelat dengan bintik mata, jadi ia seolah lenyap lalu muncul kembali saat mengepak."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

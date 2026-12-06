@@ -1,0 +1,192 @@
+{
+  "code": "000237",
+  "common": "Wild Strawberry",
+  "scientific": "Fragaria vesca",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "berry": "#D8362A",
+      "leaf": "#4F9A3A",
+      "flower": "#F7F5EC",
+      "seed": "#F2D56A"
+    },
+    "background": "#9DE5D6",
+    "background_name": "aqua",
+    "background_oklch": [
+      0.87,
+      0.075,
+      180.0
+    ],
+    "accent": null,
+    "why": "The aqua is the complement of the berry colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.2,
+      "measure": "height about 20 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Plant · Rose family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Rosaceae",
+      "genus": "Fragaria",
+      "species": "F. vesca"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "5–20 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~5 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Berries",
+        "value": "tiny",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Spreads",
+        "value": "by runners",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Woodland edges, meadows and hedgerows across Europe, Asia and North America.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun or light shade and moist soil; it sends out runners that root and grow into new plants.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "The sweet red berry is not a true berry: the 'seeds' on its skin are the real fruits.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It spreads by creeping runners, so one plant can fill a whole sunny bank.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Fragaria vesca: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Fragaria%20vesca",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Fragaria vesca: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Fragaria%20vesca&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "wild strawberry",
+      "fragaria vesca",
+      "strawberry",
+      "fruit",
+      "berry",
+      "garden",
+      "plant",
+      "red berry",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Stroberi Liar",
+      "kicker": "Tanaman · Keluarga mawar",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "5–20 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "~5 tahun"
+        },
+        {
+          "label": "Buah",
+          "value": "kecil"
+        },
+        {
+          "label": "Menyebar",
+          "value": "sulur"
+        }
+      ],
+      "habitat": "Tepi hutan, padang rumput, dan pagar tanaman di Eropa, Asia, dan Amerika Utara.",
+      "diet": "Sinar matahari atau naungan ringan dan tanah lembap; sulurnya berakar jadi tanaman baru.",
+      "facts": [
+        "Buah merah manisnya bukan beri sejati: 'biji' di kulitnya adalah buah yang sebenarnya.",
+        "Ia menyebar lewat sulur menjalar, jadi satu tanaman bisa memenuhi tebing yang cerah."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

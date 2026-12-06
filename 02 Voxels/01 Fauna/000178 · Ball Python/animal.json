@@ -1,0 +1,192 @@
+{
+  "code": "000178",
+  "common": "Ball Python",
+  "scientific": "Python regius",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "skin": "#6A4A2A",
+      "blotch": "#D9A441",
+      "belly": "#F2E8D0",
+      "eye": "#2A1A10"
+    },
+    "background": "#A1DEFC",
+    "background_name": "cornflower",
+    "background_oklch": [
+      0.869,
+      0.075,
+      229.9
+    ],
+    "accent": null,
+    "why": "The cornflower is the complement of the skin colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.0,
+      "measure": "total length 1–1.5 m; posed coiled with the head reared, about 1 m on its longest side",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle",
+      "sniff"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Reptile · Snake",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Reptilia",
+      "order": "Squamata",
+      "family": "Pythonidae",
+      "genus": "Python",
+      "species": "P. regius"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "1–1.5 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "1.5–3 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "20–30 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Defence",
+        "value": "rolls up",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Grasslands, savannas and light forest of western and central Africa.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Small rodents and birds, squeezed then swallowed whole.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "When scared it tucks its head into the middle and curls into a tight ball, which gives it its name.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It finds warm-blooded prey with heat-sensing pits along its lips.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Python regius: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Python+regius",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Python regius: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Python%20regius&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "ball python",
+      "python regius",
+      "royal python",
+      "snake",
+      "reptile",
+      "africa",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Check the IUCN status: a recent reassessment may have moved it away from Least Concern."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Piton Bola",
+      "kicker": "Reptil · Ular",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "1–1,5 m"
+        },
+        {
+          "label": "Berat",
+          "value": "1,5–3 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "20–30 tahun"
+        },
+        {
+          "label": "Pertahanan",
+          "value": "menggulung"
+        }
+      ],
+      "habitat": "Padang rumput, sabana, dan hutan terang di Afrika barat dan tengah.",
+      "diet": "Tikus dan burung kecil, dililit lalu ditelan bulat.",
+      "facts": [
+        "Saat takut ia menyelipkan kepala di tengah dan menggulung jadi bola rapat, itulah asal namanya.",
+        "Ia menemukan mangsa berdarah panas dengan lubang peraba panas di sepanjang bibirnya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

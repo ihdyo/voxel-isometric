@@ -1,0 +1,192 @@
+{
+  "code": "000201",
+  "common": "Common Cuttlefish",
+  "scientific": "Sepia officinalis",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#8B7355",
+      "fin": "#C9B392",
+      "arm": "#6B5640",
+      "eye": "#E8C54A"
+    },
+    "background": "#9AE2F2",
+    "background_name": "coastal sky blue",
+    "background_oklch": [
+      0.871,
+      0.075,
+      213.1
+    ],
+    "accent": null,
+    "why": "The sky blue of a sunny coast; it sets off the body so the model stands out.",
+    "size": {
+      "real_m": 0.3,
+      "measure": "mantle length up to 45 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "swimmer",
+    "actions": [
+      "pose",
+      "idle",
+      "swim"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mollusc · Cephalopod",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Cephalopoda",
+      "order": "Sepiida",
+      "family": "Sepiidae",
+      "genus": "Sepia",
+      "species": "S. officinalis"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Mantle",
+        "value": "to 45 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "up to 4 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "1–2 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Hearts",
+        "value": "three",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Shallow coastal waters, sandy and seagrass seabeds of the eastern Atlantic and the Mediterranean.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Crabs, shrimp, fish and other small animals, caught with two fast tentacles.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It changes colour and skin texture in a blink, to hide from predators or to flash signals at a mate.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It floats with a chalky inner shell called a cuttlebone, which it fills with gas and water to change depth.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Sepia officinalis: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Sepia+officinalis",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Sepia officinalis: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Sepia%20officinalis&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "common cuttlefish",
+      "sepia officinalis",
+      "cuttlefish",
+      "cephalopod",
+      "camouflage",
+      "sea",
+      "mollusc",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Sotong Biasa",
+      "kicker": "Moluska · Sefalopoda",
+      "stats": [
+        {
+          "label": "Mantel",
+          "value": "45 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "maks 4 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "1–2 tahun"
+        },
+        {
+          "label": "Jantung",
+          "value": "tiga"
+        }
+      ],
+      "habitat": "Perairan pantai dangkal, dasar berpasir dan lamun di Atlantik timur dan Laut Tengah.",
+      "diet": "Kepiting, udang, ikan, dan hewan kecil lain, ditangkap dengan dua tentakel cepat.",
+      "facts": [
+        "Ia mengubah warna dan tekstur kulit sekejap, untuk bersembunyi atau memberi isyarat pada pasangan.",
+        "Ia mengapung dengan cangkang dalam berkapur bernama tulang sotong, diisi gas dan air untuk mengatur kedalaman."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

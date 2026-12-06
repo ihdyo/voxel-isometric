@@ -1,0 +1,192 @@
+{
+  "code": "000267",
+  "common": "White Water Lily",
+  "scientific": "Nymphaea alba",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "pad": "#4F9A5A",
+      "bloom": "#F7F5EE",
+      "centre": "#F2C82A",
+      "water": "#8AB8C8"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the pad colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.4,
+      "measure": "leaf diameter about 30 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Aquatic · Water lily family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Nymphaeales",
+      "family": "Nymphaeaceae",
+      "genus": "Nymphaea",
+      "species": "N. alba"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Leaf",
+        "value": "to 30 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "perennial",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "summer",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Depth",
+        "value": "1–3 m",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Still lakes, ponds and slow rivers across Europe and North Africa.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun, still water and rich mud; its long stems reach up from the bottom.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its flowers open in the morning and close again by late afternoon.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its round leaves, called pads, float on the water and give frogs a place to sit.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Nymphaea alba: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Nymphaea%20alba",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Nymphaea alba: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Nymphaea%20alba&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "white water lily",
+      "nymphaea alba",
+      "water lily",
+      "nymphaea",
+      "pond",
+      "lake",
+      "aquatic plant",
+      "white flower",
+      "plant"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Teratai Putih",
+      "kicker": "Tanaman air · Keluarga teratai",
+      "stats": [
+        {
+          "label": "Daun",
+          "value": "30 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "menahun"
+        },
+        {
+          "label": "Mekar",
+          "value": "panas"
+        },
+        {
+          "label": "Kedalaman",
+          "value": "1–3 m"
+        }
+      ],
+      "habitat": "Danau, kolam, dan sungai tenang di Eropa dan Afrika Utara.",
+      "diet": "Matahari, air tenang, dan lumpur subur; tangkai panjangnya menjulur dari dasar.",
+      "facts": [
+        "Bunganya membuka di pagi hari dan menutup lagi menjelang sore.",
+        "Daunnya yang bulat, disebut pad, mengapung di air dan memberi katak tempat duduk."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

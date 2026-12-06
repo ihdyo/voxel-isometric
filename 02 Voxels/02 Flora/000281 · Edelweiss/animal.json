@@ -1,0 +1,193 @@
+{
+  "code": "000281",
+  "common": "Edelweiss",
+  "scientific": "Leontopodium nivale",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#8AA888",
+      "bloom": "#F2F0E6",
+      "centre": "#E8D870",
+      "stem": "#7A9A78"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.12,
+      "measure": "height 5–20 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Flower · Daisy family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Asterales",
+      "family": "Asteraceae",
+      "genus": "Leontopodium",
+      "species": "L. nivale"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "5–20 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "perennial",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Home",
+        "value": "Alps",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Altitude",
+        "value": "1800 m+",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rocky limestone slopes and alpine meadows of the Alps and other European mountains.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Strong sun, cold and thin, stony soil; woolly hairs protect it from freezing and UV rays.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its star-shaped 'flower' is really woolly leaves around tiny yellow flower heads, which protect against cold.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It's a symbol of the Alps, once hard to find, which is why mountaineers treasured it.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Leontopodium nivale: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Leontopodium%20nivale",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Leontopodium nivale: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Leontopodium%20nivale&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "edelweiss",
+      "leontopodium nivale",
+      "leontopodium",
+      "alps",
+      "mountain flower",
+      "white flower",
+      "star flower",
+      "plant",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory; check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Edelweiss",
+      "kicker": "Bunga · Keluarga aster",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "5–20 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "menahun"
+        },
+        {
+          "label": "Asal",
+          "value": "Alpen"
+        },
+        {
+          "label": "Ketinggian",
+          "value": "1800 m+"
+        }
+      ],
+      "habitat": "Lereng batu kapur berbatu dan padang alpin di Pegunungan Alpen dan gunung Eropa lain.",
+      "diet": "Matahari terik, dingin, tanah tipis berbatu; rambut wolnya melindungi dari beku dan UV.",
+      "facts": [
+        "'Bunga' bintangnya sebenarnya daun berbulu wol di sekeliling kepala bunga kuning kecil, pelindung dari dingin.",
+        "Ia simbol Pegunungan Alpen, dulu sulit ditemukan, makanya dihargai para pendaki."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

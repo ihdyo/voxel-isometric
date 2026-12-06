@@ -1,0 +1,192 @@
+{
+  "code": "000109",
+  "common": "African Wild Dog",
+  "scientific": "Lycaon pictus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#C69A4A",
+      "patch": "#2B2119",
+      "light": "#F5EBD6",
+      "eye": "#3A2A1A"
+    },
+    "background": "#9EDFFA",
+    "background_name": "sky blue",
+    "background_oklch": [
+      0.869,
+      0.075,
+      225.7
+    ],
+    "accent": null,
+    "why": "The sky blue is the complement of the coat colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.5,
+      "measure": "head-and-body 0.76–1.1 m plus a 0.3–0.4 m tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Dog family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Carnivora",
+      "family": "Canidae",
+      "genus": "Lycaon",
+      "species": "L. pictus"
+    },
+    "conservation": {
+      "code": "EN",
+      "status": "Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "0.9–1.5 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "18–36 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "10–12 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Hunts",
+        "value": "in packs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Open savannas and light woodland of sub-Saharan Africa, mostly in the south and east.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Meat: antelope such as impala, run down by the whole pack.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It wins about 8 of every 10 hunts, one of the best hit rates of any big predator.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Every dog's coat is a one-off mix of black, tan and white blotches, so no two look alike.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Lycaon pictus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Lycaon+pictus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Lycaon pictus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Lycaon%20pictus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "african wild dog",
+      "lycaon pictus",
+      "painted dog",
+      "wild dog",
+      "pack hunter",
+      "savanna",
+      "africa",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Anjing Liar Afrika",
+      "kicker": "Mamalia · Keluarga anjing",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "0,9–1,5 m"
+        },
+        {
+          "label": "Berat",
+          "value": "18–36 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "10–12 tahun"
+        },
+        {
+          "label": "Berburu",
+          "value": "beramai"
+        }
+      ],
+      "habitat": "Sabana terbuka dan hutan terang di Afrika sub-Sahara, terutama di selatan dan timur.",
+      "diet": "Daging: antelop seperti impala, dikejar oleh seluruh kawanan.",
+      "facts": [
+        "Ia berhasil di sekitar 8 dari 10 perburuan, salah satu yang terbaik di antara pemangsa besar.",
+        "Setiap anjing punya mantel unik berupa campuran bercak hitam, cokelat, dan putih."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

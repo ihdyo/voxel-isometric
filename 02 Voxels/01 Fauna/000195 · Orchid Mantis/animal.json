@@ -1,0 +1,192 @@
+{
+  "code": "000195",
+  "common": "Orchid Mantis",
+  "scientific": "Hymenopus coronatus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#F5ECEE",
+      "pink": "#F2A0C0",
+      "green": "#9EC27A",
+      "eye": "#6A4A7A"
+    },
+    "background": "#B6E2B6",
+    "background_name": "leaf green",
+    "background_oklch": [
+      0.87,
+      0.076,
+      144.9
+    ],
+    "accent": null,
+    "why": "The leaf green is the complement of the body colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.07,
+      "measure": "female length 6–7 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Insect · Mantis",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Mantodea",
+      "family": "Hymenopodidae",
+      "genus": "Hymenopus",
+      "species": "H. coronatus"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Female",
+        "value": "6–7 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Male",
+        "value": "2.5–3 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~1 yr",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Colour",
+        "value": "white, pink",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rainforests of Malaysia, Indonesia and nearby, perched on flowers and leaves.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Flies, bees and butterflies that land close, grabbed in a flash.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its petal-shaped legs and pink-and-white body make it look like an orchid flower.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Females grow about four times bigger than males, so size is a good clue to who's who.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Hymenopus coronatus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Hymenopus+coronatus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Hymenopus coronatus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Hymenopus%20coronatus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "orchid mantis",
+      "hymenopus coronatus",
+      "mantis",
+      "flower mimic",
+      "insect",
+      "camouflage",
+      "rainforest",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Belalang Anggrek",
+      "kicker": "Serangga · Belalang sembah",
+      "stats": [
+        {
+          "label": "Betina",
+          "value": "6–7 cm"
+        },
+        {
+          "label": "Jantan",
+          "value": "2,5–3 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "~1 tahun"
+        },
+        {
+          "label": "Warna",
+          "value": "putih-pink"
+        }
+      ],
+      "habitat": "Hutan hujan di Malaysia, Indonesia, dan sekitarnya, bertengger di bunga dan daun.",
+      "diet": "Lalat, lebah, dan kupu-kupu yang hinggap dekat, disambar sekejap.",
+      "facts": [
+        "Kakinya berbentuk kelopak dan tubuh putih-merah mudanya membuatnya tampak seperti bunga anggrek.",
+        "Betina tumbuh sekitar empat kali lebih besar daripada jantan, jadi ukuran petunjuk yang baik."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

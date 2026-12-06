@@ -1,0 +1,192 @@
+{
+  "code": "000223",
+  "common": "Monkey Puzzle Tree",
+  "scientific": "Araucaria araucana",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#4A7A3A",
+      "trunk": "#6A5E58",
+      "branch": "#7A8A4A",
+      "cone": "#8A6A3A"
+    },
+    "background": "#FEC3C2",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.87,
+      0.068,
+      19.7
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 30.0,
+      "measure": "height 30–40 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Araucaria family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Araucariales",
+      "family": "Araucariaceae",
+      "genus": "Araucaria",
+      "species": "A. araucana"
+    },
+    "conservation": {
+      "code": "EN",
+      "status": "Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "30–40 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "1000+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "spiky",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Cones",
+        "value": "big",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Mountain slopes of the Andes in southern Chile and Argentina.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Rain, sun and volcanic mountain soil; it grows slowly and lives very long.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its spiky, scale-like leaves were said to be a puzzle even a monkey couldn't climb, which named it.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It's a living fossil: its family has existed since the age of the dinosaurs.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Araucaria araucana: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Araucaria%20araucana",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Araucaria araucana: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Araucaria%20araucana&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "monkey puzzle tree",
+      "araucaria araucana",
+      "araucaria",
+      "chile",
+      "conifer",
+      "tree",
+      "living fossil",
+      "spiky tree",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Pohon Teka-teki Monyet",
+      "kicker": "Pohon · Keluarga araucaria",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "30–40 m"
+        },
+        {
+          "label": "Usia",
+          "value": "1000+ tahun"
+        },
+        {
+          "label": "Daun",
+          "value": "berduri"
+        },
+        {
+          "label": "Kerucut",
+          "value": "besar"
+        }
+      ],
+      "habitat": "Lereng pegunungan Andes di Chili dan Argentina selatan.",
+      "diet": "Hujan, matahari, dan tanah gunung vulkanik; ia tumbuh lambat dan sangat panjang umur.",
+      "facts": [
+        "Daunnya yang berduri seperti sisik konon teka-teki yang tak bisa dipanjat monyet, asal namanya.",
+        "Ia fosil hidup: keluarganya sudah ada sejak zaman dinosaurus."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "code": "000285",
+  "common": "Blueberry",
+  "scientific": "Vaccinium corymbosum",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "berry": "#4A5AB0",
+      "leaf": "#4F9A4A",
+      "stem": "#8A5A4A",
+      "bloom": "#F8EEF0"
+    },
+    "background": "#FCC8A6",
+    "background_name": "apricot",
+    "background_oklch": [
+      0.87,
+      0.075,
+      54.7
+    ],
+    "accent": null,
+    "why": "The apricot is the complement of the berry colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.5,
+      "measure": "height 1–4 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Shrub · Heath family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Ericales",
+      "family": "Ericaceae",
+      "genus": "Vaccinium",
+      "species": "V. corymbosum"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "1–4 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "50+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Berries",
+        "value": "blue",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Soil",
+        "value": "acidic",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Boggy woods and wet heaths of eastern North America; farmed in acidic soils worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun or light shade and acidic, moist soil; it grows well where other plants struggle.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "A powdery 'bloom' on the skin gives blueberries their dusty blue look.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its leaves turn bright red in autumn, so it's as pretty as it is tasty.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Vaccinium corymbosum: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Vaccinium%20corymbosum",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Vaccinium corymbosum: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Vaccinium%20corymbosum&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "blueberry",
+      "vaccinium corymbosum",
+      "berries",
+      "fruit",
+      "shrub",
+      "garden",
+      "plant",
+      "blue berries",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory; check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Blueberry",
+      "kicker": "Perdu · Keluarga heath",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "1–4 m"
+        },
+        {
+          "label": "Usia",
+          "value": "50+ tahun"
+        },
+        {
+          "label": "Buah",
+          "value": "biru"
+        },
+        {
+          "label": "Tanah",
+          "value": "asam"
+        }
+      ],
+      "habitat": "Hutan rawa dan padang basah di Amerika Utara timur; ditanam di tanah asam di seluruh dunia.",
+      "diet": "Matahari atau naungan ringan dan tanah asam lembap; ia tumbuh di tempat sulit bagi lainnya.",
+      "facts": [
+        "Lapisan berbubuk di kulitnya, disebut 'bloom', memberi blueberry tampilan biru berdebu.",
+        "Daunnya memerah terang di musim gugur, jadi ia seindah lezatnya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

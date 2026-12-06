@@ -1,0 +1,192 @@
+{
+  "code": "000203",
+  "common": "Silver Birch",
+  "scientific": "Betula pendula",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#7FB84A",
+      "bark": "#F2F0EA",
+      "mark": "#2A2624",
+      "twig": "#B0875A"
+    },
+    "background": "#DBCAFD",
+    "background_name": "lavender",
+    "background_oklch": [
+      0.869,
+      0.072,
+      300.2
+    ],
+    "accent": null,
+    "why": "The lavender is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 20.0,
+      "measure": "height 15–25 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Birch family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fagales",
+      "family": "Betulaceae",
+      "genus": "Betula",
+      "species": "B. pendula"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "15–25 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "60–90 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Bark",
+        "value": "white",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "diamond",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Open woods, heaths and mountain slopes across Europe and northern Asia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Full sun and light, poor soil; it is one of the first trees to move onto bare land.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its white bark peels in papery strips, and the dark diamond marks make each trunk look hand-drawn.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It is a pioneer tree: its tiny winged seeds blow far and sprout fast on bare ground.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Betula pendula: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Betula%20pendula",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Betula pendula: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Betula%20pendula&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "silver birch",
+      "betula pendula",
+      "birch",
+      "tree",
+      "white bark",
+      "woodland",
+      "europe",
+      "nature",
+      "forest"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Birk Perak",
+      "kicker": "Pohon · Keluarga birk",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "15–25 m"
+        },
+        {
+          "label": "Usia",
+          "value": "60–90 tahun"
+        },
+        {
+          "label": "Kulit",
+          "value": "putih"
+        },
+        {
+          "label": "Daun",
+          "value": "belah wajik"
+        }
+      ],
+      "habitat": "Hutan terbuka, padang semak, dan lereng gunung di Eropa dan Asia utara.",
+      "diet": "Sinar penuh dan tanah ringan miskin; ia salah satu pohon pertama yang tumbuh di lahan kosong.",
+      "facts": [
+        "Kulit putihnya mengelupas seperti kertas, dan tanda hitamnya membuat tiap batang tampak digambar tangan.",
+        "Ia pohon perintis: biji kecil bersayapnya terbang jauh dan cepat tumbuh di tanah kosong."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

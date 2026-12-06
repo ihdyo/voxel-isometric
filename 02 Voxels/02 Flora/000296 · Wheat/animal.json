@@ -1,0 +1,192 @@
+{
+  "code": "000296",
+  "common": "Wheat",
+  "scientific": "Triticum aestivum",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "grain": "#E8B83A",
+      "leaf": "#9AB84A",
+      "whisker": "#F2D878",
+      "dark": "#B8862A"
+    },
+    "background": "#B5D8FE",
+    "background_name": "cornflower",
+    "background_oklch": [
+      0.87,
+      0.065,
+      250.7
+    ],
+    "accent": null,
+    "why": "The cornflower is the complement of the grain colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.9,
+      "measure": "height 0.6–1.2 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Grass · Grass family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Poales",
+      "family": "Poaceae",
+      "genus": "Triticum",
+      "species": "T. aestivum"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "0.6–1.2 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "1 season",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Grains",
+        "value": "30–50",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Colour",
+        "value": "golden",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Farm fields in temperate regions worldwide; one of the oldest crops, grown for 10,000 years.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun, moderate rain and fertile soil; it turns from green to gold as it ripens.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It's one of the world's most important crops, and bread, pasta and noodles come from its grains.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "The long whiskers on each ear are called awns, and they help the grains spread.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Triticum aestivum: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Triticum%20aestivum",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Triticum aestivum: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Triticum%20aestivum&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "wheat",
+      "triticum aestivum",
+      "triticum",
+      "grain",
+      "cereal",
+      "crop",
+      "golden field",
+      "plant",
+      "farm"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Gandum",
+      "kicker": "Rumput · Keluarga rumput",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "0,6–1,2 m"
+        },
+        {
+          "label": "Usia",
+          "value": "1 musim"
+        },
+        {
+          "label": "Biji",
+          "value": "30–50"
+        },
+        {
+          "label": "Warna",
+          "value": "emas"
+        }
+      ],
+      "habitat": "Ladang di wilayah beriklim sedang di seluruh dunia; tanaman tertua, ditanam 10.000 tahun.",
+      "diet": "Matahari, hujan sedang, dan tanah subur; ia berubah dari hijau jadi emas saat matang.",
+      "facts": [
+        "Ia salah satu tanaman terpenting dunia, dan roti, pasta, serta mi berasal dari bijinya.",
+        "Bulu panjang di tiap bulir disebut arista, dan membantu biji menyebar."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

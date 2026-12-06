@@ -1,0 +1,193 @@
+{
+  "code": "000135",
+  "common": "Chimpanzee",
+  "scientific": "Pan troglodytes",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "fur": "#2E2520",
+      "face": "#C9A07E",
+      "light": "#8A7A6A",
+      "eye": "#1A110C"
+    },
+    "background": "#A8E4C5",
+    "background_name": "rainforest mint",
+    "background_oklch": [
+      0.869,
+      0.075,
+      161.8
+    ],
+    "accent": null,
+    "why": "The mint of the rainforest canopy; it sets off the fur so the model stands out.",
+    "size": {
+      "real_m": 1.4,
+      "measure": "standing height 0.9–1.7 m; knuckle-walking about 1 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Great ape family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Primates",
+      "family": "Hominidae",
+      "genus": "Pan",
+      "species": "P. troglodytes"
+    },
+    "conservation": {
+      "code": "EN",
+      "status": "Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "0.9–1.7 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "26–70 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "30–50 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "DNA",
+        "value": "~98% human",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rainforests, woodlands and savannas of western and central Africa.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Fruit, leaves, seeds, insects, honey and sometimes small monkeys.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Chimps make tools: they strip twigs to 'fish' termites from mounds and crack nuts with stones.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "They laugh when tickled, in a panting, breathy laugh a bit like ours.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Pan troglodytes: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Pan+troglodytes",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Pan troglodytes: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Pan%20troglodytes&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "chimpanzee",
+      "pan troglodytes",
+      "chimp",
+      "great ape",
+      "primate",
+      "africa",
+      "forest",
+      "wildlife",
+      "tool use"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Simpanse",
+      "kicker": "Mamalia · Keluarga kera besar",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "0,9–1,7 m"
+        },
+        {
+          "label": "Berat",
+          "value": "26–70 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "30–50 tahun"
+        },
+        {
+          "label": "DNA",
+          "value": "~98% mirip"
+        }
+      ],
+      "habitat": "Hutan hujan, hutan terbuka, dan sabana di Afrika barat dan tengah.",
+      "diet": "Buah, daun, biji, serangga, madu, dan kadang monyet kecil.",
+      "facts": [
+        "Simpanse membuat alat: mengupas ranting untuk 'memancing' rayap dan memecah kacang dengan batu.",
+        "Mereka tertawa saat digelitik, dengan tawa terengah-engah yang agak mirip kita."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

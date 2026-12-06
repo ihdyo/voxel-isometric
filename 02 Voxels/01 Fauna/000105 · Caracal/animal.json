@@ -1,0 +1,192 @@
+{
+  "code": "000105",
+  "common": "Caracal",
+  "scientific": "Caracal caracal",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#B6764A",
+      "belly": "#F1E0CB",
+      "dark": "#1F1A17",
+      "eye": "#B58B2A"
+    },
+    "background": "#99E2F1",
+    "background_name": "sky blue",
+    "background_oklch": [
+      0.87,
+      0.075,
+      211.9
+    ],
+    "accent": null,
+    "why": "The sky blue is the complement of the coat colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.2,
+      "measure": "head-and-body 0.6–0.9 m plus a 0.2–0.3 m tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Cat family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Carnivora",
+      "family": "Felidae",
+      "genus": "Caracal",
+      "species": "C. caracal"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Body",
+        "value": "0.6–0.9 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "8–19 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Litter",
+        "value": "1–3 kittens",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Jump",
+        "value": "up to 3 m",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Dry savannas, scrub and semi-deserts of Africa, the Middle East and India.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Rodents, hares, birds and small antelope.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Nobody is sure what its black ear tufts are for. Maybe they help it talk to other caracals.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It can leap high enough to snatch a bird out of the air.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Caracal caracal: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Caracal+caracal",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Caracal caracal: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Caracal%20caracal&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "caracal",
+      "caracal caracal",
+      "desert lynx",
+      "wild cat",
+      "ear tufts",
+      "african cat",
+      "savanna",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Karakal",
+      "kicker": "Mamalia · Keluarga kucing",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "0,6–0,9 m"
+        },
+        {
+          "label": "Berat",
+          "value": "8–19 kg"
+        },
+        {
+          "label": "Anak",
+          "value": "1–3 ekor"
+        },
+        {
+          "label": "Lompat",
+          "value": "hingga 3 m"
+        }
+      ],
+      "habitat": "Sabana kering, semak, dan semigurun di Afrika, Timur Tengah, dan India.",
+      "diet": "Tikus, kelinci, burung, dan antelop kecil.",
+      "facts": [
+        "Tak ada yang yakin untuk apa jumbai hitam di telinganya. Mungkin untuk berkomunikasi.",
+        "Ia bisa melompat cukup tinggi untuk menyambar burung di udara."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

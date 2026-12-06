@@ -1,0 +1,192 @@
+{
+  "code": "000286",
+  "common": "Rosemary",
+  "scientific": "Salvia rosmarinus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#4F7A4A",
+      "bloom": "#8AB0E0",
+      "stem": "#8A6A4A",
+      "light": "#8AAA7A"
+    },
+    "background": "#FEC4BE",
+    "background_name": "coral",
+    "background_oklch": [
+      0.871,
+      0.067,
+      25.3
+    ],
+    "accent": null,
+    "why": "The coral is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.5,
+      "measure": "height 1–2 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Shrub · Mint family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Lamiales",
+      "family": "Lamiaceae",
+      "genus": "Salvia",
+      "species": "S. rosmarinus"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "1–2 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "15+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "needle",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Smell",
+        "value": "piney",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Sunny, rocky hillsides of the Mediterranean coast; a common kitchen herb worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Full sun and dry, gritty soil; it hates wet feet and thrives on neglect.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its needle-like leaves are packed with fragrant oil, loved in cooking, from roast potatoes to bread.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its name means 'dew of the sea', because it grows near the coast and smells of the sea breeze.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Salvia rosmarinus: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Salvia%20rosmarinus",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Salvia rosmarinus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Salvia%20rosmarinus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "rosemary",
+      "salvia rosmarinus",
+      "herb",
+      "shrub",
+      "kitchen herb",
+      "plant",
+      "mediterranean",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory; check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Rosemary",
+      "kicker": "Perdu · Keluarga mint",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "1–2 m"
+        },
+        {
+          "label": "Usia",
+          "value": "15+ tahun"
+        },
+        {
+          "label": "Daun",
+          "value": "jarum"
+        },
+        {
+          "label": "Aroma",
+          "value": "pinus"
+        }
+      ],
+      "habitat": "Lereng berbatu yang cerah di pesisir Mediterania; bumbu dapur umum di seluruh dunia.",
+      "diet": "Matahari penuh dan tanah kering berkerikil; ia benci akar basah dan subur tanpa perawatan.",
+      "facts": [
+        "Daunnya yang mirip jarum penuh minyak harum, disukai dalam masakan, dari kentang panggang hingga roti.",
+        "Namanya berarti 'embun laut', karena tumbuh di dekat pantai dan berbau angin laut."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

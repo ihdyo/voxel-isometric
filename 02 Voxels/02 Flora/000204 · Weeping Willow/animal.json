@@ -1,0 +1,192 @@
+{
+  "code": "000204",
+  "common": "Weeping Willow",
+  "scientific": "Salix babylonica",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#8DB84E",
+      "bark": "#6A5440",
+      "twig": "#C9B05A",
+      "shade": "#5E8A3A"
+    },
+    "background": "#FEC4BE",
+    "background_name": "coral",
+    "background_oklch": [
+      0.871,
+      0.067,
+      25.3
+    ],
+    "accent": null,
+    "why": "The coral is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 15.0,
+      "measure": "height 10–20 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Willow family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Salicaceae",
+      "genus": "Salix",
+      "species": "S. babylonica"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "10–20 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~50 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Grows",
+        "value": "fast",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Likes",
+        "value": "water",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Banks of rivers, ponds and lakes; native to China and planted worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Lots of water, sun and wet soil; it grows fast beside rivers.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its long, thin branches droop to the ground like green curtains, and they sway in the lightest breeze.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Willow bark has been used as a pain remedy for thousands of years.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Salix babylonica: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Salix%20babylonica",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Salix babylonica: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Salix%20babylonica&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "weeping willow",
+      "salix babylonica",
+      "willow",
+      "tree",
+      "river",
+      "drooping branches",
+      "nature",
+      "green"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status not recalled with confidence: check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Dedalu Menangis",
+      "kicker": "Pohon · Keluarga dedalu",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "10–20 m"
+        },
+        {
+          "label": "Usia",
+          "value": "~50 tahun"
+        },
+        {
+          "label": "Tumbuh",
+          "value": "cepat"
+        },
+        {
+          "label": "Suka",
+          "value": "air"
+        }
+      ],
+      "habitat": "Tepi sungai, kolam, dan danau; asli Tiongkok dan ditanam di seluruh dunia.",
+      "diet": "Banyak air, sinar matahari, dan tanah basah; ia tumbuh cepat di tepi sungai.",
+      "facts": [
+        "Cabangnya yang panjang dan tipis menjuntai ke tanah seperti tirai hijau, dan bergoyang oleh angin sepoi.",
+        "Kulit dedalu telah dipakai sebagai obat pereda nyeri selama ribuan tahun."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

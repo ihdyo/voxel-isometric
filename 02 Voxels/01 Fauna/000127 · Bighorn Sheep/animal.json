@@ -1,0 +1,192 @@
+{
+  "code": "000127",
+  "common": "Bighorn Sheep",
+  "scientific": "Ovis canadensis",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#9A7B5A",
+      "rump": "#F3EDE0",
+      "horn": "#B09A6C",
+      "dark": "#3A2E24"
+    },
+    "background": "#BCD6FD",
+    "background_name": "mountain periwinkle",
+    "background_oklch": [
+      0.87,
+      0.061,
+      258.4
+    ],
+    "accent": null,
+    "why": "The periwinkle of high mountain air; it sets off the coat so the model stands out.",
+    "size": {
+      "real_m": 1.9,
+      "measure": "head-and-body 1.5–1.9 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Sheep family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Artiodactyla",
+      "family": "Bovidae",
+      "genus": "Ovis",
+      "species": "O. canadensis"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "1.5–1.9 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "55–140 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "9–15 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Climbs",
+        "value": "cliffs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rocky mountains, canyons and desert cliffs of western North America.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Grasses, sedges and shrubs, grazed on mountain meadows.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "A ram's curled horns can weigh as much as all the bones in its body.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Rams crash their horns together in duels you can hear across a whole valley.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Ovis canadensis: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Ovis+canadensis",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Ovis canadensis: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Ovis%20canadensis&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "bighorn sheep",
+      "ovis canadensis",
+      "bighorn",
+      "ram",
+      "curled horns",
+      "rocky mountains",
+      "north america",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Domba Bighorn",
+      "kicker": "Mamalia · Keluarga domba",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "1,5–1,9 m"
+        },
+        {
+          "label": "Berat",
+          "value": "55–140 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "9–15 tahun"
+        },
+        {
+          "label": "Memanjat",
+          "value": "tebing"
+        }
+      ],
+      "habitat": "Pegunungan berbatu, ngarai, dan tebing gurun di Amerika Utara bagian barat.",
+      "diet": "Rumput, rumput teki, dan semak, dirumput di padang gunung.",
+      "facts": [
+        "Tanduk melingkar seekor jantan bisa seberat seluruh tulang di tubuhnya.",
+        "Para jantan membenturkan tanduk dalam duel yang terdengar di seluruh lembah."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

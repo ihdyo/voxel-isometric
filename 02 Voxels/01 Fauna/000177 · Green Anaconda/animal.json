@@ -1,0 +1,193 @@
+{
+  "code": "000177",
+  "common": "Green Anaconda",
+  "scientific": "Eunectes murinus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "skin": "#5C6B3A",
+      "blotch": "#2A2A1F",
+      "belly": "#D9D2A8",
+      "eye": "#C9962A"
+    },
+    "background": "#A4E5CB",
+    "background_name": "swamp mint",
+    "background_oklch": [
+      0.871,
+      0.075,
+      167.9
+    ],
+    "accent": null,
+    "why": "The mint of swamp water; it sets off the skin so the model stands out.",
+    "size": {
+      "real_m": 3.0,
+      "measure": "total length 3–6 m; posed coiled with the head reared, about 3 m on its longest side",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle",
+      "sniff"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Reptile · Snake",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Reptilia",
+      "order": "Squamata",
+      "family": "Boidae",
+      "genus": "Eunectes",
+      "species": "E. murinus"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "3–6 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "30–100 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "10–12 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Birth",
+        "value": "live young",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Slow rivers, swamps and flooded forests of tropical South America.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Fish, capybara, caiman and birds, caught by squeezing, then swallowed whole.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It is the heaviest snake in the world, though the reticulated python grows longer.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its eyes and nostrils sit on top of its head, so it can lurk almost fully underwater.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Eunectes murinus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Eunectes+murinus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Eunectes murinus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Eunectes%20murinus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "green anaconda",
+      "eunectes murinus",
+      "anaconda",
+      "snake",
+      "giant snake",
+      "amazon",
+      "reptile",
+      "rainforest",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Anakonda Hijau",
+      "kicker": "Reptil · Ular",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "3–6 m"
+        },
+        {
+          "label": "Berat",
+          "value": "30–100 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "10–12 tahun"
+        },
+        {
+          "label": "Lahir",
+          "value": "beranak"
+        }
+      ],
+      "habitat": "Sungai tenang, rawa, dan hutan banjir di Amerika Selatan tropis.",
+      "diet": "Ikan, kapibara, kaiman, dan burung, ditangkap dengan melilit lalu ditelan bulat.",
+      "facts": [
+        "Ia ular terberat di dunia, meski piton jala tumbuh lebih panjang.",
+        "Mata dan lubang hidungnya ada di atas kepala, jadi ia bisa mengintai hampir seluruhnya di bawah air."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

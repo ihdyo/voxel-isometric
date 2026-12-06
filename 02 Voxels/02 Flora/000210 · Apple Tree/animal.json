@@ -1,0 +1,192 @@
+{
+  "code": "000210",
+  "common": "Apple Tree",
+  "scientific": "Malus domestica",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#5E9A3A",
+      "apple": "#D8362A",
+      "bark": "#6A5240",
+      "bloom": "#F7D5DC"
+    },
+    "background": "#EBC5F3",
+    "background_name": "orchid",
+    "background_oklch": [
+      0.87,
+      0.074,
+      320.4
+    ],
+    "accent": null,
+    "why": "The orchid is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 5.0,
+      "measure": "height 3–6 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Rose family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Rosaceae",
+      "genus": "Malus",
+      "species": "M. domestica"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "3–6 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "50–100 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "spring",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Fruit",
+        "value": "autumn",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Orchards and gardens in temperate regions worldwide; first grown in Central Asia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun, rain and fertile, well-drained soil; bees carry the pollen between blossoms.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Every apple seed holds a different mix of genes, so a seedling rarely tastes like its parent.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its pink-white spring blossoms need insects like bees to turn into fruit.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Malus domestica: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Malus%20domestica",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Malus domestica: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Malus%20domestica&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "apple tree",
+      "malus domestica",
+      "apple",
+      "orchard",
+      "fruit tree",
+      "tree",
+      "red apple",
+      "garden",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Pohon Apel",
+      "kicker": "Pohon · Keluarga mawar",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "3–6 m"
+        },
+        {
+          "label": "Usia",
+          "value": "50–100 thn"
+        },
+        {
+          "label": "Mekar",
+          "value": "musim semi"
+        },
+        {
+          "label": "Buah",
+          "value": "gugur"
+        }
+      ],
+      "habitat": "Kebun buah dan taman di wilayah beriklim sedang di seluruh dunia; pertama ditanam di Asia Tengah.",
+      "diet": "Matahari, hujan, dan tanah subur berdrainase baik; lebah membawa serbuk sari antarbunga.",
+      "facts": [
+        "Setiap biji apel punya campuran gen berbeda, jadi bibit jarang berasa seperti induknya.",
+        "Bunga musim semi merah muda-putihnya butuh serangga seperti lebah agar menjadi buah."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

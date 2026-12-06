@@ -1,0 +1,192 @@
+{
+  "code": "000183",
+  "common": "American Bullfrog",
+  "scientific": "Lithobates catesbeianus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "skin": "#5F8A3C",
+      "belly": "#E8E4B8",
+      "dark": "#3A5A24",
+      "eye": "#C9A227"
+    },
+    "background": "#FBC1DB",
+    "background_name": "blush",
+    "background_oklch": [
+      0.87,
+      0.074,
+      350.1
+    ],
+    "accent": null,
+    "why": "The blush is the complement of the skin colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.2,
+      "measure": "head-and-body 9–15 cm; legs stretched about 0.4 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "hopper",
+    "actions": [
+      "pose",
+      "idle",
+      "hop"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Amphibian · Frog",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Amphibia",
+      "order": "Anura",
+      "family": "Ranidae",
+      "genus": "Lithobates",
+      "species": "L. catesbeianus"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "9–15 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "to 0.5 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "7–9 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Call",
+        "value": "booming",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Ponds, lakes and marshes across North America; introduced worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Almost anything it can swallow: insects, fish, frogs, snakes and even small birds.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It is the largest frog in North America, and its deep call can carry far across a pond.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It sits half in the water with only its eyes and nostrils showing, ready to ambush prey.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Lithobates catesbeianus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Lithobates+catesbeianus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Lithobates catesbeianus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Lithobates%20catesbeianus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "american bullfrog",
+      "lithobates catesbeianus",
+      "bullfrog",
+      "frog",
+      "amphibian",
+      "pond",
+      "north america",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Katak Lembu Amerika",
+      "kicker": "Amfibi · Katak",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "9–15 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "0,5 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "7–9 tahun"
+        },
+        {
+          "label": "Suara",
+          "value": "keras"
+        }
+      ],
+      "habitat": "Kolam, danau, dan paya di Amerika Utara; didatangkan ke seluruh dunia.",
+      "diet": "Hampir apa saja yang bisa ditelan: serangga, ikan, katak, ular, bahkan burung kecil.",
+      "facts": [
+        "Ia katak terbesar di Amerika Utara, dan suaranya yang dalam terdengar jauh melintasi kolam.",
+        "Ia duduk setengah di dalam air dengan hanya mata dan hidung terlihat, siap menyergap mangsa."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "code": "000224",
+  "common": "Douglas Fir",
+  "scientific": "Pseudotsuga menziesii",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#356A3E",
+      "trunk": "#6A4A3A",
+      "cone": "#9A6A3A",
+      "snow": "#E8F0F0"
+    },
+    "background": "#FEC4BE",
+    "background_name": "coral",
+    "background_oklch": [
+      0.871,
+      0.067,
+      25.3
+    ],
+    "accent": null,
+    "why": "The coral is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 60.0,
+      "measure": "height 50–75 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Pine family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Pinales",
+      "family": "Pinaceae",
+      "genus": "Pseudotsuga",
+      "species": "P. menziesii"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "50–75 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "500+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Cones",
+        "value": "3-pronged",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Wood",
+        "value": "strong",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Forests of western North America, from British Columbia to Mexico.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Rain, sun and deep, well-drained soil; it grows fast in wet, cool forests.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its cones have tiny three-pronged tongues that stick out between the scales, like mouse tails and hind feet.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It's not a true fir, which is why its Latin name means 'false hemlock'.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Pseudotsuga menziesii: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Pseudotsuga%20menziesii",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Pseudotsuga menziesii: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Pseudotsuga%20menziesii&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "douglas fir",
+      "pseudotsuga menziesii",
+      "fir",
+      "conifer",
+      "tree",
+      "forest",
+      "pacific northwest",
+      "nature",
+      "evergreen"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Cemara Douglas",
+      "kicker": "Pohon · Keluarga pinus",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "50–75 m"
+        },
+        {
+          "label": "Usia",
+          "value": "500+ tahun"
+        },
+        {
+          "label": "Kerucut",
+          "value": "bercabang 3"
+        },
+        {
+          "label": "Kayu",
+          "value": "kuat"
+        }
+      ],
+      "habitat": "Hutan Amerika Utara bagian barat, dari British Columbia hingga Meksiko.",
+      "diet": "Hujan, matahari, dan tanah dalam berdrainase baik; ia tumbuh cepat di hutan sejuk dan basah.",
+      "facts": [
+        "Kerucutnya punya lidah kecil bercabang tiga yang menjulur di antara sisik, seperti ekor dan kaki belakang tikus.",
+        "Ia bukan cemara sejati, makanya nama Latinnya berarti 'hemlock palsu'."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "code": "000202",
+  "common": "English Oak",
+  "scientific": "Quercus robur",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#4F8A3A",
+      "bark": "#6B4A30",
+      "acorn": "#B8873A",
+      "light": "#7FB35A"
+    },
+    "background": "#FEC5B1",
+    "background_name": "coral",
+    "background_oklch": [
+      0.869,
+      0.071,
+      40.2
+    ],
+    "accent": null,
+    "why": "The coral is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 25.0,
+      "measure": "height of a mature tree, typically 20–40 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Beech family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fagales",
+      "family": "Fagaceae",
+      "genus": "Quercus",
+      "species": "Q. robur"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "20–40 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "500+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Acorns",
+        "value": "at ~40 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "lobed",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Woodlands, hedgerows and parks across Europe, from Britain to the Urals.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sunshine, rain and deep soil; its roots reach far and wide.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It starts making acorns at about 40 years old, and a single tree can drop thousands in a good year.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "A mature oak can host hundreds of insect species, from caterpillars to beetles.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Quercus robur: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Quercus%20robur",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Quercus robur: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Quercus%20robur&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "english oak",
+      "quercus robur",
+      "oak",
+      "tree",
+      "acorn",
+      "woodland",
+      "europe",
+      "green tree",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Ek Inggris",
+      "kicker": "Pohon · Keluarga beech",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "20–40 m"
+        },
+        {
+          "label": "Usia",
+          "value": "500+ tahun"
+        },
+        {
+          "label": "Biji ek",
+          "value": "usia ~40"
+        },
+        {
+          "label": "Daun",
+          "value": "berlekuk"
+        }
+      ],
+      "habitat": "Hutan, pagar tanaman, dan taman di seluruh Eropa, dari Inggris hingga Pegunungan Ural.",
+      "diet": "Sinar matahari, hujan, dan tanah dalam; akarnya menjangkau jauh dan luas.",
+      "facts": [
+        "Ia mulai berbuah biji ek sekitar umur 40 tahun, dan satu pohon bisa menjatuhkan ribuan di tahun yang baik.",
+        "Satu pohon ek dewasa bisa menjadi rumah bagi ratusan spesies serangga, dari ulat hingga kumbang."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

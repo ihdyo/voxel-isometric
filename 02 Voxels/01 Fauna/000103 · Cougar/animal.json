@@ -1,0 +1,192 @@
+{
+  "code": "000103",
+  "common": "Cougar",
+  "scientific": "Puma concolor",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#C9A27A",
+      "belly": "#F2E6D3",
+      "dark": "#3B2F2A",
+      "eye": "#7A8F3B"
+    },
+    "background": "#A2DEFD",
+    "background_name": "cornflower",
+    "background_oklch": [
+      0.87,
+      0.075,
+      231.2
+    ],
+    "accent": null,
+    "why": "The cornflower is the complement of the coat colour, so the model pops against it.",
+    "size": {
+      "real_m": 2.4,
+      "measure": "head-and-body 1.0–1.8 m plus a 0.6–0.9 m tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Cat family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Carnivora",
+      "family": "Felidae",
+      "genus": "Puma",
+      "species": "P. concolor"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Body",
+        "value": "1–1.8 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "29–100 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "8–13 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Top speed",
+        "value": "64 km/h",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Mountains, forests, deserts and swamps from Canada to the southern Andes.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Meat: mostly deer, plus elk, rabbits and rodents.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It has dozens of names: mountain lion, puma, panther and catamount, to name a few.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Cougars can't roar. They purr, chirp and let out eerie screams instead.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Puma concolor: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Puma+concolor",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Puma concolor: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Puma%20concolor&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "cougar",
+      "puma concolor",
+      "mountain lion",
+      "puma",
+      "big cat",
+      "predator",
+      "americas",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Puma",
+      "kicker": "Mamalia · Keluarga kucing",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "1–1,8 m"
+        },
+        {
+          "label": "Berat",
+          "value": "29–100 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "8–13 tahun"
+        },
+        {
+          "label": "Kecepatan",
+          "value": "64 km/jam"
+        }
+      ],
+      "habitat": "Pegunungan, hutan, gurun, dan rawa dari Kanada hingga Andes selatan.",
+      "diet": "Daging: terutama rusa, juga elk, kelinci, dan tikus.",
+      "facts": [
+        "Ia punya puluhan nama: singa gunung, puma, panter, dan catamount, untuk menyebut beberapa.",
+        "Puma tidak bisa mengaum. Ia mendengkur, berkicau, dan menjerit seram."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

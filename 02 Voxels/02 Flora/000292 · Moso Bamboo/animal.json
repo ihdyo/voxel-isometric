@@ -1,0 +1,193 @@
+{
+  "code": "000292",
+  "common": "Moso Bamboo",
+  "scientific": "Phyllostachys edulis",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "stalk": "#5AAA4A",
+      "leaf": "#6AB04A",
+      "node": "#C9B060",
+      "dark": "#2E6A3A"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the stalk colour, so the model pops against it.",
+    "size": {
+      "real_m": 14.0,
+      "measure": "height 10–20 m; posed shorter, as a stand about 14 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Grass · Grass family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Poales",
+      "family": "Poaceae",
+      "genus": "Phyllostachys",
+      "species": "P. edulis"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "10–20 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Growth",
+        "value": "1 m a day",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Stalk",
+        "value": "hollow",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "rarely",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Forests and hillsides of China and Taiwan; planted across Asia and worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Warm rain, sun and rich soil; it spreads by underground stems called rhizomes.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It's a grass that can grow up to a metre a day, one of the fastest-growing plants on Earth.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its hollow, jointed stalks are strong enough to build scaffolding and bridges.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Phyllostachys edulis: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Phyllostachys%20edulis",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Phyllostachys edulis: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Phyllostachys%20edulis&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "moso bamboo",
+      "phyllostachys edulis",
+      "bamboo",
+      "phyllostachys",
+      "grass",
+      "forest",
+      "plant",
+      "asia",
+      "green"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status not recalled with confidence: check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Bambu Moso",
+      "kicker": "Rumput · Keluarga rumput",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "10–20 m"
+        },
+        {
+          "label": "Tumbuh",
+          "value": "1 m/hari"
+        },
+        {
+          "label": "Batang",
+          "value": "berongga"
+        },
+        {
+          "label": "Mekar",
+          "value": "jarang"
+        }
+      ],
+      "habitat": "Hutan dan lereng di Tiongkok dan Taiwan; ditanam di seluruh Asia dan dunia.",
+      "diet": "Hujan hangat, matahari, dan tanah kaya; ia menyebar lewat batang bawah tanah, rimpang.",
+      "facts": [
+        "Ia rumput yang bisa tumbuh hingga semeter sehari, salah satu tanaman tercepat di Bumi.",
+        "Batangnya yang berongga dan bersendi cukup kuat untuk membangun perancah dan jembatan."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

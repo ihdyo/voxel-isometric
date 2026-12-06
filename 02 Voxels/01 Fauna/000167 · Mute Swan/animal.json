@@ -1,0 +1,194 @@
+{
+  "code": "000167",
+  "common": "Mute Swan",
+  "scientific": "Cygnus olor",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "feather": "#F7F5F0",
+      "bill": "#F08A3A",
+      "knob": "#1F1B1A",
+      "foot": "#4A4A50"
+    },
+    "background": "#98E3EE",
+    "background_name": "river sky blue",
+    "background_oklch": [
+      0.871,
+      0.076,
+      207.5
+    ],
+    "accent": null,
+    "why": "The sky blue of river water; it sets off the feather so the model stands out.",
+    "size": {
+      "real_m": 1.5,
+      "measure": "length 1.2–1.6 m; wingspan 2–2.4 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "waddle",
+      "flap"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Bird · Duck family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Aves",
+      "order": "Anseriformes",
+      "family": "Anatidae",
+      "genus": "Cygnus",
+      "species": "C. olor"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "1.2–1.6 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Wingspan",
+        "value": "2–2.4 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "8–13 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~20 yrs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Lakes, slow rivers and ponds across Europe and Asia; introduced elsewhere.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Water plants, grasses and algae, reached with its long neck.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It is one of the heaviest flying birds, and its wings hum as it flies.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "A baby swan is called a cygnet and often hitches a ride on a parent's back.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Cygnus olor: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Cygnus+olor",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Cygnus olor: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Cygnus%20olor&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "mute swan",
+      "cygnus olor",
+      "swan",
+      "white swan",
+      "waterbird",
+      "lake",
+      "europe",
+      "bird",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Angsa Bisu",
+      "kicker": "Burung · Keluarga bebek",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "1,2–1,6 m"
+        },
+        {
+          "label": "Rentang",
+          "value": "2–2,4 m"
+        },
+        {
+          "label": "Berat",
+          "value": "8–13 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "~20 tahun"
+        }
+      ],
+      "habitat": "Danau, sungai tenang, dan kolam di Eropa dan Asia; didatangkan ke tempat lain.",
+      "diet": "Tanaman air, rumput, dan alga, dijangkau dengan lehernya yang panjang.",
+      "facts": [
+        "Ia salah satu burung terbang terberat, dan sayapnya berdengung saat ia terbang.",
+        "Anak angsa disebut cygnet dan sering menumpang di punggung induknya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

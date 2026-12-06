@@ -1,0 +1,192 @@
+{
+  "code": "000259",
+  "common": "Round-leaved Sundew",
+  "scientific": "Drosera rotundifolia",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#9AB84A",
+      "hair": "#D8362A",
+      "drop": "#F5F0E0",
+      "bloom": "#F7F4EC"
+    },
+    "background": "#DBCAFD",
+    "background_name": "lavender",
+    "background_oklch": [
+      0.869,
+      0.072,
+      300.2
+    ],
+    "accent": null,
+    "why": "The lavender is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.1,
+      "measure": "height 5–25 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Plant · Carnivorous",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Caryophyllales",
+      "family": "Droseraceae",
+      "genus": "Drosera",
+      "species": "D. rotundifolia"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "5–25 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "5+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "sticky",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Eats",
+        "value": "insects",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Peat bogs and wet heaths across the cooler parts of Europe, Asia and North America.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun, wet acid soil and insects; its sticky glue holds prey while the leaf curls over.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Each leaf is covered in red hairs tipped with sparkly, sticky drops that trap tiny insects.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Once a bug lands, the hairs slowly curl in, and the leaf digests it over several days.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Drosera rotundifolia: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Drosera%20rotundifolia",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Drosera rotundifolia: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Drosera%20rotundifolia&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "round-leaved sundew",
+      "drosera rotundifolia",
+      "sundew",
+      "drosera",
+      "carnivorous plant",
+      "bog",
+      "plant",
+      "sticky",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Sundew Daun Bulat",
+      "kicker": "Tanaman · Karnivora",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "5–25 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "5+ tahun"
+        },
+        {
+          "label": "Daun",
+          "value": "lengket"
+        },
+        {
+          "label": "Makan",
+          "value": "serangga"
+        }
+      ],
+      "habitat": "Rawa gambut dan padang semak basah di wilayah Eropa, Asia, dan Amerika Utara yang lebih dingin.",
+      "diet": "Matahari, tanah asam basah, dan serangga; getah lengketnya menahan mangsa saat daun menggulung.",
+      "facts": [
+        "Setiap daun diselimuti rambut merah berujung tetesan lengket berkilau yang menjerat serangga kecil.",
+        "Begitu serangga hinggap, rambut menekuk perlahan, dan daun mencernanya selama beberapa hari."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

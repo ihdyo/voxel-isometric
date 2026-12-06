@@ -1,0 +1,192 @@
+{
+  "code": "000279",
+  "common": "Bird of Paradise",
+  "scientific": "Strelitzia reginae",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#4DA05A",
+      "bloom": "#F28A1A",
+      "blue": "#3A5AD6",
+      "bract": "#8A9A4A"
+    },
+    "background": "#DBCAFD",
+    "background_name": "lavender",
+    "background_oklch": [
+      0.869,
+      0.072,
+      300.2
+    ],
+    "accent": null,
+    "why": "The lavender is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.5,
+      "measure": "height 1–2 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Flower · Strelitzia family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Zingiberales",
+      "family": "Strelitziaceae",
+      "genus": "Strelitzia",
+      "species": "S. reginae"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "1–2 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "25+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "winter",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Home",
+        "value": "S. Africa",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Coastal scrub and riverbanks of South Africa; planted in warm gardens worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Full sun and well-drained soil; birds help to pollinate it.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its flower looks like a colourful bird's head, with an orange crest and a blue 'tongue'.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "When a sunbird lands on the blue petals, they open and dust its feet with pollen.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Strelitzia reginae: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Strelitzia%20reginae",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Strelitzia reginae: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Strelitzia%20reginae&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "bird of paradise",
+      "strelitzia reginae",
+      "strelitzia",
+      "orange flower",
+      "tropical flower",
+      "south africa",
+      "plant",
+      "bright"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory; check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Bunga Burung Surga",
+      "kicker": "Bunga · Keluarga strelitzia",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "1–2 m"
+        },
+        {
+          "label": "Usia",
+          "value": "25+ tahun"
+        },
+        {
+          "label": "Mekar",
+          "value": "dingin"
+        },
+        {
+          "label": "Asal",
+          "value": "Afrika"
+        }
+      ],
+      "habitat": "Semak pesisir dan tepi sungai di Afrika Selatan; ditanam di taman hangat di seluruh dunia.",
+      "diet": "Matahari penuh dan tanah berdrainase baik; burung membantu menyerbukinya.",
+      "facts": [
+        "Bunganya mirip kepala burung berwarna-warni, dengan jambul oranye dan 'lidah' biru.",
+        "Saat burung madu hinggap di kelopak biru, kelopak itu membuka dan menaburi kakinya dengan serbuk sari."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

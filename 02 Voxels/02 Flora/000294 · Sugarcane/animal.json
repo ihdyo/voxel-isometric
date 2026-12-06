@@ -1,0 +1,192 @@
+{
+  "code": "000294",
+  "common": "Sugarcane",
+  "scientific": "Saccharum officinarum",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "stalk": "#7AAA3A",
+      "leaf": "#4F9A3A",
+      "node": "#A84A6A",
+      "plume": "#F2EFE0"
+    },
+    "background": "#DBCAFD",
+    "background_name": "lavender",
+    "background_oklch": [
+      0.869,
+      0.072,
+      300.2
+    ],
+    "accent": null,
+    "why": "The lavender is the complement of the stalk colour, so the model pops against it.",
+    "size": {
+      "real_m": 4.0,
+      "measure": "height 2–6 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Grass · Grass family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Poales",
+      "family": "Poaceae",
+      "genus": "Saccharum",
+      "species": "S. officinarum"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "2–6 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "10+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Stalk",
+        "value": "juicy",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Sugar",
+        "value": "13%",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Warm, wet tropical lowlands; first grown in New Guinea, now farmed worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Hot sun, plenty of rain and rich soil; it grows tall and stores sugar in its stalk.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its tall, jointed stalks are full of sweet juice, and more than half of the world's sugar comes from it.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "After cutting, it grows back from the roots, giving several harvests from one planting.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Saccharum officinarum: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Saccharum%20officinarum",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Saccharum officinarum: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Saccharum%20officinarum&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "sugarcane",
+      "saccharum officinarum",
+      "sugar cane",
+      "saccharum",
+      "crop",
+      "grass",
+      "tropical",
+      "plant",
+      "farm"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Tebu",
+      "kicker": "Rumput · Keluarga rumput",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "2–6 m"
+        },
+        {
+          "label": "Usia",
+          "value": "10+ tahun"
+        },
+        {
+          "label": "Batang",
+          "value": "berair"
+        },
+        {
+          "label": "Gula",
+          "value": "13%"
+        }
+      ],
+      "habitat": "Dataran rendah tropis hangat dan basah; pertama ditanam di Papua Nugini, kini di seluruh dunia.",
+      "diet": "Matahari terik, banyak hujan, dan tanah kaya; ia tumbuh tinggi dan menyimpan gula di batang.",
+      "facts": [
+        "Batangnya yang tinggi dan bersendi penuh air manis, dan lebih dari separuh gula dunia berasal darinya.",
+        "Setelah ditebang, ia tumbuh lagi dari akar, memberi beberapa panen dari satu tanam."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "code": "000121",
+  "common": "Blue Wildebeest",
+  "scientific": "Connochaetes taurinus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#6E7378",
+      "mane": "#2A2A2C",
+      "stripe": "#4F5459",
+      "horn": "#C9C2B0"
+    },
+    "background": "#EBD19C",
+    "background_name": "savanna honey gold",
+    "background_oklch": [
+      0.87,
+      0.075,
+      84.7
+    ],
+    "accent": null,
+    "why": "The honey gold of dry savanna grass; it sets off the coat so the model stands out.",
+    "size": {
+      "real_m": 2.5,
+      "measure": "head-and-body 1.7–2.4 m plus a 0.4–0.55 m tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Antelope family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Artiodactyla",
+      "family": "Bovidae",
+      "genus": "Connochaetes",
+      "species": "C. taurinus"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "1.7–2.4 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "140–290 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "15–20 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Top speed",
+        "value": "80 km/h",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Open plains and woodland edges of eastern and southern Africa.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Short grasses, grazed on the move.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Each year more than a million wildebeest trek in a great loop through the Serengeti and Masai Mara.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "A calf can stand and run within minutes of birth, a head start against lions.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Connochaetes taurinus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Connochaetes+taurinus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Connochaetes taurinus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Connochaetes%20taurinus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "blue wildebeest",
+      "connochaetes taurinus",
+      "gnu",
+      "antelope",
+      "migration",
+      "serengeti",
+      "africa",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Wildebeest Biru",
+      "kicker": "Mamalia · Keluarga antelop",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "1,7–2,4 m"
+        },
+        {
+          "label": "Berat",
+          "value": "140–290 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "15–20 tahun"
+        },
+        {
+          "label": "Kecepatan",
+          "value": "80 km/jam"
+        }
+      ],
+      "habitat": "Dataran terbuka dan tepi hutan di Afrika timur dan selatan.",
+      "diet": "Rumput pendek, dirumput sambil bergerak.",
+      "facts": [
+        "Tiap tahun lebih dari sejuta wildebeest bermigrasi dalam lingkaran besar di Serengeti dan Masai Mara.",
+        "Anaknya bisa berdiri dan berlari dalam hitungan menit setelah lahir, bekal melawan singa."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

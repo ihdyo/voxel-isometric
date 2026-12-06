@@ -1,0 +1,192 @@
+{
+  "code": "000151",
+  "common": "Dugong",
+  "scientific": "Dugong dugon",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "skin": "#8A8F99",
+      "belly": "#C9CDD3",
+      "dark": "#4A4E57",
+      "eye": "#14151A"
+    },
+    "background": "#A2E5CD",
+    "background_name": "tropical mint",
+    "background_oklch": [
+      0.87,
+      0.075,
+      170.2
+    ],
+    "accent": null,
+    "why": "The mint of tropical shallows; it sets off the skin so the model stands out.",
+    "size": {
+      "real_m": 3.0,
+      "measure": "body length 2.4–3 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "swimmer",
+    "actions": [
+      "pose",
+      "idle",
+      "swim"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Sea cow",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Sirenia",
+      "family": "Dugongidae",
+      "genus": "Dugong",
+      "species": "D. dugon"
+    },
+    "conservation": {
+      "code": "VU",
+      "status": "Vulnerable",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "2.4–3 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "230–500 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~70 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Eats",
+        "value": "seagrass",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Warm shallow coastal waters of the Indian and western Pacific oceans.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Seagrass, up to about 30 kg a day, grazed from the sea floor.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It is the only strictly marine plant-eating mammal, and sailors' mermaid tales may have started with it.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It has a downturned snout and a whale-like fluked tail, unlike a manatee's round paddle.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Dugong dugon: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Dugong+dugon",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Dugong dugon: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Dugong%20dugon&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "dugong",
+      "dugong dugon",
+      "sea cow",
+      "seagrass",
+      "marine mammal",
+      "indian ocean",
+      "coral coast",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Dugong",
+      "kicker": "Mamalia · Sapi laut",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "2,4–3 m"
+        },
+        {
+          "label": "Berat",
+          "value": "230–500 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "~70 tahun"
+        },
+        {
+          "label": "Makan",
+          "value": "lamun"
+        }
+      ],
+      "habitat": "Perairan pantai dangkal yang hangat di Samudra Hindia dan Pasifik barat.",
+      "diet": "Lamun, hingga sekitar 30 kg sehari, dirumput dari dasar laut.",
+      "facts": [
+        "Ia satu-satunya mamalia laut sejati pemakan tumbuhan, dan kisah putri duyung pelaut mungkin berawal darinya.",
+        "Moncongnya menghadap ke bawah dan ekornya bersirip seperti paus, tak seperti dayung bulat manatee."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

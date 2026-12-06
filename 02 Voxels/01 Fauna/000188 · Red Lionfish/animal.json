@@ -1,0 +1,195 @@
+{
+  "code": "000188",
+  "common": "Red Lionfish",
+  "scientific": "Pterois volitans",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#B5482F",
+      "stripe": "#F2E3CE",
+      "fin": "#8A3A2A",
+      "eye": "#1A1A1E"
+    },
+    "background": "#98E4E4",
+    "background_name": "reef aqua",
+    "background_oklch": [
+      0.87,
+      0.075,
+      195.9
+    ],
+    "accent": null,
+    "why": "The aqua of shallow reef water; it sets off the body so the model stands out.",
+    "size": {
+      "real_m": 0.35,
+      "measure": "length 30–38 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "swimmer",
+    "actions": [
+      "pose",
+      "idle",
+      "swim"
+    ],
+    "options": {
+      "tail_side": 1
+    },
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Fish · Scorpionfish",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Actinopterygii",
+      "order": "Scorpaeniformes",
+      "family": "Scorpaenidae",
+      "genus": "Pterois",
+      "species": "P. volitans"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "30–38 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "up to 1 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "10–15 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Venom",
+        "value": "in spines",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Coral reefs and rocky shores of the Indo-Pacific; invasive in the Caribbean and Atlantic.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Small fish and shrimp, herded into a corner with its fanned fins, then swallowed whole.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its fan-like fins carry venomous spines for defence, so most predators leave it alone.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Outside its home range it is an invasive pest that eats native reef fish faster than they can breed.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Pterois volitans: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Pterois+volitans",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Pterois volitans: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Pterois%20volitans&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "red lionfish",
+      "pterois volitans",
+      "lionfish",
+      "venomous fish",
+      "reef",
+      "fish",
+      "invasive species",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Ikan Singa Merah",
+      "kicker": "Ikan · Ikan kalajengking",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "30–38 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "maks 1 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "10–15 tahun"
+        },
+        {
+          "label": "Racun",
+          "value": "di duri"
+        }
+      ],
+      "habitat": "Terumbu karang dan pantai berbatu di Indo-Pasifik; invasif di Karibia dan Atlantik.",
+      "diet": "Ikan kecil dan udang, digiring ke sudut dengan siripnya yang mengembang, lalu ditelan bulat.",
+      "facts": [
+        "Siripnya yang mengembang punya duri berbisa untuk bertahan, jadi kebanyakan pemangsa menjauh.",
+        "Di luar wilayah asalnya ia hama invasif yang memakan ikan karang lokal lebih cepat daripada mereka berkembang biak."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

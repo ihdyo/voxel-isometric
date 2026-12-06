@@ -1,0 +1,193 @@
+{
+  "code": "000266",
+  "common": "Sacred Lotus",
+  "scientific": "Nelumbo nucifera",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#5AAA6A",
+      "bloom": "#F2A0C0",
+      "centre": "#F2C82A",
+      "stem": "#8AB06A"
+    },
+    "background": "#DBCAFD",
+    "background_name": "lavender",
+    "background_oklch": [
+      0.869,
+      0.072,
+      300.2
+    ],
+    "accent": null,
+    "why": "The lavender is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.2,
+      "measure": "height 1–1.5 m above the water",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Aquatic · Lotus family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Proteales",
+      "family": "Nelumbonaceae",
+      "genus": "Nelumbo",
+      "species": "N. nucifera"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "1–1.5 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "perennial",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Seeds",
+        "value": "1000+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "float",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Ponds, lakes and slow rivers of Asia and northern Australia; grown in garden ponds worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Full sun, still shallow water and mud; its roots, called rhizomes, grow in the mud.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its leaves are so water-repellent that drops roll off like beads, a trick called the lotus effect.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "In India and Asia, the lotus is a symbol of purity: it blooms clean from muddy water.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Nelumbo nucifera: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Nelumbo%20nucifera",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Nelumbo nucifera: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Nelumbo%20nucifera&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "sacred lotus",
+      "nelumbo nucifera",
+      "lotus",
+      "nelumbo",
+      "water plant",
+      "pink flower",
+      "pond",
+      "plant",
+      "asia"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory; check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Teratai Suci",
+      "kicker": "Tanaman air · Keluarga teratai",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "1–1,5 m"
+        },
+        {
+          "label": "Usia",
+          "value": "menahun"
+        },
+        {
+          "label": "Biji",
+          "value": "1000+ thn"
+        },
+        {
+          "label": "Daun",
+          "value": "mengapung"
+        }
+      ],
+      "habitat": "Kolam, danau, dan sungai tenang di Asia dan Australia utara; ditanam di kolam taman dunia.",
+      "diet": "Matahari penuh, air dangkal tenang, dan lumpur; akarnya, rimpang, tumbuh di lumpur.",
+      "facts": [
+        "Daunnya begitu antiair hingga tetesan menggelinding seperti manik-manik, trik yang disebut efek teratai.",
+        "Di India dan Asia, teratai simbol kesucian: ia mekar bersih dari air berlumpur."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "code": "000156",
+  "common": "Harpy Eagle",
+  "scientific": "Harpia harpyja",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "back": "#4A4F57",
+      "belly": "#F4F1EA",
+      "crest": "#8A8F98",
+      "band": "#1F2226"
+    },
+    "background": "#A8E4C5",
+    "background_name": "rainforest mint",
+    "background_oklch": [
+      0.869,
+      0.075,
+      161.8
+    ],
+    "accent": null,
+    "why": "The mint of the rainforest canopy; it sets off the back so the model stands out.",
+    "size": {
+      "real_m": 1.0,
+      "measure": "standing height about 1 m; wingspan 1.8–2.2 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "flap"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Bird · Eagle family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Aves",
+      "order": "Accipitriformes",
+      "family": "Accipitridae",
+      "genus": "Harpia",
+      "species": "H. harpyja"
+    },
+    "conservation": {
+      "code": "VU",
+      "status": "Vulnerable",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "~1 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Wingspan",
+        "value": "1.8–2.2 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "4–9 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Talons",
+        "value": "~13 cm",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Lowland rainforests from southern Mexico to northern Argentina.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sloths and monkeys, plucked from the treetops.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its talons are as long as a grizzly bear's claws, and it can snatch a sloth right off a branch.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its short, broad wings let it twist and dodge through dense rainforest branches at speed.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Harpia harpyja: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Harpia+harpyja",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Harpia harpyja: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Harpia%20harpyja&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "harpy eagle",
+      "harpia harpyja",
+      "eagle",
+      "harpy",
+      "raptor",
+      "rainforest",
+      "bird of prey",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Elang Harpi",
+      "kicker": "Burung · Keluarga elang",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "~1 m"
+        },
+        {
+          "label": "Rentang",
+          "value": "1,8–2,2 m"
+        },
+        {
+          "label": "Berat",
+          "value": "4–9 kg"
+        },
+        {
+          "label": "Cakar",
+          "value": "~13 cm"
+        }
+      ],
+      "habitat": "Hutan hujan dataran rendah dari Meksiko selatan hingga Argentina utara.",
+      "diet": "Kungkang dan monyet, disambar dari puncak pohon.",
+      "facts": [
+        "Cakarnya sepanjang cakar beruang grizzly, dan ia bisa menyambar kungkang langsung dari dahan.",
+        "Sayapnya yang pendek dan lebar membuatnya lincah menyelinap di antara dahan rimba dengan cepat."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

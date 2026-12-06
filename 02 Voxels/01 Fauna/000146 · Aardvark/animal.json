@@ -1,0 +1,192 @@
+{
+  "code": "000146",
+  "common": "Aardvark",
+  "scientific": "Orycteropus afer",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "hide": "#B59A82",
+      "belly": "#8A7058",
+      "snout": "#D9B8A8",
+      "eye": "#2A1A12"
+    },
+    "background": "#EBD19C",
+    "background_name": "savanna honey gold",
+    "background_oklch": [
+      0.87,
+      0.075,
+      84.7
+    ],
+    "accent": null,
+    "why": "The honey gold of dry savanna grass; it sets off the hide so the model stands out.",
+    "size": {
+      "real_m": 1.8,
+      "measure": "head-and-body 1–1.3 m plus a 0.5–0.6 m tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "sniff"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Anteater-like",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Tubulidentata",
+      "family": "Orycteropodidae",
+      "genus": "Orycteropus",
+      "species": "O. afer"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "1–1.3 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "40–65 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Tongue",
+        "value": "up to 30 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Hunts",
+        "value": "at night",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Savannas, grasslands and woodland across sub-Saharan Africa.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Ants and termites, up to 50,000 in a night, licked up by a sticky tongue.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "'Aardvark' means 'earth pig' in Afrikaans, but it's not a pig: it's the last of its own order.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It can dig a burrow in minutes, and many other animals move in afterwards.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Orycteropus afer: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Orycteropus+afer",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Orycteropus afer: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Orycteropus%20afer&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "aardvark",
+      "orycteropus afer",
+      "earth pig",
+      "termites",
+      "burrow",
+      "africa",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Aardvark",
+      "kicker": "Mamalia · Mirip pemakan semut",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "1–1,3 m"
+        },
+        {
+          "label": "Berat",
+          "value": "40–65 kg"
+        },
+        {
+          "label": "Lidah maks",
+          "value": "30 cm"
+        },
+        {
+          "label": "Berburu",
+          "value": "malam hari"
+        }
+      ],
+      "habitat": "Sabana, padang rumput, dan hutan terbuka di seluruh Afrika sub-Sahara.",
+      "diet": "Semut dan rayap, hingga 50.000 per malam, dijilat dengan lidah lengket.",
+      "facts": [
+        "'Aardvark' berarti 'babi tanah' dalam bahasa Afrikaans, tetapi ia bukan babi: ia yang terakhir dari ordonya.",
+        "Ia bisa menggali liang dalam hitungan menit, dan banyak hewan lain pindah ke sana kemudian."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

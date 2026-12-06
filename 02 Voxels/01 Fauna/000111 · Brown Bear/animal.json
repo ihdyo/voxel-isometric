@@ -1,0 +1,193 @@
+{
+  "code": "000111",
+  "common": "Brown Bear",
+  "scientific": "Ursus arctos",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "fur": "#7A5230",
+      "hump": "#5B3A22",
+      "light": "#C9A877",
+      "eye": "#1F1712"
+    },
+    "background": "#B6E2B6",
+    "background_name": "forest leaf green",
+    "background_oklch": [
+      0.87,
+      0.076,
+      144.9
+    ],
+    "accent": null,
+    "why": "The leaf green of forest leaves; it sets off the fur so the model stands out.",
+    "size": {
+      "real_m": 2.5,
+      "measure": "body length 1.4–2.8 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "sniff"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Bear family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Carnivora",
+      "family": "Ursidae",
+      "genus": "Ursus",
+      "species": "U. arctos"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "1.4–2.8 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "80–600 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "20–30 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Top speed",
+        "value": "55 km/h",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Forests, mountains and tundra across North America, Europe and Asia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Almost everything: salmon, berries, roots, insects and carrion.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Before winter it can eat about 20,000 calories a day to fatten up for its long sleep.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its nose beats a dog's: it can smell food from more than a kilometre away.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Ursus arctos: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Ursus+arctos",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Ursus arctos: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Ursus%20arctos&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "brown bear",
+      "ursus arctos",
+      "grizzly",
+      "bear",
+      "big bear",
+      "forest",
+      "wilderness",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Beruang Cokelat",
+      "kicker": "Mamalia · Keluarga beruang",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "1,4–2,8 m"
+        },
+        {
+          "label": "Berat",
+          "value": "80–600 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "20–30 tahun"
+        },
+        {
+          "label": "Kecepatan",
+          "value": "55 km/jam"
+        }
+      ],
+      "habitat": "Hutan, pegunungan, dan tundra di Amerika Utara, Eropa, dan Asia.",
+      "diet": "Hampir segalanya: salmon, beri, akar, serangga, dan bangkai.",
+      "facts": [
+        "Sebelum musim dingin ia bisa makan sekitar 20.000 kalori sehari untuk menggemukkan diri.",
+        "Hidungnya melebihi anjing: ia bisa mengendus makanan dari jarak lebih dari satu kilometer."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

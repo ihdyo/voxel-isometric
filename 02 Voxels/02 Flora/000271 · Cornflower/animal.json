@@ -1,0 +1,193 @@
+{
+  "code": "000271",
+  "common": "Cornflower",
+  "scientific": "Centaurea cyanus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "bloom": "#3A6AD8",
+      "stem": "#7AA068",
+      "centre": "#8A3AB0",
+      "bud": "#9AB080"
+    },
+    "background": "#F7CBA1",
+    "background_name": "apricot",
+    "background_oklch": [
+      0.87,
+      0.074,
+      65.3
+    ],
+    "accent": null,
+    "why": "The apricot is the complement of the bloom colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.6,
+      "measure": "height 30–90 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Flower · Daisy family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Asterales",
+      "family": "Asteraceae",
+      "genus": "Centaurea",
+      "species": "C. cyanus"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "30–90 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "1 season",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Colour",
+        "value": "true blue",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Eaten",
+        "value": "petals",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Cornfields, meadows and roadsides across Europe; now rare in many farmed areas.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Full sun and poor to average soil; it grows well among cereal crops.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its true-blue petals are one of the few really blue flowers, and are used in tea and salads.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It's the national flower of Estonia and Germany, and the name 'cornflower' comes from growing in cornfields.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Centaurea cyanus: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Centaurea%20cyanus",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Centaurea cyanus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Centaurea%20cyanus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "cornflower",
+      "centaurea cyanus",
+      "centaurea",
+      "blue flower",
+      "wildflower",
+      "field flower",
+      "meadow",
+      "plant",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory (rare in parts of its range): check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Bunga Jagung Biru",
+      "kicker": "Bunga · Keluarga aster",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "30–90 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "1 musim"
+        },
+        {
+          "label": "Warna",
+          "value": "biru murni"
+        },
+        {
+          "label": "Dimakan",
+          "value": "kelopak"
+        }
+      ],
+      "habitat": "Ladang jagung, padang rumput, dan tepi jalan di Eropa; kini langka di banyak lahan pertanian.",
+      "diet": "Matahari penuh dan tanah miskin hingga sedang; ia tumbuh baik di antara tanaman serealia.",
+      "facts": [
+        "Kelopak birunya salah satu bunga yang benar-benar biru, dan dipakai dalam teh dan salad.",
+        "Ia bunga nasional Estonia dan Jerman, dan namanya berasal dari tumbuh di ladang jagung."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

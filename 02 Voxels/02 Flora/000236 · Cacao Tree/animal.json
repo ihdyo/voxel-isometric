@@ -1,0 +1,193 @@
+{
+  "code": "000236",
+  "common": "Cacao Tree",
+  "scientific": "Theobroma cacao",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#3E8A3E",
+      "trunk": "#6A4A3A",
+      "pod": "#E8A02A",
+      "red": "#C9402A"
+    },
+    "background": "#F1C3EC",
+    "background_name": "orchid",
+    "background_oklch": [
+      0.87,
+      0.075,
+      329.8
+    ],
+    "accent": null,
+    "why": "The orchid is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 6.0,
+      "measure": "height 4–8 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Mallow family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Malvaceae",
+      "genus": "Theobroma",
+      "species": "T. cacao"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "4–8 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~25 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Pods",
+        "value": "on trunk",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Seeds",
+        "value": "30–50 a pod",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Warm, humid understory of the Amazon and tropical forests; farmed in tropical belts.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Shade, heat and humid, rich soil; it prefers life under bigger trees.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its big, colourful pods grow straight out of the trunk and branches, a habit called cauliflory.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Chocolate is made from the seeds inside the pods, once they're fermented, dried and roasted.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Theobroma cacao: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Theobroma%20cacao",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Theobroma cacao: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Theobroma%20cacao&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "cacao tree",
+      "theobroma cacao",
+      "cacao",
+      "cocoa",
+      "chocolate",
+      "pods",
+      "tree",
+      "tropical",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status not recalled with confidence: check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Pohon Kakao",
+      "kicker": "Pohon · Keluarga kapas",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "4–8 m"
+        },
+        {
+          "label": "Usia",
+          "value": "~25 tahun"
+        },
+        {
+          "label": "Buah",
+          "value": "di batang"
+        },
+        {
+          "label": "Biji",
+          "value": "30–50/buah"
+        }
+      ],
+      "habitat": "Lapisan bawah hutan tropis lembap di Amazon; ditanam di sabuk tropis.",
+      "diet": "Naungan, panas, dan tanah subur lembap; ia lebih suka hidup di bawah pohon yang lebih besar.",
+      "facts": [
+        "Buahnya yang besar dan berwarna-warni tumbuh langsung dari batang dan cabang, disebut cauliflory.",
+        "Cokelat dibuat dari biji di dalam buahnya, setelah difermentasi, dikeringkan, dan disangrai."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

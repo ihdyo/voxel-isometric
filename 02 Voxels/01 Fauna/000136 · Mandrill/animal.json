@@ -1,0 +1,192 @@
+{
+  "code": "000136",
+  "common": "Mandrill",
+  "scientific": "Mandrillus sphinx",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "fur": "#6B6A4A",
+      "face": "#3A7DD6",
+      "nose": "#D6283A",
+      "beard": "#F2D9A0"
+    },
+    "background": "#B6E2B6",
+    "background_name": "forest leaf green",
+    "background_oklch": [
+      0.87,
+      0.076,
+      144.9
+    ],
+    "accent": null,
+    "why": "The leaf green of forest leaves; it sets off the fur so the model stands out.",
+    "size": {
+      "real_m": 1.1,
+      "measure": "head-and-body 0.55–1.1 m plus a very short tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Old World monkey",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Primates",
+      "family": "Cercopithecidae",
+      "genus": "Mandrillus",
+      "species": "M. sphinx"
+    },
+    "conservation": {
+      "code": "VU",
+      "status": "Vulnerable",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "0.6–1.1 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "10–35 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~20 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Troop",
+        "value": "100s",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rainforests of southern Cameroon, Gabon, Equatorial Guinea and Congo.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Fruit, seeds, roots, insects and small animals, foraged on the forest floor.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It is the world's largest monkey, and a male's red-and-blue face is brightest when he is excited.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its rump is as colourful as its face!",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Mandrillus sphinx: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Mandrillus+sphinx",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Mandrillus sphinx: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Mandrillus%20sphinx&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "mandrill",
+      "mandrillus sphinx",
+      "monkey",
+      "primate",
+      "colourful face",
+      "africa",
+      "rainforest",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Mandril",
+      "kicker": "Mamalia · Monyet Dunia Lama",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "0,6–1,1 m"
+        },
+        {
+          "label": "Berat",
+          "value": "10–35 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "~20 tahun"
+        },
+        {
+          "label": "Kelompok",
+          "value": "ratusan"
+        }
+      ],
+      "habitat": "Hutan hujan di Kamerun selatan, Gabon, Guinea Khatulistiwa, dan Kongo.",
+      "diet": "Buah, biji, akar, serangga, dan hewan kecil, dicari di lantai hutan.",
+      "facts": [
+        "Ini monyet terbesar di dunia, dan wajah merah-biru jantan paling cerah saat ia bersemangat.",
+        "Pantatnya sama warna-warninya dengan wajahnya!"
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

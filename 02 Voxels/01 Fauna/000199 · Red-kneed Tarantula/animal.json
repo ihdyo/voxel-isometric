@@ -1,0 +1,193 @@
+{
+  "code": "000199",
+  "common": "Red-kneed Tarantula",
+  "scientific": "Brachypelma hamorii",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#3A2A24",
+      "knee": "#E0662A",
+      "hair": "#B0603A",
+      "eye": "#1A1412"
+    },
+    "background": "#FBC9A4",
+    "background_name": "desert apricot",
+    "background_oklch": [
+      0.871,
+      0.075,
+      58.1
+    ],
+    "accent": null,
+    "why": "The apricot of desert sand at dusk; it sets off the body so the model stands out.",
+    "size": {
+      "real_m": 0.14,
+      "measure": "leg span about 14 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Arachnid · Spider",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Theraphosidae",
+      "genus": "Brachypelma",
+      "species": "B. hamorii"
+    },
+    "conservation": {
+      "code": "NT",
+      "status": "Near Threatened",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Leg span",
+        "value": "~14 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "~50 g",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "20–30 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Eyes",
+        "value": "eight",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Dry scrubland and forest edges of western Mexico, living in burrows.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Crickets, beetles and other insects, plus the odd lizard or small mouse.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "When upset it flicks tiny barbed hairs from its abdomen into a predator's eyes and nose.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "A female can live 25 years or more, far longer than the males, which live about a decade.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Brachypelma hamorii: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Brachypelma+hamorii",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Brachypelma hamorii: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Brachypelma%20hamorii&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "red-kneed tarantula",
+      "brachypelma hamorii",
+      "tarantula",
+      "spider",
+      "arachnid",
+      "mexico",
+      "hairy spider",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled for the older name Brachypelma smithi (NT); check how the Red List treats B. hamorii."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Tarantula Lutut Merah",
+      "kicker": "Arakhnida · Laba-laba",
+      "stats": [
+        {
+          "label": "Rentang kaki",
+          "value": "~14 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "~50 g"
+        },
+        {
+          "label": "Usia",
+          "value": "20–30 tahun"
+        },
+        {
+          "label": "Mata",
+          "value": "delapan"
+        }
+      ],
+      "habitat": "Semak kering dan tepi hutan di Meksiko barat, hidup di liang.",
+      "diet": "Jangkrik, kumbang, dan serangga lain, plus sesekali kadal atau tikus kecil.",
+      "facts": [
+        "Saat terganggu ia menyentil bulu berkait kecil dari perutnya ke mata dan hidung pemangsa.",
+        "Betina bisa hidup 25 tahun lebih, jauh lebih lama daripada jantan yang hidup sekitar satu dekade."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

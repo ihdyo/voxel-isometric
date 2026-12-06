@@ -1,0 +1,193 @@
+{
+  "code": "000295",
+  "common": "Banana Plant",
+  "scientific": "Musa acuminata",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#4DAA4A",
+      "stem": "#7AB05A",
+      "banana": "#F2D030",
+      "bud": "#8A2A5A"
+    },
+    "background": "#DBCAFD",
+    "background_name": "lavender",
+    "background_oklch": [
+      0.869,
+      0.072,
+      300.2
+    ],
+    "accent": null,
+    "why": "The lavender is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 5.0,
+      "measure": "height 3–8 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Plant · Banana family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Zingiberales",
+      "family": "Musaceae",
+      "genus": "Musa",
+      "species": "M. acuminata"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "3–8 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "perennial",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Fruit",
+        "value": "100+",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Type",
+        "value": "giant herb",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Warm, humid tropical lowlands of Southeast Asia; farmed across the tropics.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Hot sun, steady rain and rich soil; it grows fast and then bears fruit once.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It's not a tree: the 'trunk' is a stack of rolled leaf bases, so the plant is a giant herb.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Each plant fruits once, then new shoots called suckers grow from its base.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Musa acuminata: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Musa%20acuminata",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Musa acuminata: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Musa%20acuminata&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "banana plant",
+      "musa acuminata",
+      "banana",
+      "musa",
+      "tropical",
+      "fruit",
+      "plant",
+      "bunch",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory; check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Pohon Pisang",
+      "kicker": "Tanaman · Keluarga pisang",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "3–8 m"
+        },
+        {
+          "label": "Usia",
+          "value": "menahun"
+        },
+        {
+          "label": "Buah",
+          "value": "100+"
+        },
+        {
+          "label": "Jenis",
+          "value": "herba"
+        }
+      ],
+      "habitat": "Dataran rendah tropis hangat dan lembap di Asia Tenggara; ditanam di seluruh daerah tropis.",
+      "diet": "Matahari terik, hujan stabil, dan tanah kaya; ia tumbuh cepat lalu berbuah sekali.",
+      "facts": [
+        "Ia bukan pohon: 'batangnya' tumpukan pangkal daun yang tergulung, jadi ia herba raksasa.",
+        "Tiap tanaman berbuah sekali, lalu tunas baru yang disebut anakan tumbuh dari pangkalnya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

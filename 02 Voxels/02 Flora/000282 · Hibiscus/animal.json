@@ -1,0 +1,192 @@
+{
+  "code": "000282",
+  "common": "Hibiscus",
+  "scientific": "Hibiscus rosa-sinensis",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#3E8A3E",
+      "bloom": "#E0302A",
+      "column": "#F2C230",
+      "dark": "#8A1A1A"
+    },
+    "background": "#9BE5DB",
+    "background_name": "aqua",
+    "background_oklch": [
+      0.871,
+      0.075,
+      185.3
+    ],
+    "accent": null,
+    "why": "The aqua is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 2.5,
+      "measure": "height 1–4 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Shrub · Mallow family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Malvaceae",
+      "genus": "Hibiscus",
+      "species": "H. rosa-sinensis"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "1–4 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "20+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Flower",
+        "value": "to 15 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lasts",
+        "value": "1–2 days",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Warm tropical and subtropical gardens worldwide; probably first grown in East Asia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Full sun, warmth and regular water; it blooms nearly all year in the tropics.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Each big, trumpet-shaped flower lasts only a day or two, but new ones open all the time.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It's the national flower of Malaysia, where it's called bunga raya.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Hibiscus rosa-sinensis: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Hibiscus%20rosa-sinensis",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Hibiscus rosa-sinensis: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Hibiscus%20rosa-sinensis&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "hibiscus",
+      "hibiscus rosa-sinensis",
+      "red flower",
+      "tropical flower",
+      "bunga raya",
+      "shrub",
+      "garden",
+      "plant",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kembang Sepatu",
+      "kicker": "Perdu · Keluarga kapas",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "1–4 m"
+        },
+        {
+          "label": "Usia",
+          "value": "20+ tahun"
+        },
+        {
+          "label": "Bunga",
+          "value": "15 cm maks"
+        },
+        {
+          "label": "Bertahan",
+          "value": "1–2 hari"
+        }
+      ],
+      "habitat": "Taman hangat tropis dan subtropis di seluruh dunia; kemungkinan pertama ditanam di Asia Timur.",
+      "diet": "Matahari penuh, kehangatan, dan air teratur; ia mekar hampir sepanjang tahun di daerah tropis.",
+      "facts": [
+        "Tiap bunga besar berbentuk terompet hanya bertahan sehari-dua hari, tetapi bunga baru terus membuka.",
+        "Ia bunga nasional Malaysia, yang menyebutnya bunga raya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

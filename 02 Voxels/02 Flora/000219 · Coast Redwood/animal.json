@@ -1,0 +1,192 @@
+{
+  "code": "000219",
+  "common": "Coast Redwood",
+  "scientific": "Sequoia sempervirens",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "trunk": "#9A4A30",
+      "leaf": "#3A6A3E",
+      "bark": "#7A3A28",
+      "mist": "#C8D8CE"
+    },
+    "background": "#FCC8A6",
+    "background_name": "apricot",
+    "background_oklch": [
+      0.87,
+      0.075,
+      54.7
+    ],
+    "accent": null,
+    "why": "The apricot is the complement of the trunk colour, so the model pops against it.",
+    "size": {
+      "real_m": 90.0,
+      "measure": "height 60–115 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Cypress family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Pinales",
+      "family": "Cupressaceae",
+      "genus": "Sequoia",
+      "species": "S. sempervirens"
+    },
+    "conservation": {
+      "code": "EN",
+      "status": "Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "60–115 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Trunk",
+        "value": "up to 8 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "2000+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Drinks",
+        "value": "fog",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Foggy coastal forests of northern California and southern Oregon.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Rain and coastal fog, absorbed through its needles as well as its roots.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It's the tallest tree in the world: the record holder stands more than 115 metres high.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It drinks fog: its needles soak up coastal mist, which drips down to the roots.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Sequoia sempervirens: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Sequoia%20sempervirens",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Sequoia sempervirens: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Sequoia%20sempervirens&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "coast redwood",
+      "sequoia sempervirens",
+      "redwood",
+      "tallest tree",
+      "california",
+      "conifer",
+      "tree",
+      "forest",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Redwood Pantai",
+      "kicker": "Pohon · Keluarga cemara",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "60–115 m"
+        },
+        {
+          "label": "Batang",
+          "value": "maks 8 m"
+        },
+        {
+          "label": "Usia",
+          "value": "2000+ tahun"
+        },
+        {
+          "label": "Minum",
+          "value": "kabut"
+        }
+      ],
+      "habitat": "Hutan pesisir berkabut di California utara dan Oregon selatan.",
+      "diet": "Hujan dan kabut pantai, diserap lewat daun jarumnya selain akarnya.",
+      "facts": [
+        "Ia pohon tertinggi di dunia: pemegang rekor menjulang lebih dari 115 meter.",
+        "Ia meminum kabut: daun jarumnya menyerap kabut pantai, yang menetes ke akar."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

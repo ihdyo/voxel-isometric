@@ -1,0 +1,193 @@
+{
+  "code": "000110",
+  "common": "Coyote",
+  "scientific": "Canis latrans",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#B59878",
+      "dark": "#4A3B30",
+      "light": "#EFE5D3",
+      "eye": "#C9A227"
+    },
+    "background": "#A2DEFD",
+    "background_name": "cornflower",
+    "background_oklch": [
+      0.87,
+      0.075,
+      231.2
+    ],
+    "accent": null,
+    "why": "The cornflower is the complement of the coat colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.4,
+      "measure": "head-and-body 0.75–1 m plus a 0.3–0.4 m tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "howl"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Dog family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Carnivora",
+      "family": "Canidae",
+      "genus": "Canis",
+      "species": "C. latrans"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "1–1.4 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "7–21 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Top speed",
+        "value": "65 km/h",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Litter",
+        "value": "4–7 pups",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Almost everywhere in North and Central America: prairies, deserts, forests and cities.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Almost anything: rodents, rabbits, fruit, insects, even leftovers in town.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its Latin name, Canis latrans, means 'barking dog'. It sings in yips, howls and barks.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Coyotes now live in big cities, including Chicago and Los Angeles.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Canis latrans: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Canis+latrans",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Canis latrans: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Canis%20latrans&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "coyote",
+      "canis latrans",
+      "prairie wolf",
+      "canid",
+      "north america",
+      "desert",
+      "wildlife",
+      "howl"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Koyote",
+      "kicker": "Mamalia · Keluarga anjing",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "1–1,4 m"
+        },
+        {
+          "label": "Berat",
+          "value": "7–21 kg"
+        },
+        {
+          "label": "Kecepatan",
+          "value": "65 km/jam"
+        },
+        {
+          "label": "Anak",
+          "value": "4–7 ekor"
+        }
+      ],
+      "habitat": "Hampir di seluruh Amerika Utara dan Tengah: padang rumput, gurun, hutan, dan kota.",
+      "diet": "Hampir apa saja: tikus, kelinci, buah, serangga, bahkan sisa makanan di kota.",
+      "facts": [
+        "Nama Latinnya, Canis latrans, berarti 'anjing menyalak'. Ia bernyanyi dengan lolongan dan gonggongan.",
+        "Koyote kini hidup di kota besar, termasuk Chicago dan Los Angeles."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

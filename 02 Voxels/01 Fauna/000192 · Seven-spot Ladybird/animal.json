@@ -1,0 +1,192 @@
+{
+  "code": "000192",
+  "common": "Seven-spot Ladybird",
+  "scientific": "Coccinella septempunctata",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "shell": "#D8312B",
+      "black": "#1A1A1D",
+      "white": "#F5F1E8",
+      "dome": "#B52824"
+    },
+    "background": "#C8DEA8",
+    "background_name": "meadow lime",
+    "background_oklch": [
+      0.871,
+      0.076,
+      125.9
+    ],
+    "accent": null,
+    "why": "The lime of a spring meadow; it sets off the shell so the model stands out.",
+    "size": {
+      "real_m": 0.008,
+      "measure": "length 7–8 mm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Insect · Beetle",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Coleoptera",
+      "family": "Coccinellidae",
+      "genus": "Coccinella",
+      "species": "C. septempunctata"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "7–8 mm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Spots",
+        "value": "seven",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~1 yr",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Eats",
+        "value": "aphids",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Meadows, gardens, farms and hedgerows across Europe, Asia and North Africa; introduced elsewhere.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Mostly aphids, dozens a day, plus other small soft-bodied insects.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its red-and-black coat warns birds that it tastes bitter, and it can ooze a smelly yellow fluid when scared.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "In winter, many gather in clusters under bark, leaves and stones to sleep through the cold.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Coccinella septempunctata: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Coccinella+septempunctata",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Coccinella septempunctata: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Coccinella%20septempunctata&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "seven-spot ladybird",
+      "coccinella septempunctata",
+      "ladybird",
+      "ladybug",
+      "beetle",
+      "insect",
+      "garden",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kepik Tujuh Bintik",
+      "kicker": "Serangga · Kumbang",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "7–8 mm"
+        },
+        {
+          "label": "Bintik",
+          "value": "tujuh"
+        },
+        {
+          "label": "Usia",
+          "value": "~1 tahun"
+        },
+        {
+          "label": "Makan",
+          "value": "kutu daun"
+        }
+      ],
+      "habitat": "Padang rumput, kebun, ladang, dan pagar tanaman di Eropa, Asia, dan Afrika Utara.",
+      "diet": "Sebagian besar kutu daun, puluhan per hari, plus serangga kecil bertubuh lunak lain.",
+      "facts": [
+        "Warna merah hitamnya memperingatkan burung bahwa ia pahit, dan ia bisa mengeluarkan cairan kuning berbau.",
+        "Di musim dingin, banyak yang berkumpul di bawah kulit kayu, daun, dan batu untuk tidur melewati dingin."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

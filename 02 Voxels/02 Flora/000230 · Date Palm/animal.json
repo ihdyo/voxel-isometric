@@ -1,0 +1,193 @@
+{
+  "code": "000230",
+  "common": "Date Palm",
+  "scientific": "Phoenix dactylifera",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "frond": "#6A9A5A",
+      "trunk": "#9A7A5A",
+      "date": "#D9822A",
+      "dark": "#5A4A3A"
+    },
+    "background": "#F1C3EC",
+    "background_name": "orchid",
+    "background_oklch": [
+      0.87,
+      0.075,
+      329.8
+    ],
+    "accent": null,
+    "why": "The orchid is the complement of the frond colour, so the model pops against it.",
+    "size": {
+      "real_m": 20.0,
+      "measure": "height 15–25 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Palm · Palm family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Arecales",
+      "family": "Arecaceae",
+      "genus": "Phoenix",
+      "species": "P. dactylifera"
+    },
+    "conservation": {
+      "code": "DD",
+      "status": "Data Deficient",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "15–25 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "100+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Dates",
+        "value": "~100 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Fronds",
+        "value": "to 5 m",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Hot, dry oases and river valleys of North Africa and the Middle East.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Hot sun and lots of water at its roots, with dry air above: it loves the desert.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "A single tree can give about 100 kilograms of sweet dates a year, hanging in huge bunches.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "People have grown date palms for thousands of years, and dates are a classic food of the desert.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Phoenix dactylifera: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Phoenix%20dactylifera",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Phoenix dactylifera: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Phoenix%20dactylifera&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "date palm",
+      "phoenix dactylifera",
+      "dates",
+      "palm tree",
+      "desert",
+      "oasis",
+      "tree",
+      "fruit",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled as Data Deficient (cultivated): check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kurma",
+      "kicker": "Palem · Keluarga palem",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "15–25 m"
+        },
+        {
+          "label": "Usia",
+          "value": "100+ tahun"
+        },
+        {
+          "label": "Kurma",
+          "value": "~100 kg"
+        },
+        {
+          "label": "Pelepah",
+          "value": "hingga 5 m"
+        }
+      ],
+      "habitat": "Oasis panas dan kering serta lembah sungai di Afrika Utara dan Timur Tengah.",
+      "diet": "Matahari panas dan banyak air di akar, dengan udara kering di atas: ia menyukai gurun.",
+      "facts": [
+        "Satu pohon bisa menghasilkan sekitar 100 kilogram kurma manis per tahun, tergantung dalam tandan besar.",
+        "Orang menanam kurma selama ribuan tahun, dan kurma adalah makanan klasik gurun."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

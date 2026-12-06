@@ -1,0 +1,193 @@
+{
+  "code": "000129",
+  "common": "Asian Water Buffalo",
+  "scientific": "Bubalus arnee",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "hide": "#4A4540",
+      "horn": "#CFC4AE",
+      "light": "#B8AFA2",
+      "dark": "#1F1B18"
+    },
+    "background": "#9EE5D4",
+    "background_name": "wetland aqua",
+    "background_oklch": [
+      0.87,
+      0.075,
+      177.8
+    ],
+    "accent": null,
+    "why": "The aqua of wetland shallows; it sets off the hide so the model stands out.",
+    "size": {
+      "real_m": 3.3,
+      "measure": "head-and-body 2.4–3 m plus a 0.6 m tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Cattle family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Artiodactyla",
+      "family": "Bovidae",
+      "genus": "Bubalus",
+      "species": "B. arnee"
+    },
+    "conservation": {
+      "code": "EN",
+      "status": "Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "2.4–3 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "0.7–1.2 t",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Horns",
+        "value": "up to 2 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Wallows",
+        "value": "daily",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Wet grasslands, marshes and river plains of South and Southeast Asia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Grasses, reeds and water plants, grazed in shallow water.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It loves to wallow in mud and water, which cools it down and keeps biting flies off.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its swept-back horns are the longest of any living cattle, up to about two metres across.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Bubalus arnee: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Bubalus+arnee",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Bubalus arnee: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Bubalus%20arnee&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "asian water buffalo",
+      "bubalus arnee",
+      "water buffalo",
+      "buffalo",
+      "carabao",
+      "wetland",
+      "asia",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Taxonomy: the wild water buffalo is Bubalus arnee (EN); the domestic form is often listed as Bubalus bubalis. Check which name the research uses before the card is printed."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kerbau Asia",
+      "kicker": "Mamalia · Keluarga sapi",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "2,4–3 m"
+        },
+        {
+          "label": "Berat",
+          "value": "0,7–1,2 ton"
+        },
+        {
+          "label": "Tanduk",
+          "value": "hingga 2 m"
+        },
+        {
+          "label": "Berkubang",
+          "value": "tiap hari"
+        }
+      ],
+      "habitat": "Padang rumput basah, rawa, dan dataran sungai di Asia Selatan dan Tenggara.",
+      "diet": "Rumput, alang-alang, dan tanaman air, dirumput di air dangkal.",
+      "facts": [
+        "Ia suka berkubang di lumpur dan air, yang mendinginkannya dan mengusir lalat penggigit.",
+        "Tanduknya yang melengkung ke belakang terpanjang di antara sapi masa kini, hingga sekitar dua meter."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

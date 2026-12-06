@@ -1,0 +1,191 @@
+{
+  "code": "000257",
+  "common": "Venus Flytrap",
+  "scientific": "Dionaea muscipula",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#5AAA4A",
+      "inside": "#D8362A",
+      "tooth": "#E8D45A",
+      "dark": "#2E6A3A"
+    },
+    "background": "#F1C3EC",
+    "background_name": "orchid",
+    "background_oklch": [
+      0.87,
+      0.075,
+      329.8
+    ],
+    "accent": null,
+    "why": "The orchid is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.15,
+      "measure": "height 10–20 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Plant · Carnivorous",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Caryophyllales",
+      "family": "Droseraceae",
+      "genus": "Dionaea",
+      "species": "D. muscipula"
+    },
+    "conservation": {
+      "code": "VU",
+      "status": "Vulnerable",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "10–20 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "20+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Snap",
+        "value": "0.1 sec",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Eats",
+        "value": "insects",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Boggy pine savannas in a small area of North and South Carolina.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun, wet poor soil and insects; the trap's digestive juices dissolve its prey.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its trap snaps shut in a split second when a bug brushes two trigger hairs within about 20 seconds.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It grows in poor, boggy soil, so it gets its nutrients from the insects it catches.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Dionaea muscipula: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Dionaea%20muscipula",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Dionaea muscipula: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Dionaea%20muscipula&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "venus flytrap",
+      "dionaea muscipula",
+      "carnivorous plant",
+      "flytrap",
+      "plant",
+      "bog",
+      "insect eater",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Venus Penangkap Lalat",
+      "kicker": "Tanaman · Karnivora",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "10–20 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "20+ tahun"
+        },
+        {
+          "label": "Mengatup",
+          "value": "0,1 dtk"
+        },
+        {
+          "label": "Makan",
+          "value": "serangga"
+        }
+      ],
+      "habitat": "Sabana pinus berawa di wilayah kecil Carolina Utara dan Selatan.",
+      "diet": "Matahari, tanah basah miskin, dan serangga; cairan pencernaan perangkapnya melarutkan mangsa.",
+      "facts": [
+        "Perangkapnya mengatup sepersekian detik saat serangga menyentuh dua rambut pemicu dalam sekitar 20 detik.",
+        "Ia tumbuh di tanah rawa miskin, jadi mendapat nutrisi dari serangga yang ditangkapnya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

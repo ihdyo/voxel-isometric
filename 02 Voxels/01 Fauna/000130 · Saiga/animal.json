@@ -1,0 +1,192 @@
+{
+  "code": "000130",
+  "common": "Saiga",
+  "scientific": "Saiga tatarica",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#C9A97A",
+      "light": "#F2E8D5",
+      "nose": "#9A7B5A",
+      "horn": "#E6D9B4"
+    },
+    "background": "#AADBFF",
+    "background_name": "cornflower",
+    "background_oklch": [
+      0.869,
+      0.071,
+      240.5
+    ],
+    "accent": null,
+    "why": "The cornflower is the complement of the coat colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.5,
+      "measure": "head-and-body 1–1.4 m plus a 0.1 m tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Antelope family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Artiodactyla",
+      "family": "Bovidae",
+      "genus": "Saiga",
+      "species": "S. tatarica"
+    },
+    "conservation": {
+      "code": "NT",
+      "status": "Near Threatened",
+      "assessed": "",
+      "trend": "increasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "1–1.4 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "21–51 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "6–10 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Nose",
+        "value": "bendy",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Dry steppes and semi-deserts of Kazakhstan and Mongolia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Grasses, herbs and shrubs, grazed across the open steppe.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its big flexible nose warms cold winter air and filters out summer dust before it reaches the lungs.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Saigas gather in huge herds and trek long distances across the steppe.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Saiga tatarica: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Saiga+tatarica",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Saiga tatarica: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Saiga%20tatarica&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "saiga",
+      "saiga tatarica",
+      "antelope",
+      "big nose",
+      "steppe",
+      "central asia",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "IUCN status changed in 2023 from Critically Endangered to Near Threatened after a recovery: confirm the current assessment."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Saiga",
+      "kicker": "Mamalia · Keluarga antelop",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "1–1,4 m"
+        },
+        {
+          "label": "Berat",
+          "value": "21–51 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "6–10 tahun"
+        },
+        {
+          "label": "Hidung",
+          "value": "lentur"
+        }
+      ],
+      "habitat": "Stepa kering dan semigurun di Kazakhstan dan Mongolia.",
+      "diet": "Rumput, herba, dan semak, dirumput di stepa terbuka.",
+      "facts": [
+        "Hidung besarnya yang lentur menghangatkan udara dingin dan menyaring debu musim panas sebelum ke paru-paru.",
+        "Saiga berkumpul dalam kawanan raksasa dan bermigrasi jauh melintasi stepa."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

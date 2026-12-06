@@ -1,0 +1,193 @@
+{
+  "code": "000117",
+  "common": "California Sea Lion",
+  "scientific": "Zalophus californianus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "fur": "#7A5236",
+      "dark": "#3C281C",
+      "crest": "#9A7048",
+      "eye": "#120C08"
+    },
+    "background": "#A9DCFE",
+    "background_name": "ocean cornflower",
+    "background_oklch": [
+      0.871,
+      0.071,
+      237.8
+    ],
+    "accent": null,
+    "why": "The cornflower of open ocean water; it sets off the fur so the model stands out.",
+    "size": {
+      "real_m": 2.4,
+      "measure": "body length 1.5–2.4 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "swimmer",
+    "actions": [
+      "pose",
+      "idle",
+      "waddle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Eared seal family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Carnivora",
+      "family": "Otariidae",
+      "genus": "Zalophus",
+      "species": "Z. californianus"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "1.5–2.4 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "50–400 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "20–30 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Top speed",
+        "value": "40 km/h",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rocky coasts, beaches and kelp forests along the Pacific shores of North America.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Fish and squid, caught in deep dives.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Unlike true seals it has small ear flaps, and it can 'walk' by turning its hind flippers forward.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "A pup finds its mum in a crowded beach of thousands by her bark.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Zalophus californianus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Zalophus+californianus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Zalophus californianus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Zalophus%20californianus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "california sea lion",
+      "zalophus californianus",
+      "sea lion",
+      "eared seal",
+      "pinniped",
+      "marine mammal",
+      "pacific",
+      "coast",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Singa Laut California",
+      "kicker": "Mamalia · Keluarga anjing laut",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "1,5–2,4 m"
+        },
+        {
+          "label": "Berat",
+          "value": "50–400 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "20–30 tahun"
+        },
+        {
+          "label": "Kecepatan",
+          "value": "40 km/jam"
+        }
+      ],
+      "habitat": "Pantai berbatu, pantai berpasir, dan hutan kelp di tepi Pasifik Amerika Utara.",
+      "diet": "Ikan dan cumi, ditangkap saat menyelam dalam.",
+      "facts": [
+        "Tak seperti anjing laut sejati, ia punya daun telinga kecil dan bisa 'berjalan' dengan sirip belakang.",
+        "Anak singa laut menemukan induknya di pantai yang ramai ribuan hewan lewat suara gonggongannya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "code": "000229",
+  "common": "Coconut Palm",
+  "scientific": "Cocos nucifera",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "frond": "#4A9A4A",
+      "trunk": "#A08A6A",
+      "nut": "#6A4A2A",
+      "green": "#8AC25A"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the frond colour, so the model pops against it.",
+    "size": {
+      "real_m": 20.0,
+      "measure": "height 15–30 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Palm · Palm family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Arecales",
+      "family": "Arecaceae",
+      "genus": "Cocos",
+      "species": "C. nucifera"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "15–30 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "60–80 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Coconuts",
+        "value": "~75 a year",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Fronds",
+        "value": "4–6 m",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Sandy tropical coasts across the Pacific and Indian Oceans.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun, sea breeze and sandy soil; its roots tolerate a bit of salt.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its coconuts can float on the sea for months and sprout on a faraway beach.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Each coconut contains about a cup of refreshing coconut water, plus the white flesh around it.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Cocos nucifera: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Cocos%20nucifera",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Cocos nucifera: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Cocos%20nucifera&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "coconut palm",
+      "cocos nucifera",
+      "coconut",
+      "palm tree",
+      "tropical",
+      "beach",
+      "tree",
+      "island",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status not recalled with confidence: check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Pohon Kelapa",
+      "kicker": "Palem · Keluarga palem",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "15–30 m"
+        },
+        {
+          "label": "Usia",
+          "value": "60–80 tahun"
+        },
+        {
+          "label": "Kelapa",
+          "value": "~75/tahun"
+        },
+        {
+          "label": "Pelepah",
+          "value": "4–6 m"
+        }
+      ],
+      "habitat": "Pantai tropis berpasir di Samudra Pasifik dan Hindia.",
+      "diet": "Matahari, angin laut, dan tanah berpasir; akarnya tahan sedikit garam.",
+      "facts": [
+        "Buah kelapa bisa mengapung di laut berbulan-bulan dan bertunas di pantai yang jauh.",
+        "Setiap kelapa berisi sekitar secangkir air kelapa yang segar, plus daging putih di sekelilingnya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

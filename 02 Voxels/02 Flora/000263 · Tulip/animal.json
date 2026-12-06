@@ -1,0 +1,192 @@
+{
+  "code": "000263",
+  "common": "Tulip",
+  "scientific": "Tulipa gesneriana",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "bloom": "#E03A3A",
+      "stem": "#4F9A3A",
+      "inner": "#F2C230",
+      "dark": "#2E6A3A"
+    },
+    "background": "#9DE5D6",
+    "background_name": "aqua",
+    "background_oklch": [
+      0.87,
+      0.075,
+      180.0
+    ],
+    "accent": null,
+    "why": "The aqua is the complement of the bloom colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.4,
+      "measure": "height 20–60 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Flower · Lily family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Liliales",
+      "family": "Liliaceae",
+      "genus": "Tulipa",
+      "species": "T. gesneriana"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "20–60 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "3+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Grows from",
+        "value": "a bulb",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "spring",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Gardens and fields of the Netherlands and across Europe; first grown in Central Asia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Cool winters, spring sun and well-drained soil; it grows from a bulb.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "In the 1630s, Dutch tulip bulbs sold for more than a house in the first big speculative bubble.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its cup-shaped flower closes up at night and on cold days, then opens again in the sun.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Tulipa gesneriana: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Tulipa%20gesneriana",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Tulipa gesneriana: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Tulipa%20gesneriana&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "tulip",
+      "tulipa gesneriana",
+      "flower",
+      "spring",
+      "netherlands",
+      "bulb",
+      "red flower",
+      "garden",
+      "plant"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Tulip",
+      "kicker": "Bunga · Keluarga lili",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "20–60 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "3+ tahun"
+        },
+        {
+          "label": "Tumbuh dari",
+          "value": "umbi"
+        },
+        {
+          "label": "Mekar",
+          "value": "semi"
+        }
+      ],
+      "habitat": "Kebun dan ladang di Belanda dan seluruh Eropa; pertama ditanam di Asia Tengah.",
+      "diet": "Musim dingin sejuk, matahari musim semi, dan tanah berdrainase baik; ia tumbuh dari umbi.",
+      "facts": [
+        "Pada 1630-an, umbi tulip Belanda dijual lebih mahal dari rumah dalam gelembung spekulasi besar pertama.",
+        "Bunganya yang berbentuk cawan menutup di malam hari dan saat dingin, lalu membuka lagi di bawah matahari."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

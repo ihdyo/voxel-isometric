@@ -1,0 +1,192 @@
+{
+  "code": "000176",
+  "common": "Marine Iguana",
+  "scientific": "Amblyrhynchus cristatus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "skin": "#4A4E54",
+      "crest": "#2A2D32",
+      "salt": "#E8E6DE",
+      "patch": "#C9503A"
+    },
+    "background": "#98E4E4",
+    "background_name": "reef aqua",
+    "background_oklch": [
+      0.87,
+      0.075,
+      195.9
+    ],
+    "accent": null,
+    "why": "The aqua of shallow reef water; it sets off the skin so the model stands out.",
+    "size": {
+      "real_m": 1.0,
+      "measure": "total length 0.6–1.3 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Reptile · Lizard",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Reptilia",
+      "order": "Squamata",
+      "family": "Iguanidae",
+      "genus": "Amblyrhynchus",
+      "species": "A. cristatus"
+    },
+    "conservation": {
+      "code": "VU",
+      "status": "Vulnerable",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "0.6–1.3 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Dives",
+        "value": "to 30 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Eats",
+        "value": "seaweed",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Sneezes",
+        "value": "salt",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rocky shores of the Galápagos Islands.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Seaweed and algae, grazed underwater at low tide.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It is the only lizard in the world that swims and feeds in the sea.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It sneezes out the extra salt it swallows, and some dries into a white cap on its head.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Amblyrhynchus cristatus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Amblyrhynchus+cristatus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Amblyrhynchus cristatus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Amblyrhynchus%20cristatus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "marine iguana",
+      "amblyrhynchus cristatus",
+      "iguana",
+      "lizard",
+      "galapagos",
+      "reptile",
+      "sea lizard",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Iguana Laut",
+      "kicker": "Reptil · Kadal",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "0,6–1,3 m"
+        },
+        {
+          "label": "Selam",
+          "value": "hingga 30 m"
+        },
+        {
+          "label": "Makan",
+          "value": "rumput laut"
+        },
+        {
+          "label": "Bersin",
+          "value": "garam"
+        }
+      ],
+      "habitat": "Pantai berbatu di Kepulauan Galápagos.",
+      "diet": "Rumput laut dan alga, dimakan di bawah air saat surut.",
+      "facts": [
+        "Ia satu-satunya kadal di dunia yang berenang dan mencari makan di laut.",
+        "Ia bersin untuk mengeluarkan kelebihan garam, dan sebagian mengering jadi tutup putih di kepalanya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

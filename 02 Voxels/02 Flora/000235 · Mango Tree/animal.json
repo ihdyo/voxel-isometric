@@ -1,0 +1,193 @@
+{
+  "code": "000235",
+  "common": "Mango Tree",
+  "scientific": "Mangifera indica",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#3E8A3E",
+      "trunk": "#6A5440",
+      "mango": "#F2A22A",
+      "red": "#C9503A"
+    },
+    "background": "#F1C3EC",
+    "background_name": "orchid",
+    "background_oklch": [
+      0.87,
+      0.075,
+      329.8
+    ],
+    "accent": null,
+    "why": "The orchid is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 15.0,
+      "measure": "height 10–30 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Cashew family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Anacardiaceae",
+      "genus": "Mangifera",
+      "species": "M. indica"
+    },
+    "conservation": {
+      "code": "DD",
+      "status": "Data Deficient",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "10–30 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "100+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Fruit",
+        "value": "mango",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "winter",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Warm tropical lowlands of South Asia; grown in hot regions worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sunshine, heat and a dry spell before flowering; it loves the tropics.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "The mango is the national fruit of India, and a single tree can bear fruit for over a century.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its young leaves flush red and bronze before turning dark green.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Mangifera indica: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Mangifera%20indica",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Mangifera indica: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Mangifera%20indica&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "mango tree",
+      "mangifera indica",
+      "mango",
+      "fruit tree",
+      "tropical",
+      "tree",
+      "india",
+      "fruit",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled as Data Deficient: check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Pohon Mangga",
+      "kicker": "Pohon · Keluarga mete",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "10–30 m"
+        },
+        {
+          "label": "Usia",
+          "value": "100+ tahun"
+        },
+        {
+          "label": "Buah",
+          "value": "mangga"
+        },
+        {
+          "label": "Mekar",
+          "value": "dingin"
+        }
+      ],
+      "habitat": "Dataran rendah tropis hangat di Asia Selatan; ditanam di daerah panas di seluruh dunia.",
+      "diet": "Sinar matahari, panas, dan masa kering sebelum berbunga; ia menyukai daerah tropis.",
+      "facts": [
+        "Mangga adalah buah nasional India, dan satu pohon bisa berbuah lebih dari seabad.",
+        "Daun mudanya berwarna merah dan perunggu sebelum menjadi hijau tua."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

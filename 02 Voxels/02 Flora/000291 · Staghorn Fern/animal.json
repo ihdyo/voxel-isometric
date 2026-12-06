@@ -1,0 +1,193 @@
+{
+  "code": "000291",
+  "common": "Staghorn Fern",
+  "scientific": "Platycerium bifurcatum",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "frond": "#6AAA5A",
+      "shield": "#9A7A4A",
+      "dark": "#3E7A3A",
+      "light": "#A8C878"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the frond colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.7,
+      "measure": "height 50–90 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Fern · Polypody family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Polypodiopsida",
+      "order": "Polypodiales",
+      "family": "Polypodiaceae",
+      "genus": "Platycerium",
+      "species": "P. bifurcatum"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "50–90 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "10+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Grows on",
+        "value": "trees",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Fronds",
+        "value": "2 kinds",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rainforests of eastern Australia and New Guinea, growing on tree trunks and branches.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Bright indirect light and humid air; it takes water and nutrients from rain and falling leaves.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It's an epiphyte: it perches on trees and catches water and falling leaves with its round shield fronds.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its upright fronds fork like a stag's antlers, giving it the name.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Platycerium bifurcatum: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Platycerium%20bifurcatum",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Platycerium bifurcatum: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Platycerium%20bifurcatum&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "staghorn fern",
+      "platycerium bifurcatum",
+      "platycerium",
+      "antler fern",
+      "epiphyte",
+      "fern",
+      "plant",
+      "houseplant",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status not recalled with confidence: check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Paku Tanduk Rusa",
+      "kicker": "Paku · Keluarga paku polipodi",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "50–90 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "10+ tahun"
+        },
+        {
+          "label": "Hidup di",
+          "value": "pohon"
+        },
+        {
+          "label": "Daun",
+          "value": "2 jenis"
+        }
+      ],
+      "habitat": "Hutan hujan Australia timur dan Papua Nugini, tumbuh di batang dan dahan pohon.",
+      "diet": "Cahaya terang tidak langsung dan udara lembap; ia menyerap air dan hara dari hujan dan serasah.",
+      "facts": [
+        "Ia epifit: bertengger di pohon dan menangkap air dan daun jatuh dengan daun perisainya yang bulat.",
+        "Daunnya yang tegak bercabang seperti tanduk rusa jantan, asal namanya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

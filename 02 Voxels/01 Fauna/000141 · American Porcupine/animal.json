@@ -1,0 +1,193 @@
+{
+  "code": "000141",
+  "common": "American Porcupine",
+  "scientific": "Erethizon dorsatum",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "quill": "#5A4B3C",
+      "tip": "#F2EAD2",
+      "face": "#2F261F",
+      "eye": "#150F0B"
+    },
+    "background": "#B6E2B6",
+    "background_name": "forest leaf green",
+    "background_oklch": [
+      0.87,
+      0.076,
+      144.9
+    ],
+    "accent": null,
+    "why": "The leaf green of forest leaves; it sets off the quill so the model stands out.",
+    "size": {
+      "real_m": 0.9,
+      "measure": "head-and-body 60–90 cm including the tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "sniff"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Rodent",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Rodentia",
+      "family": "Erethizontidae",
+      "genus": "Erethizon",
+      "species": "E. dorsatum"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "60–90 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "5–14 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Quills",
+        "value": "~30,000",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~10 yrs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Forests and tundra of Canada, the US and northern Mexico; it climbs trees.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Bark, twigs, leaves, buds and berries; it climbs trees to feed.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "A porcupine can't throw its quills: they just detach on touch, and tiny barbs hold them in place.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its 30,000 or so quills are really stiff, sharp hairs.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Erethizon dorsatum: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Erethizon+dorsatum",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Erethizon dorsatum: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Erethizon%20dorsatum&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "american porcupine",
+      "erethizon dorsatum",
+      "porcupine",
+      "quills",
+      "rodent",
+      "forest",
+      "north america",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Landak Amerika",
+      "kicker": "Mamalia · Pengerat",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "60–90 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "5–14 kg"
+        },
+        {
+          "label": "Duri",
+          "value": "~30.000"
+        },
+        {
+          "label": "Usia",
+          "value": "~10 tahun"
+        }
+      ],
+      "habitat": "Hutan dan tundra di Kanada, AS, dan Meksiko utara; ia memanjat pohon.",
+      "diet": "Kulit kayu, ranting, daun, tunas, dan beri; ia memanjat pohon untuk makan.",
+      "facts": [
+        "Landak tak bisa melempar durinya: duri lepas saat tersentuh, dan kait kecil menahannya di kulit.",
+        "Sekitar 30.000 durinya sebenarnya rambut yang kaku dan tajam."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

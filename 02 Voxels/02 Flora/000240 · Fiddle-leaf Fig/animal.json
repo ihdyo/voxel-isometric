@@ -1,0 +1,192 @@
+{
+  "code": "000240",
+  "common": "Fiddle-leaf Fig",
+  "scientific": "Ficus lyrata",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#3E8A3E",
+      "trunk": "#7A6048",
+      "vein": "#9AC25A",
+      "dark": "#2E6A3A"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 2.0,
+      "measure": "height of a houseplant about 2 m; wild trees 12–15 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Fig family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Moraceae",
+      "genus": "Ficus",
+      "species": "F. lyrata"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "12–15 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "to 45 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Home",
+        "value": "W. Africa",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Light",
+        "value": "bright",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Lowland rainforests of western Africa; a favourite houseplant worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Bright light, warmth and steady water; it hates draughts and wet feet.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its huge, violin-shaped leaves with wavy edges and deep veins are why it's a houseplant star.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "In the wild it starts as an epiphyte, perching on another tree and sending roots down.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Ficus lyrata: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Ficus%20lyrata",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Ficus lyrata: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Ficus%20lyrata&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "fiddle-leaf fig",
+      "ficus lyrata",
+      "houseplant",
+      "tree",
+      "big leaves",
+      "plant",
+      "green",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status not recalled with confidence: check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Ara Daun Biola",
+      "kicker": "Pohon · Keluarga ara",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "12–15 m"
+        },
+        {
+          "label": "Daun",
+          "value": "45 cm"
+        },
+        {
+          "label": "Asal",
+          "value": "Afr. Barat"
+        },
+        {
+          "label": "Cahaya",
+          "value": "terang"
+        }
+      ],
+      "habitat": "Hutan hujan dataran rendah Afrika barat; tanaman hias populer di seluruh dunia.",
+      "diet": "Cahaya terang, kehangatan, dan air teratur; ia benci angin dan akar tergenang.",
+      "facts": [
+        "Daunnya besar berbentuk biola dengan tepi bergelombang, membuatnya bintang tanaman hias.",
+        "Di alam liar ia mulai sebagai epifit, menumpang di pohon lain dan mengirim akar ke bawah."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

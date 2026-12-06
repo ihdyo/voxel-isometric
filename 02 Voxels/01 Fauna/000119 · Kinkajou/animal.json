@@ -1,0 +1,192 @@
+{
+  "code": "000119",
+  "common": "Kinkajou",
+  "scientific": "Potos flavus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "fur": "#C9954F",
+      "light": "#E6C58F",
+      "dark": "#6A4A2A",
+      "eye": "#2A1A10"
+    },
+    "background": "#A8E4C5",
+    "background_name": "rainforest mint",
+    "background_oklch": [
+      0.869,
+      0.075,
+      161.8
+    ],
+    "accent": null,
+    "why": "The mint of the rainforest canopy; it sets off the fur so the model stands out.",
+    "size": {
+      "real_m": 1.0,
+      "measure": "head-and-body 0.4–0.57 m plus a 0.4–0.56 m tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Raccoon family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Carnivora",
+      "family": "Procyonidae",
+      "genus": "Potos",
+      "species": "P. flavus"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "0.8–1.1 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "1.4–4.6 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Tail",
+        "value": "grips",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Tongue",
+        "value": "up to 13 cm",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rainforest treetops from southern Mexico to Brazil.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Mostly ripe fruit, plus nectar and a few insects, licked up with a very long tongue.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It can turn its feet backwards, so it climbs down a tree head first as easily as up.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its tongue is up to 13 cm long, perfect for licking nectar out of flowers.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Potos flavus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Potos+flavus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Potos flavus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Potos%20flavus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "kinkajou",
+      "potos flavus",
+      "honey bear",
+      "rainforest",
+      "treetops",
+      "nocturnal",
+      "central america",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kinkaju",
+      "kicker": "Mamalia · Keluarga rakun",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "0,8–1,1 m"
+        },
+        {
+          "label": "Berat",
+          "value": "1,4–4,6 kg"
+        },
+        {
+          "label": "Ekor",
+          "value": "melilit"
+        },
+        {
+          "label": "Lidah maks",
+          "value": "13 cm"
+        }
+      ],
+      "habitat": "Kanopi hutan hujan dari Meksiko selatan hingga Brasil.",
+      "diet": "Terutama buah matang, plus nektar dan sedikit serangga, dijilat dengan lidah panjang.",
+      "facts": [
+        "Kakinya bisa diputar ke belakang, jadi ia turun dari pohon dengan kepala di depan semudah naik.",
+        "Lidahnya hingga 13 cm, pas untuk menjilat nektar dari bunga."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

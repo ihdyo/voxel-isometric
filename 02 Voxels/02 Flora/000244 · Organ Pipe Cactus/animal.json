@@ -1,0 +1,192 @@
+{
+  "code": "000244",
+  "common": "Organ Pipe Cactus",
+  "scientific": "Stenocereus thurberi",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#4F8A5A",
+      "dark": "#2E5E3E",
+      "spine": "#3A3A30",
+      "bloom": "#F2E0EE"
+    },
+    "background": "#FEC4BE",
+    "background_name": "coral",
+    "background_oklch": [
+      0.871,
+      0.067,
+      25.3
+    ],
+    "accent": null,
+    "why": "The coral is the complement of the body colour, so the model pops against it.",
+    "size": {
+      "real_m": 5.0,
+      "measure": "height 3–7 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Cactus · Cactus family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Caryophyllales",
+      "family": "Cactaceae",
+      "genus": "Stenocereus",
+      "species": "S. thurberi"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "3–7 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "100+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Arms",
+        "value": "many",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "at night",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Sonoran Desert of southern Arizona and northern Mexico.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun and rare rain; it grows many ribbed stems straight up from the base.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It grows many ribbed arms from the base, like the pipes of a church organ.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its flowers open only at night, when bats and moths come for the nectar.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Stenocereus thurberi: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Stenocereus%20thurberi",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Stenocereus thurberi: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Stenocereus%20thurberi&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "organ pipe cactus",
+      "stenocereus thurberi",
+      "cactus",
+      "desert",
+      "sonoran",
+      "columns",
+      "arizona",
+      "succulent",
+      "plant"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kaktus Pipa Organ",
+      "kicker": "Kaktus · Keluarga kaktus",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "3–7 m"
+        },
+        {
+          "label": "Usia",
+          "value": "100+ tahun"
+        },
+        {
+          "label": "Lengan",
+          "value": "banyak"
+        },
+        {
+          "label": "Mekar",
+          "value": "malam"
+        }
+      ],
+      "habitat": "Gurun Sonora di Arizona selatan dan Meksiko utara.",
+      "diet": "Matahari dan hujan langka; ia menumbuhkan banyak batang beralur lurus dari pangkal.",
+      "facts": [
+        "Ia menumbuhkan banyak lengan beralur dari pangkal, seperti pipa organ gereja.",
+        "Bunganya hanya mekar pada malam hari, saat kelelawar dan ngengat datang mencari nektar."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

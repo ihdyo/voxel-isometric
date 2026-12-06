@@ -1,0 +1,192 @@
+{
+  "code": "000269",
+  "common": "Lavender",
+  "scientific": "Lavandula angustifolia",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "bloom": "#8A6AC9",
+      "leaf": "#8AA878",
+      "stem": "#6A8A58",
+      "dark": "#5A3A9A"
+    },
+    "background": "#DBD89E",
+    "background_name": "butter yellow",
+    "background_oklch": [
+      0.871,
+      0.076,
+      105.4
+    ],
+    "accent": null,
+    "why": "The butter yellow is the complement of the bloom colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.6,
+      "measure": "height 40–80 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Shrub · Mint family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Lamiales",
+      "family": "Lamiaceae",
+      "genus": "Lavandula",
+      "species": "L. angustifolia"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "40–80 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "10+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "summer",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Scent",
+        "value": "calming",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Sunny, dry hillsides of the western Mediterranean; grown in fields and gardens worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Full sun and dry, gritty soil; it dislikes wet feet.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its tiny purple flowers are packed with fragrant oil, loved by bees and used in soaps and sachets.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Rows of lavender in bloom make purple stripes across the fields of Provence, in France.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Lavandula angustifolia: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Lavandula%20angustifolia",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Lavandula angustifolia: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Lavandula%20angustifolia&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "lavender",
+      "lavandula angustifolia",
+      "lavandula",
+      "purple flower",
+      "provence",
+      "herb",
+      "garden",
+      "plant",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Lavender",
+      "kicker": "Perdu · Keluarga mint",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "40–80 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "10+ tahun"
+        },
+        {
+          "label": "Mekar",
+          "value": "panas"
+        },
+        {
+          "label": "Aroma",
+          "value": "harum"
+        }
+      ],
+      "habitat": "Lereng kering cerah di Mediterania barat; ditanam di ladang dan taman di seluruh dunia.",
+      "diet": "Matahari penuh dan tanah kering berkerikil; ia tak suka akar tergenang.",
+      "facts": [
+        "Bunga ungu mungilnya penuh minyak wangi, disukai lebah dan dipakai dalam sabun dan kantong wewangian.",
+        "Barisan lavender yang mekar membuat garis ungu di ladang Provence, Prancis."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

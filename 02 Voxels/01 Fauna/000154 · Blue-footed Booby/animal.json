@@ -1,0 +1,192 @@
+{
+  "code": "000154",
+  "common": "Blue-footed Booby",
+  "scientific": "Sula nebouxii",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "back": "#8A6B52",
+      "belly": "#F7F3EA",
+      "feet": "#2D8FE0",
+      "bill": "#8DA0B5"
+    },
+    "background": "#EBD19C",
+    "background_name": "honey gold",
+    "background_oklch": [
+      0.87,
+      0.075,
+      84.7
+    ],
+    "accent": null,
+    "why": "The honey gold of sunlit Galápagos sand; it sets off the blue feet and the brown back.",
+    "size": {
+      "real_m": 0.8,
+      "measure": "length 76–84 cm; wingspan 1.5 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "flap"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Bird · Booby family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Aves",
+      "order": "Suliformes",
+      "family": "Sulidae",
+      "genus": "Sula",
+      "species": "S. nebouxii"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "76–84 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Wingspan",
+        "value": "1.5 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "1.3–1.6 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~17 yrs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Tropical Pacific coasts and islands from Mexico to Peru, including the Galápagos.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Fish such as sardines and anchovies, caught in plunge dives.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "A male shows off his bright blue feet in a high-stepping dance to impress a mate.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "The bluer the feet, the healthier the bird, so females pick the bluest boys.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Sula nebouxii: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Sula+nebouxii",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Sula nebouxii: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Sula%20nebouxii&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "blue-footed booby",
+      "sula nebouxii",
+      "booby",
+      "seabird",
+      "blue feet",
+      "galapagos",
+      "tropical bird",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Booby Kaki Biru",
+      "kicker": "Burung · Keluarga booby",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "76–84 cm"
+        },
+        {
+          "label": "Rentang",
+          "value": "1,5 m"
+        },
+        {
+          "label": "Berat",
+          "value": "1,3–1,6 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "~17 tahun"
+        }
+      ],
+      "habitat": "Pantai dan pulau Pasifik tropis dari Meksiko hingga Peru, termasuk Galápagos.",
+      "diet": "Ikan seperti sarden dan teri, ditangkap dengan menukik.",
+      "facts": [
+        "Si jantan memamerkan kaki birunya dalam tarian melangkah tinggi untuk memikat betina.",
+        "Makin biru kakinya, makin sehat burungnya, jadi betina memilih jantan yang paling biru."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

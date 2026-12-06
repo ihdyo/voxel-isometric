@@ -1,0 +1,192 @@
+{
+  "code": "000278",
+  "common": "Peony",
+  "scientific": "Paeonia lactiflora",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "bloom": "#F2A0C0",
+      "leaf": "#4F9A5A",
+      "centre": "#F2C82A",
+      "dark": "#C9508A"
+    },
+    "background": "#A9E4C3",
+    "background_name": "mint",
+    "background_oklch": [
+      0.87,
+      0.076,
+      159.8
+    ],
+    "accent": null,
+    "why": "The mint is the complement of the bloom colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.8,
+      "measure": "height 60–100 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Flower · Peony family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Saxifragales",
+      "family": "Paeoniaceae",
+      "genus": "Paeonia",
+      "species": "P. lactiflora"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "60–100 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "50+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "spring",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Flower",
+        "value": "to 20 cm",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Meadows and woodland edges of China and Siberia; a favourite in gardens worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun, cold winters and rich soil; it comes back each spring from thick roots.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "A single peony plant can bloom for more than 50 years, returning each spring from its roots.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "In China it's a flower of good fortune, loved in art for centuries.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Paeonia lactiflora: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Paeonia%20lactiflora",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Paeonia lactiflora: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Paeonia%20lactiflora&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "peony",
+      "paeonia lactiflora",
+      "paeonia",
+      "pink flower",
+      "ruffled flower",
+      "spring",
+      "garden",
+      "plant",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Peoni",
+      "kicker": "Bunga · Keluarga peoni",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "60–100 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "50+ tahun"
+        },
+        {
+          "label": "Mekar",
+          "value": "semi"
+        },
+        {
+          "label": "Bunga",
+          "value": "20 cm"
+        }
+      ],
+      "habitat": "Padang rumput dan tepi hutan di Tiongkok dan Siberia; favorit taman di seluruh dunia.",
+      "diet": "Matahari, musim dingin, dan tanah subur; ia tumbuh kembali tiap semi dari akar tebal.",
+      "facts": [
+        "Satu tanaman peoni bisa mekar lebih dari 50 tahun, kembali tiap musim semi dari akarnya.",
+        "Di Tiongkok ia bunga keberuntungan, dicintai dalam seni selama berabad-abad."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

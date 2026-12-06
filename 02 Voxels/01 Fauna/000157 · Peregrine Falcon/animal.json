@@ -1,0 +1,192 @@
+{
+  "code": "000157",
+  "common": "Peregrine Falcon",
+  "scientific": "Falco peregrinus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "back": "#4B5563",
+      "breast": "#F2E9DA",
+      "mask": "#1F2326",
+      "beak": "#F2C230"
+    },
+    "background": "#AEDBFE",
+    "background_name": "sky cornflower",
+    "background_oklch": [
+      0.871,
+      0.068,
+      241.9
+    ],
+    "accent": null,
+    "why": "The cornflower of open sky; it sets off the back so the model stands out.",
+    "size": {
+      "real_m": 0.6,
+      "measure": "length 34–58 cm; wingspan 74–120 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "flap"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Bird · Falcon family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Aves",
+      "order": "Falconiformes",
+      "family": "Falconidae",
+      "genus": "Falco",
+      "species": "F. peregrinus"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "34–58 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Wingspan",
+        "value": "74–120 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "0.6–1.5 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Dive speed",
+        "value": "320 km/h",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Cliffs and city towers on every continent except Antarctica.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Medium-sized birds, caught in mid-air at the end of a fast dive.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It is the fastest animal on Earth, reaching over 320 km/h in a hunting dive.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It nests on skyscrapers and bridges in many cities, where it hunts pigeons.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Falco peregrinus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Falco+peregrinus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Falco peregrinus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Falco%20peregrinus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "peregrine falcon",
+      "falco peregrinus",
+      "falcon",
+      "fastest animal",
+      "raptor",
+      "bird of prey",
+      "wildlife",
+      "speed"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Alap-alap Peregrin",
+      "kicker": "Burung · Keluarga alap-alap",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "34–58 cm"
+        },
+        {
+          "label": "Rentang",
+          "value": "74–120 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "0,6–1,5 kg"
+        },
+        {
+          "label": "Menukik",
+          "value": "320 km/jam"
+        }
+      ],
+      "habitat": "Tebing dan menara kota di setiap benua kecuali Antartika.",
+      "diet": "Burung berukuran sedang, ditangkap di udara di ujung tukikan cepat.",
+      "facts": [
+        "Ia hewan tercepat di Bumi, mencapai lebih dari 320 km/jam saat menukik berburu.",
+        "Ia bersarang di gedung pencakar langit dan jembatan di banyak kota, tempat ia berburu merpati."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

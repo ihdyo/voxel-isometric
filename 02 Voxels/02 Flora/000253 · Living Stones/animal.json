@@ -1,0 +1,192 @@
+{
+  "code": "000253",
+  "common": "Living Stones",
+  "scientific": "Lithops lesliei",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "stone": "#A8957A",
+      "mark": "#6A5A48",
+      "bloom": "#F7F4E8",
+      "ground": "#C9B898"
+    },
+    "background": "#B5D8FE",
+    "background_name": "cornflower",
+    "background_oklch": [
+      0.87,
+      0.065,
+      250.7
+    ],
+    "accent": null,
+    "why": "The cornflower is the complement of the stone colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.03,
+      "measure": "height 2–3 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Plant · Succulent",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Caryophyllales",
+      "family": "Aizoaceae",
+      "genus": "Lithops",
+      "species": "L. lesliei"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "2–3 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "20+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "two",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "autumn",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Stony flats and rocky ground of southern Africa, especially South Africa and Botswana.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun and very little rain; each year a new pair of leaves grows out of the old pair.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It looks just like a pebble, which hides it from thirsty animals in its stony home.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Each plant has just two fat leaves, and a white or yellow flower pops up between them.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Lithops lesliei: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Lithops%20lesliei",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Lithops lesliei: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Lithops%20lesliei&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "living stones",
+      "lithops lesliei",
+      "lithops",
+      "pebble plant",
+      "succulent",
+      "south africa",
+      "plant",
+      "camouflage"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory; check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Batu Hidup",
+      "kicker": "Tanaman · Sukulen",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "2–3 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "20+ tahun"
+        },
+        {
+          "label": "Daun",
+          "value": "dua"
+        },
+        {
+          "label": "Mekar",
+          "value": "gugur"
+        }
+      ],
+      "habitat": "Dataran berbatu dan tanah berkerikil di Afrika bagian selatan, terutama Afrika Selatan dan Botswana.",
+      "diet": "Matahari dan hujan sangat sedikit; tiap tahun sepasang daun baru tumbuh dari pasangan lama.",
+      "facts": [
+        "Ia mirip kerikil, yang menyembunyikannya dari hewan yang kehausan di rumah berbatunya.",
+        "Setiap tanaman hanya punya dua daun gemuk, dan bunga putih atau kuning muncul di antaranya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

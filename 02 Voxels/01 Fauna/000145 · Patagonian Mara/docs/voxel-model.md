@@ -1,0 +1,59 @@
+# 000145 · Patagonian Mara · voxel brief
+
+*Dolichotis patagonum* · **Category: fauna** · attach this file together with `_for human_/key-prompt.md` to write `blender/model.py`.
+
+## Palette (must match `animal.json → look.palette`; the first key is the main colour)
+
+| Key | Colour (#RRGGBB) | Where |
+|---|---|---|
+| `coat` | `#9A8268` | back and flanks |
+| `belly` | `#F2E8D8` | belly, chest and the rump patch |
+| `dark` | `#4A3E34` | the dark back stripe and feet |
+| `eye` | `#1A120D` | eyes |
+
+Background (not modelled): `#E3D59C` (steppe butter yellow): OKLCH lightness 0.871, chroma 0.075, hue 96.0: The butter yellow of dry steppe; it sets off the coat so the model stands out.
+
+## Size and pose
+
+- Size: the longest side is the length; budget 22–30 voxels (target 26) from the real size 0.8 m (head-and-body 69–75 cm). Width odd, centred on y = 0. The posed size (W × D × H) is filled in once the model is built.
+- Pose: see Personality and pose. Head towards +X, feet on z = 0 in the rest pose, left flank at −Y; modelled symmetric, mirrored, then posed at the joints.
+- Rig plan: `walker` (pose, idle, walk).
+
+## Personality, pose and expression
+
+- Personality: graceful, shy and bouncy.
+- Pose: Bounding with the long legs stretched and the head turned to the camera, the white rump flashing.
+- Expression: eyes (a white eye with the pupil on the inner side, or a dark eye with a glint), a brow strip for the mood and a flat mouth, all painted on the head and its snout, never extruded.
+
+## Motion (every item is rigged and animated; set in `animal.json → motion`)
+
+- Plan: walker; actions: `pose`, `idle`, `walk`.
+- Sections the rig drives (named from `vf_standards.SECTION_STEMS`, as in `_for human_/key-prompt.md` Part B): body, head, muzzle, ear_l, leg_fl, leg_hl, tail, tail_tip.
+- Done when `vf.py preview` (or `vf.py rig`) reports rig check PASS and the loops look right.
+
+## Proportions (a starting guide before the model exists; the inclusive voxel ranges are filled in once it is built)
+
+| Part | Guide |
+|---|---|
+| body | one big box, about 40–45 % of the longest side long and 25–30 % of it tall |
+| head | one big box high on the front of the body, as wide as the body or nearly, about a quarter of the length |
+| muzzle | a smaller box on the head's front; the nose is a dark row on its top front edge |
+| ear_l | small blocks on the head's top corners, mirrored to `ear_r` |
+| leg_fl, leg_hl | thick pillars, 3 × 3 or thicker, all four reaching z = 0; add a shin (`shin_fl`, `shin_hl`) when a leg is longer than about 8 voxels |
+| tail, tail_tip | one or two blocks from the rump, raised or curled in the pose |
+| this animal | long legs: each leg a thigh plus a shin with a knee |
+
+## Recognisable features (in order of importance)
+
+1. hare-like long legs
+2. plain grey-brown coat
+3. white rump patch
+4. round dark eyes
+5. short ears
+
+## Colour map
+
+- `coat`: back and flanks
+- `belly`: belly, chest and the rump patch
+- `dark`: the dark back stripe and feet
+- `eye`: eyes

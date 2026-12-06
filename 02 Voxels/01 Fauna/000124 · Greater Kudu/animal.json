@@ -1,0 +1,193 @@
+{
+  "code": "000124",
+  "common": "Greater Kudu",
+  "scientific": "Tragelaphus strepsiceros",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#8A8378",
+      "stripe": "#F2EEE5",
+      "dark": "#3B342D",
+      "horn": "#B89F6E"
+    },
+    "background": "#BDE1B1",
+    "background_name": "woodland leaf green",
+    "background_oklch": [
+      0.871,
+      0.075,
+      137.9
+    ],
+    "accent": null,
+    "why": "The leaf green of woodland shade; it sets off the coat so the model stands out.",
+    "size": {
+      "real_m": 2.6,
+      "measure": "shoulder height 1–1.5 m; head-and-body 1.85–2.45 m plus a tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk",
+      "reach"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Antelope family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Artiodactyla",
+      "family": "Bovidae",
+      "genus": "Tragelaphus",
+      "species": "T. strepsiceros"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Shoulder",
+        "value": "1–1.5 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "120–315 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Horn length",
+        "value": "up to 1.8 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "7–8 yrs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Woodland, bush and rocky hills of eastern and southern Africa.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Leaves, shoots and herbs; it browses on bushes more than it grazes.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "A male's spiral horns, if stretched straight, can be almost 2 m long.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It can clear a fence 2 m high, and it freezes still to melt into the bush.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Tragelaphus strepsiceros: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Tragelaphus+strepsiceros",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Tragelaphus strepsiceros: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Tragelaphus%20strepsiceros&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "greater kudu",
+      "tragelaphus strepsiceros",
+      "antelope",
+      "spiral horns",
+      "savanna",
+      "africa",
+      "wildlife",
+      "kudu"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kudu Besar",
+      "kicker": "Mamalia · Keluarga antelop",
+      "stats": [
+        {
+          "label": "Bahu",
+          "value": "1–1,5 m"
+        },
+        {
+          "label": "Berat",
+          "value": "120–315 kg"
+        },
+        {
+          "label": "Tanduk maks",
+          "value": "1,8 m"
+        },
+        {
+          "label": "Usia",
+          "value": "7–8 tahun"
+        }
+      ],
+      "habitat": "Hutan, semak, dan bukit berbatu di Afrika timur dan selatan.",
+      "diet": "Daun, tunas, dan herba; ia lebih sering memakan semak daripada merumput.",
+      "facts": [
+        "Tanduk spiral jantan, jika diluruskan, bisa hampir 2 m panjangnya.",
+        "Ia bisa melompati pagar setinggi 2 m, dan membeku diam agar menyatu dengan semak."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

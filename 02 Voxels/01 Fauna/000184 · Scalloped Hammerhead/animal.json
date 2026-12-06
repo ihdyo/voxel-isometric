@@ -1,0 +1,196 @@
+{
+  "code": "000184",
+  "common": "Scalloped Hammerhead",
+  "scientific": "Sphyrna lewini",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#7E8A96",
+      "belly": "#F2F2EE",
+      "fin": "#5A6670",
+      "eye": "#1A1A1E"
+    },
+    "background": "#A9DCFE",
+    "background_name": "ocean cornflower",
+    "background_oklch": [
+      0.871,
+      0.071,
+      237.8
+    ],
+    "accent": null,
+    "why": "The cornflower of open ocean water; it sets off the body so the model stands out.",
+    "size": {
+      "real_m": 3.0,
+      "measure": "length 2.5–3.5 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "swimmer",
+    "actions": [
+      "pose",
+      "idle",
+      "swim",
+      "yawn"
+    ],
+    "options": {
+      "tail_side": 1
+    },
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Fish · Shark",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Chondrichthyes",
+      "order": "Carcharhiniformes",
+      "family": "Sphyrnidae",
+      "genus": "Sphyrna",
+      "species": "S. lewini"
+    },
+    "conservation": {
+      "code": "CR",
+      "status": "Critically Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "2.5–3.5 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "80–150 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "20–30 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Pups",
+        "value": "15–30",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Warm coastal waters and continental shelves worldwide; pups stay in shallow nurseries.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Fish, squid, octopus and rays, including stingrays pinned against the seabed.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its wide, flat head works like a metal detector, sensing the faint electric pulses of buried prey.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Hundreds gather in schools by day around seamounts, then spread out to hunt alone at night.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Sphyrna lewini: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Sphyrna+lewini",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Sphyrna lewini: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Sphyrna%20lewini&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "scalloped hammerhead",
+      "sphyrna lewini",
+      "hammerhead",
+      "shark",
+      "ocean",
+      "fish",
+      "wildlife",
+      "endangered"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Hiu Martil Bergerigi",
+      "kicker": "Ikan · Hiu",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "2,5–3,5 m"
+        },
+        {
+          "label": "Berat",
+          "value": "80–150 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "20–30 tahun"
+        },
+        {
+          "label": "Anak",
+          "value": "15–30"
+        }
+      ],
+      "habitat": "Perairan pantai hangat dan paparan benua di seluruh dunia; anaknya tinggal di perairan dangkal.",
+      "diet": "Ikan, cumi, gurita, dan pari, termasuk pari yang ditekan ke dasar laut.",
+      "facts": [
+        "Kepalanya yang lebar dan pipih bekerja seperti detektor logam, merasakan denyut listrik lemah mangsa yang terkubur.",
+        "Ratusan berkumpul bergerombol di siang hari di sekitar gunung laut, lalu berburu sendiri-sendiri di malam hari."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "code": "000126",
+  "common": "Alpine Ibex",
+  "scientific": "Capra ibex",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#8C7A63",
+      "light": "#D8CCB8",
+      "dark": "#352A22",
+      "horn": "#B7A07A"
+    },
+    "background": "#BCD6FD",
+    "background_name": "mountain periwinkle",
+    "background_oklch": [
+      0.87,
+      0.061,
+      258.4
+    ],
+    "accent": null,
+    "why": "The periwinkle of high mountain air; it sets off the coat so the model stands out.",
+    "size": {
+      "real_m": 1.8,
+      "measure": "head-and-body 1.2–1.7 m plus a 0.15 m tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Goat family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Artiodactyla",
+      "family": "Bovidae",
+      "genus": "Capra",
+      "species": "C. ibex"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "increasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "1.2–1.7 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "35–120 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Horns",
+        "value": "up to 1 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "10–14 yrs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Steep rocky slopes and alpine meadows of the Alps, 1,600–3,200 m up.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Grasses, herbs, flowers and leaves; it also licks salty rock.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its split hooves have rubbery soft centres that grip like climbing shoes on near-vertical rock.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Males clash their curved horns in head-on duels, and the horns grow a new ridge every year.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Capra ibex: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Capra+ibex",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Capra ibex: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Capra%20ibex&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "alpine ibex",
+      "capra ibex",
+      "wild goat",
+      "alpine",
+      "mountain goat",
+      "horns",
+      "alps",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Ibeks Alpen",
+      "kicker": "Mamalia · Keluarga kambing",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "1,2–1,7 m"
+        },
+        {
+          "label": "Berat",
+          "value": "35–120 kg"
+        },
+        {
+          "label": "Tanduk",
+          "value": "hingga 1 m"
+        },
+        {
+          "label": "Usia",
+          "value": "10–14 tahun"
+        }
+      ],
+      "habitat": "Lereng berbatu curam dan padang rumput alpin di Pegunungan Alpen, 1.600–3.200 m.",
+      "diet": "Rumput, herba, bunga, dan daun; ia juga menjilat batu yang asin.",
+      "facts": [
+        "Kukunya yang terbelah punya pusat karet lunak yang mencengkeram seperti sepatu panjat di batu nyaris tegak.",
+        "Si jantan beradu tanduk melengkung secara langsung, dan tandukya menambah satu ruas tiap tahun."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,6 +1,7 @@
 # 01 Fauna · one folder per species
 
-Category `fauna` (collection **Voxel Fauna**): isometric voxel animals, `000001 · Red Fox` ... `000100 · Hercules Beetle`.
+Category `fauna` (collection **Voxel Fauna**): isometric voxel animals, `000001 · Red Fox` ... `000100 · Hercules Beetle` (volume 1), then `000102 · Leopard` ... `000201 · Common Cuttlefish` (volume 2:
+records only since 2026-12-06, no models yet; `000101` is the first plant, in `02 Flora/`).
 The code is one running six-digit number across the whole library (`02 Voxels/README.md`). Make a new animal only with
 
 ```powershell

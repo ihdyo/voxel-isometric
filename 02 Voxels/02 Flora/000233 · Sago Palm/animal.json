@@ -1,0 +1,193 @@
+{
+  "code": "000233",
+  "common": "Sago Palm",
+  "scientific": "Cycas revoluta",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "frond": "#2E7A3A",
+      "trunk": "#6A5A48",
+      "seed": "#E8742A",
+      "new": "#8AC25A"
+    },
+    "background": "#FEC3C2",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.87,
+      0.068,
+      19.7
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the frond colour, so the model pops against it.",
+    "size": {
+      "real_m": 2.0,
+      "measure": "height 1–3 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Cycad · Cycad family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Cycadopsida",
+      "order": "Cycadales",
+      "family": "Cycadaceae",
+      "genus": "Cycas",
+      "species": "C. revoluta"
+    },
+    "conservation": {
+      "code": "NT",
+      "status": "Near Threatened",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "1–3 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "100+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Growth",
+        "value": "very slow",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Age",
+        "value": "dino era",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rocky coasts and hillsides of southern Japan; a popular garden plant worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun, warmth and well-drained soil; it grows very slowly, a few leaves a year.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It's not a true palm: cycads are ancient plants that grew in the age of dinosaurs.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Every part of it, especially the seeds, is poisonous to pets and people.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Cycas revoluta: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Cycas%20revoluta",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Cycas revoluta: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Cycas%20revoluta&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "sago palm",
+      "cycas revoluta",
+      "cycad",
+      "cycas",
+      "garden plant",
+      "fronds",
+      "plant",
+      "japan",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory: check the Red List. It is a cycad, not a true palm."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Sagu Kipas",
+      "kicker": "Sikas · Keluarga sikas",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "1–3 m"
+        },
+        {
+          "label": "Usia",
+          "value": "100+ tahun"
+        },
+        {
+          "label": "Tumbuh",
+          "value": "lambat"
+        },
+        {
+          "label": "Umur jenis",
+          "value": "era dino"
+        }
+      ],
+      "habitat": "Pantai dan lereng berbatu di Jepang selatan; tanaman taman populer di seluruh dunia.",
+      "diet": "Matahari, hangat, dan tanah berdrainase baik; ia tumbuh sangat lambat, beberapa daun setahun.",
+      "facts": [
+        "Ia bukan palem sejati: sikas adalah tumbuhan purba yang hidup di zaman dinosaurus.",
+        "Setiap bagiannya, terutama bijinya, beracun bagi hewan peliharaan dan manusia."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

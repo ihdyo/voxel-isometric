@@ -1,0 +1,193 @@
+{
+  "code": "000289",
+  "common": "Boston Fern",
+  "scientific": "Nephrolepis exaltata",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "frond": "#4F9A4A",
+      "light": "#8AC25A",
+      "dark": "#2E6A3A",
+      "stem": "#7A6A4A"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the frond colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.8,
+      "measure": "height 0.5–1 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Fern · Sword fern family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Polypodiopsida",
+      "order": "Polypodiales",
+      "family": "Lomariopsidaceae",
+      "genus": "Nephrolepis",
+      "species": "N. exaltata"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "0.5–1 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "10+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Fronds",
+        "value": "arching",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Seeds",
+        "value": "none",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Humid forests and swamps of the tropics; a classic houseplant and hanging basket worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Bright indirect light and humid air; it likes damp, rich soil.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It has no flowers or seeds: it makes dust-like spores on the backs of its fronds.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its long, arching fronds cascade out of hanging baskets like a green fountain.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Nephrolepis exaltata: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Nephrolepis%20exaltata",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Nephrolepis exaltata: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Nephrolepis%20exaltata&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "boston fern",
+      "nephrolepis exaltata",
+      "fern",
+      "nephrolepis",
+      "houseplant",
+      "hanging plant",
+      "plant",
+      "green",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status not recalled with confidence: check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Paku Boston",
+      "kicker": "Paku · Keluarga paku pedang",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "0,5–1 m"
+        },
+        {
+          "label": "Usia",
+          "value": "10+ tahun"
+        },
+        {
+          "label": "Daun",
+          "value": "melengkung"
+        },
+        {
+          "label": "Biji",
+          "value": "tidak ada"
+        }
+      ],
+      "habitat": "Hutan lembap dan rawa tropis; tanaman hias klasik dan keranjang gantung di seluruh dunia.",
+      "diet": "Cahaya terang tidak langsung dan udara lembap; ia suka tanah basah dan kaya.",
+      "facts": [
+        "Ia tak punya bunga atau biji: ia membuat spora sehalus debu di punggung daunnya.",
+        "Daunnya yang panjang melengkung mengalir dari keranjang gantung seperti air mancur hijau."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

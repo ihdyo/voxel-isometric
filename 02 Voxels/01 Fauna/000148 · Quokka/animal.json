@@ -1,0 +1,191 @@
+{
+  "code": "000148",
+  "common": "Quokka",
+  "scientific": "Setonix brachyurus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "fur": "#9A7656",
+      "belly": "#E3C9A6",
+      "dark": "#4A3626",
+      "eye": "#1A110C"
+    },
+    "background": "#9AE2F2",
+    "background_name": "coastal sky blue",
+    "background_oklch": [
+      0.871,
+      0.075,
+      213.1
+    ],
+    "accent": null,
+    "why": "The sky blue of a sunny coast; it sets off the fur so the model stands out.",
+    "size": {
+      "real_m": 0.8,
+      "measure": "head-and-body 40–54 cm plus a 25–30 cm tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "hopper",
+    "actions": [
+      "pose",
+      "idle",
+      "hop"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Marsupial",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Diprotodontia",
+      "family": "Macropodidae",
+      "genus": "Setonix",
+      "species": "S. brachyurus"
+    },
+    "conservation": {
+      "code": "VU",
+      "status": "Vulnerable",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "40–54 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "2.5–5 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~10 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Tail",
+        "value": "25–30 cm",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Forests and swamps of south-western Australia and Rottnest Island.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Grasses, leaves, stems and bark, eaten mostly at night.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "People call it the happiest animal in the world because its face looks like a smile.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It stores fat in its tail to get through dry times.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Setonix brachyurus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Setonix+brachyurus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Setonix brachyurus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Setonix%20brachyurus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "quokka",
+      "setonix brachyurus",
+      "marsupial",
+      "smile",
+      "happiest animal",
+      "rottnest island",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Quokka",
+      "kicker": "Mamalia · Marsupial",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "40–54 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "2,5–5 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "~10 tahun"
+        },
+        {
+          "label": "Ekor",
+          "value": "25–30 cm"
+        }
+      ],
+      "habitat": "Hutan dan rawa di Australia barat daya dan Pulau Rottnest.",
+      "diet": "Rumput, daun, batang, dan kulit kayu, dimakan sebagian besar pada malam hari.",
+      "facts": [
+        "Orang menyebutnya hewan paling bahagia di dunia karena wajahnya tampak tersenyum.",
+        "Ia menyimpan lemak di ekornya untuk melewati masa kering."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

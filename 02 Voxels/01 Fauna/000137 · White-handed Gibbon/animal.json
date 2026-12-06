@@ -1,0 +1,192 @@
+{
+  "code": "000137",
+  "common": "White-handed Gibbon",
+  "scientific": "Hylobates lar",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "fur": "#2B2420",
+      "hand": "#F4EEDF",
+      "face": "#1A1412",
+      "eye": "#C9962A"
+    },
+    "background": "#A8E4C5",
+    "background_name": "rainforest mint",
+    "background_oklch": [
+      0.869,
+      0.075,
+      161.8
+    ],
+    "accent": null,
+    "why": "The mint of the rainforest canopy; it sets off the fur so the model stands out.",
+    "size": {
+      "real_m": 0.9,
+      "measure": "body height 45–65 cm; arms long",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Gibbon family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Primates",
+      "family": "Hylobatidae",
+      "genus": "Hylobates",
+      "species": "H. lar"
+    },
+    "conservation": {
+      "code": "EN",
+      "status": "Endangered",
+      "assessed": "",
+      "trend": "decreasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "45–65 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "4–8 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~25 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Song",
+        "value": "duets",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rainforests of Thailand, Malaysia and Sumatra, high in the canopy.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Ripe fruit, young leaves, flowers and insects.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "A pair sings a loud duet at dawn that can be heard a kilometre or more away.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It swings through the trees arm over arm, which is called brachiation.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Hylobates lar: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Hylobates+lar",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Hylobates lar: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Hylobates%20lar&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "white-handed gibbon",
+      "hylobates lar",
+      "gibbon",
+      "ape",
+      "primate",
+      "rainforest",
+      "southeast asia",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Owa Tangan Putih",
+      "kicker": "Mamalia · Keluarga owa",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "45–65 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "4–8 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "~25 tahun"
+        },
+        {
+          "label": "Nyanyian",
+          "value": "duet"
+        }
+      ],
+      "habitat": "Hutan hujan di Thailand, Malaysia, dan Sumatra, tinggi di kanopi.",
+      "diet": "Buah matang, daun muda, bunga, dan serangga.",
+      "facts": [
+        "Sepasang owa bernyanyi duet keras saat fajar yang terdengar hingga sekilometer lebih.",
+        "Ia berayun di pepohonan dari lengan ke lengan, yang disebut brakiasi."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

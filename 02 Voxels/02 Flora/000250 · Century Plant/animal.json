@@ -1,0 +1,192 @@
+{
+  "code": "000250",
+  "common": "Century Plant",
+  "scientific": "Agave americana",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#6A9A8A",
+      "edge": "#E8D8A0",
+      "tip": "#5A4A3A",
+      "stalk": "#9AB060"
+    },
+    "background": "#FEC4BE",
+    "background_name": "coral",
+    "background_oklch": [
+      0.871,
+      0.067,
+      25.3
+    ],
+    "accent": null,
+    "why": "The coral is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 2.0,
+      "measure": "height 1.5–2 m; the flower spike up to 8 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Plant · Succulent",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Asparagales",
+      "family": "Asparagaceae",
+      "genus": "Agave",
+      "species": "A. americana"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "1.5–2 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Spike",
+        "value": "up to 8 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "once",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "10–30 yrs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Dry, rocky lands of Mexico; planted in dry gardens and hillsides worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun and gritty soil; its thick leaves store water for dry years.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Despite the name it blooms after 10 to 30 years, sends up a giant flower spike, then dies.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Agave leaves give fibre for rope and cloth, and sap used to make drinks like pulque and tequila's relatives.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Agave americana: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Agave%20americana",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Agave americana: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Agave%20americana&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "century plant",
+      "agave americana",
+      "agave",
+      "succulent",
+      "desert",
+      "plant",
+      "spiky",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status not recalled with confidence: check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Agave Amerika",
+      "kicker": "Tanaman · Sukulen",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "1,5–2 m"
+        },
+        {
+          "label": "Tangkai",
+          "value": "maks 8 m"
+        },
+        {
+          "label": "Mekar",
+          "value": "sekali"
+        },
+        {
+          "label": "Usia",
+          "value": "10–30 thn"
+        }
+      ],
+      "habitat": "Lahan berbatu kering di Meksiko; ditanam di taman dan lereng kering di seluruh dunia.",
+      "diet": "Matahari dan tanah berkerikil; daunnya yang tebal menyimpan air untuk tahun kering.",
+      "facts": [
+        "Meski bernama 'abad', ia mekar setelah 10–30 tahun, mengeluarkan tangkai bunga raksasa, lalu mati.",
+        "Daun agave memberi serat untuk tali dan kain, dan getahnya dibuat minuman seperti pulque, kerabat tekila."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

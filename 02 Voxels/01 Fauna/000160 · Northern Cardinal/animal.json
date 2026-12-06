@@ -1,0 +1,192 @@
+{
+  "code": "000160",
+  "common": "Northern Cardinal",
+  "scientific": "Cardinalis cardinalis",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#D6283A",
+      "mask": "#1A1412",
+      "bill": "#F08A4B",
+      "wing": "#B5483C"
+    },
+    "background": "#B6E2B6",
+    "background_name": "forest leaf green",
+    "background_oklch": [
+      0.87,
+      0.076,
+      144.9
+    ],
+    "accent": null,
+    "why": "The leaf green of forest leaves; it sets off the body so the model stands out.",
+    "size": {
+      "real_m": 0.25,
+      "measure": "length 21–23 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "flap"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Bird · Cardinal family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Aves",
+      "order": "Passeriformes",
+      "family": "Cardinalidae",
+      "genus": "Cardinalis",
+      "species": "C. cardinalis"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "21–23 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "33–65 g",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~3 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Song",
+        "value": "both sexes",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Woodland edges, gardens and wetlands of eastern North America.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Seeds, grains, fruit and insects, cracked with its thick bill.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Both males and females sing, which is rare among songbirds in North America.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "A male's bright red feathers come from the berries and seeds he eats.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Cardinalis cardinalis: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Cardinalis+cardinalis",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Cardinalis cardinalis: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Cardinalis%20cardinalis&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "northern cardinal",
+      "cardinalis cardinalis",
+      "cardinal",
+      "songbird",
+      "red bird",
+      "north america",
+      "garden bird",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kardinal Utara",
+      "kicker": "Burung · Keluarga kardinal",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "21–23 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "33–65 g"
+        },
+        {
+          "label": "Usia",
+          "value": "~3 tahun"
+        },
+        {
+          "label": "Berkicau",
+          "value": "keduanya"
+        }
+      ],
+      "habitat": "Tepi hutan, kebun, dan lahan basah di Amerika Utara bagian timur.",
+      "diet": "Biji, butiran, buah, dan serangga, dipecah dengan paruh tebalnya.",
+      "facts": [
+        "Jantan dan betina sama-sama berkicau, hal langka di antara burung penyanyi Amerika Utara.",
+        "Bulu merah cerah si jantan berasal dari beri dan biji yang ia makan."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

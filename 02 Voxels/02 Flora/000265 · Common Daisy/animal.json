@@ -1,0 +1,192 @@
+{
+  "code": "000265",
+  "common": "Common Daisy",
+  "scientific": "Bellis perennis",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "stem": "#5AAA4A",
+      "petal": "#F7F5EE",
+      "centre": "#F2C82A",
+      "tip": "#E8A0B8"
+    },
+    "background": "#F1C3EC",
+    "background_name": "orchid",
+    "background_oklch": [
+      0.87,
+      0.075,
+      329.8
+    ],
+    "accent": null,
+    "why": "The orchid is the complement of the stem colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.08,
+      "measure": "height 5–10 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Flower · Daisy family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Asterales",
+      "family": "Asteraceae",
+      "genus": "Bellis",
+      "species": "B. perennis"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "5–10 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "5+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Petals",
+        "value": "20–40",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Closes",
+        "value": "at night",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Lawns, meadows and grassy places across Europe; now found across the world.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun, grass-short soil and plenty of mowing; it thrives on lawns.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its name comes from 'day's eye': the flower closes at night and opens again at dawn.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Each 'flower' is really two kinds of tiny flowers: a yellow disc in the middle and white petals around it.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Bellis perennis: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Bellis%20perennis",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Bellis perennis: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Bellis%20perennis&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "common daisy",
+      "bellis perennis",
+      "daisy",
+      "bellis",
+      "lawn flower",
+      "white flower",
+      "spring",
+      "plant",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Aster Daisy",
+      "kicker": "Bunga · Keluarga aster",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "5–10 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "5+ tahun"
+        },
+        {
+          "label": "Kelopak",
+          "value": "20–40"
+        },
+        {
+          "label": "Menutup",
+          "value": "malam"
+        }
+      ],
+      "habitat": "Halaman rumput, padang rumput, dan tempat berumput di Eropa; kini ada di seluruh dunia.",
+      "diet": "Matahari, tanah pendek berumput, dan banyak pemangkasan; ia subur di halaman rumput.",
+      "facts": [
+        "Namanya berasal dari 'mata hari': bunganya menutup di malam hari dan membuka lagi saat fajar.",
+        "Tiap 'bunga' sebenarnya dua jenis bunga kecil: cakram kuning di tengah dan kelopak putih di sekelilingnya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "code": "000138",
+  "common": "Golden Lion Tamarin",
+  "scientific": "Leontopithecus rosalia",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "fur": "#F08A24",
+      "face": "#3A2A20",
+      "light": "#FFC15A",
+      "eye": "#1A110C"
+    },
+    "background": "#A8E4C5",
+    "background_name": "rainforest mint",
+    "background_oklch": [
+      0.869,
+      0.075,
+      161.8
+    ],
+    "accent": null,
+    "why": "The mint of the rainforest canopy; it sets off the fur so the model stands out.",
+    "size": {
+      "real_m": 0.7,
+      "measure": "head-and-body 20–34 cm plus a 31–40 cm tail",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · New World monkey",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Primates",
+      "family": "Callitrichidae",
+      "genus": "Leontopithecus",
+      "species": "L. rosalia"
+    },
+    "conservation": {
+      "code": "EN",
+      "status": "Endangered",
+      "assessed": "",
+      "trend": "increasing",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "20–34 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "0.5–0.7 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~15 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Tail",
+        "value": "31–40 cm",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Coastal Atlantic rainforest of south-eastern Brazil.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Fruit, nectar, insects, frogs and lizards, found with long fingers.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its golden mane makes it look like a tiny lion, but it weighs less than a bag of sugar.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Conservation work brought it back from the brink, a real success story.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Leontopithecus rosalia: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Leontopithecus+rosalia",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Leontopithecus rosalia: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Leontopithecus%20rosalia&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "golden lion tamarin",
+      "leontopithecus rosalia",
+      "tamarin",
+      "monkey",
+      "small monkey",
+      "golden",
+      "brazil",
+      "rainforest",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Tamarin Singa Emas",
+      "kicker": "Mamalia · Monyet Dunia Baru",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "20–34 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "0,5–0,7 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "~15 tahun"
+        },
+        {
+          "label": "Ekor",
+          "value": "31–40 cm"
+        }
+      ],
+      "habitat": "Hutan hujan Atlantik pesisir di Brasil tenggara.",
+      "diet": "Buah, nektar, serangga, katak, dan kadal, dicari dengan jari panjangnya.",
+      "facts": [
+        "Surai emasnya membuatnya mirip singa mungil, tetapi beratnya kurang dari sekantong gula.",
+        "Upaya konservasi menyelamatkannya dari ambang kepunahan, kisah sukses sejati."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

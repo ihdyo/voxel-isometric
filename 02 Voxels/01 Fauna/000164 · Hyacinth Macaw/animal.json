@@ -1,0 +1,193 @@
+{
+  "code": "000164",
+  "common": "Hyacinth Macaw",
+  "scientific": "Anodorhynchus hyacinthinus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "feather": "#2145B8",
+      "ring": "#F2C230",
+      "bill": "#2A2A30",
+      "eye": "#1A1412"
+    },
+    "background": "#FAC9A3",
+    "background_name": "apricot",
+    "background_oklch": [
+      0.87,
+      0.075,
+      59.4
+    ],
+    "accent": null,
+    "why": "The apricot is the complement of the feather colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.0,
+      "measure": "length about 100 cm, the longest parrot; the long tail included",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "bird",
+    "actions": [
+      "pose",
+      "idle",
+      "flap"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Bird · Parrot family",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Aves",
+      "order": "Psittaciformes",
+      "family": "Psittacidae",
+      "genus": "Anodorhynchus",
+      "species": "A. hyacinthinus"
+    },
+    "conservation": {
+      "code": "VU",
+      "status": "Vulnerable",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "~100 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Wingspan",
+        "value": "1.2 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "1.2–1.7 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~50 yrs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Palm swamps, woodland and floodplains of central Brazil, Bolivia and Paraguay.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Palm nuts, cracked open with its massive bill, plus fruit and seeds.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It is the largest flying parrot, and its bill is strong enough to crack tough palm nuts.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "A pair mates for life and nests in tree hollows or cliffs.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Anodorhynchus hyacinthinus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Anodorhynchus+hyacinthinus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Anodorhynchus hyacinthinus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Anodorhynchus%20hyacinthinus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "hyacinth macaw",
+      "anodorhynchus hyacinthinus",
+      "macaw",
+      "parrot",
+      "blue macaw",
+      "brazil",
+      "pantanal",
+      "bird",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Makaw Biru",
+      "kicker": "Burung · Paruh bengkok",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "~100 cm"
+        },
+        {
+          "label": "Rentang",
+          "value": "1,2 m"
+        },
+        {
+          "label": "Berat",
+          "value": "1,2–1,7 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "~50 tahun"
+        }
+      ],
+      "habitat": "Rawa palem, hutan, dan dataran banjir di Brasil tengah, Bolivia, dan Paraguay.",
+      "diet": "Kacang palem, dipecah dengan paruh besarnya, plus buah dan biji.",
+      "facts": [
+        "Ini paruh bengkok terbesar yang bisa terbang, dan paruhnya cukup kuat memecah kacang palem keras.",
+        "Pasangan setia seumur hidup dan bersarang di lubang pohon atau tebing."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

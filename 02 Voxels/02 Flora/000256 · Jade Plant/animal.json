@@ -1,0 +1,193 @@
+{
+  "code": "000256",
+  "common": "Jade Plant",
+  "scientific": "Crassula ovata",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#4F9A5A",
+      "trunk": "#8A6A4A",
+      "edge": "#D8503A",
+      "bloom": "#F8E0EA"
+    },
+    "background": "#FEC4BE",
+    "background_name": "coral",
+    "background_oklch": [
+      0.871,
+      0.067,
+      25.3
+    ],
+    "accent": null,
+    "why": "The coral is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.0,
+      "measure": "height 0.6–1.5 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Plant · Succulent",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Saxifragales",
+      "family": "Crassulaceae",
+      "genus": "Crassula",
+      "species": "C. ovata"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "0.6–1.5 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "50+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Leaves",
+        "value": "plump",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "winter",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Rocky slopes and dry bush of South Africa; a popular houseplant worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun, little water and gritty soil; its plump leaves store water.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It can live for decades, and a leaf that falls on soil can grow roots and become a new plant.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It's called the 'money plant' in some places, because its round leaves look like coins.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Crassula ovata: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Crassula%20ovata",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Crassula ovata: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Crassula%20ovata&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "jade plant",
+      "crassula ovata",
+      "crassula",
+      "money plant",
+      "succulent",
+      "houseplant",
+      "plant",
+      "green",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory; check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Tanaman Giok",
+      "kicker": "Tanaman · Sukulen",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "0,6–1,5 m"
+        },
+        {
+          "label": "Usia",
+          "value": "50+ tahun"
+        },
+        {
+          "label": "Daun",
+          "value": "gemuk"
+        },
+        {
+          "label": "Mekar",
+          "value": "dingin"
+        }
+      ],
+      "habitat": "Lereng berbatu dan semak kering di Afrika Selatan; tanaman hias populer di seluruh dunia.",
+      "diet": "Matahari, sedikit air, dan tanah berkerikil; daunnya yang gemuk menyimpan air.",
+      "facts": [
+        "Ia bisa hidup puluhan tahun, dan daun yang jatuh ke tanah bisa berakar menjadi tanaman baru.",
+        "Di beberapa tempat ia disebut 'tanaman uang', karena daun bulatnya mirip koin."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

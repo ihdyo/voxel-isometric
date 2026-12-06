@@ -1,0 +1,191 @@
+{
+  "code": "000216",
+  "common": "Rainbow Eucalyptus",
+  "scientific": "Eucalyptus deglupta",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "trunk": "#4DB05A",
+      "blue": "#3A8AD6",
+      "orange": "#F28A2A",
+      "leaf": "#2E7A3A"
+    },
+    "background": "#FDC2CA",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.869,
+      0.068,
+      9.5
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the trunk colour, so the model pops against it.",
+    "size": {
+      "real_m": 40.0,
+      "measure": "height 30–75 m; posed shorter, as a young tree about 40 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Myrtle family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Myrtales",
+      "family": "Myrtaceae",
+      "genus": "Eucalyptus",
+      "species": "E. deglupta"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "30–75 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "100+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Bark",
+        "value": "rainbow",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Colours",
+        "value": "5+",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Tropical rainforests of New Guinea, Indonesia and the Philippines.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Warm rain and sun; it grows fast in wet tropical soil.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its bark peels in strips, and the fresh green inner bark ages to blue, purple, orange and red.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "It's the only eucalyptus that grows naturally in the Northern Hemisphere.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Eucalyptus deglupta: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Eucalyptus%20deglupta",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Eucalyptus deglupta: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Eucalyptus%20deglupta&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "rainbow eucalyptus",
+      "eucalyptus deglupta",
+      "eucalyptus",
+      "rainbow tree",
+      "colourful bark",
+      "tree",
+      "rainforest",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Eukaliptus Pelangi",
+      "kicker": "Pohon · Keluarga jambu-jambuan",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "30–75 m"
+        },
+        {
+          "label": "Usia",
+          "value": "100+ tahun"
+        },
+        {
+          "label": "Kulit",
+          "value": "pelangi"
+        },
+        {
+          "label": "Warna",
+          "value": "5+"
+        }
+      ],
+      "habitat": "Hutan hujan tropis Papua Nugini, Indonesia, dan Filipina.",
+      "diet": "Hujan hangat dan matahari; ia tumbuh cepat di tanah tropis basah.",
+      "facts": [
+        "Kulitnya mengelupas berlembar-lembar, dan kulit dalam hijau segar menua menjadi biru, ungu, oranye, dan merah.",
+        "Ia satu-satunya eukaliptus yang tumbuh alami di Belahan Bumi Utara."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

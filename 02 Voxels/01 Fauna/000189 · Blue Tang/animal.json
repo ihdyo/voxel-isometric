@@ -1,0 +1,195 @@
+{
+  "code": "000189",
+  "common": "Blue Tang",
+  "scientific": "Paracanthurus hepatus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "body": "#2F6FD6",
+      "mark": "#1A1A2A",
+      "tail": "#F6D03A",
+      "eye": "#1A1A1E"
+    },
+    "background": "#98E4E4",
+    "background_name": "reef aqua",
+    "background_oklch": [
+      0.87,
+      0.075,
+      195.9
+    ],
+    "accent": null,
+    "why": "The aqua of shallow reef water; it sets off the body so the model stands out.",
+    "size": {
+      "real_m": 0.28,
+      "measure": "length 25–31 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "swimmer",
+    "actions": [
+      "pose",
+      "idle",
+      "swim"
+    ],
+    "options": {
+      "tail_side": 1
+    },
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Fish · Surgeonfish",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Actinopterygii",
+      "order": "Acanthuriformes",
+      "family": "Acanthuridae",
+      "genus": "Paracanthurus",
+      "species": "P. hepatus"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "25–31 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~20 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Eats",
+        "value": "algae",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Tail",
+        "value": "yellow",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Coral reefs of the Indo-Pacific, hiding in branching coral when scared.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Plankton when young and algae as an adult, nibbled from the reef.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It's also called the palette surgeonfish, after the black 'palette' shape painted on its blue side.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "When threatened it can wedge into coral or play dead, and a sharp spine at its tail adds a defence.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Paracanthurus hepatus: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Paracanthurus+hepatus",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Paracanthurus hepatus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Paracanthurus%20hepatus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "blue tang",
+      "paracanthurus hepatus",
+      "regal tang",
+      "palette surgeonfish",
+      "reef fish",
+      "blue fish",
+      "fish",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Ikan Dokter Biru",
+      "kicker": "Ikan · Ikan dokter",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "25–31 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "~20 tahun"
+        },
+        {
+          "label": "Makan",
+          "value": "alga"
+        },
+        {
+          "label": "Ekor",
+          "value": "kuning"
+        }
+      ],
+      "habitat": "Terumbu karang Indo-Pasifik, bersembunyi di karang bercabang saat takut.",
+      "diet": "Plankton saat muda dan alga saat dewasa, dikerik dari terumbu.",
+      "facts": [
+        "Ia juga disebut ikan dokter palet, karena bentuk 'palet' hitam di sisi birunya.",
+        "Saat terancam ia menyelip di karang atau berpura-pura mati, dan duri tajam di ekornya jadi pertahanan."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

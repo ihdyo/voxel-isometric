@@ -1,0 +1,191 @@
+{
+  "code": "000284",
+  "common": "Tea Plant",
+  "scientific": "Camellia sinensis",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#2E7A3E",
+      "shoot": "#8AC25A",
+      "bloom": "#F7F5EE",
+      "centre": "#F2C230"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.5,
+      "measure": "height 1–2 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Shrub · Tea family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Ericales",
+      "family": "Theaceae",
+      "genus": "Camellia",
+      "species": "C. sinensis"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "1–2 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "100+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Picked",
+        "value": "2 leaves",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Blooms",
+        "value": "autumn",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Misty, humid hills of China, India and Southeast Asia; farmed in rows on hillsides.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Mild warmth, rain and acidic soil; it grows best on misty hillsides.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Green, black and white tea all come from the same plant, just prepared differently.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Pickers pluck the bud and two top leaves, called 'two leaves and a bud', for the best tea.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Camellia sinensis: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Camellia%20sinensis",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Camellia sinensis: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Camellia%20sinensis&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "tea plant",
+      "camellia sinensis",
+      "tea",
+      "green tea",
+      "tea leaves",
+      "shrub",
+      "plant",
+      "china"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Tanaman Teh",
+      "kicker": "Perdu · Keluarga teh",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "1–2 m"
+        },
+        {
+          "label": "Usia",
+          "value": "100+ tahun"
+        },
+        {
+          "label": "Dipetik",
+          "value": "2 daun"
+        },
+        {
+          "label": "Mekar",
+          "value": "gugur"
+        }
+      ],
+      "habitat": "Perbukitan berkabut dan lembap di Tiongkok, India, dan Asia Tenggara; ditanam berbaris di lereng.",
+      "diet": "Kehangatan sedang, hujan, dan tanah asam; ia tumbuh terbaik di lereng berkabut.",
+      "facts": [
+        "Teh hijau, hitam, dan putih berasal dari tanaman yang sama, hanya diolah secara berbeda.",
+        "Pemetik mengambil pucuk dan dua daun teratas, disebut 'dua daun dan satu pucuk', untuk teh terbaik."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

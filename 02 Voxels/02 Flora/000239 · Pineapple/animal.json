@@ -1,0 +1,191 @@
+{
+  "code": "000239",
+  "common": "Pineapple",
+  "scientific": "Ananas comosus",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "fruit": "#E8B02A",
+      "leaf": "#4F8A3A",
+      "crown": "#6AAA3A",
+      "dark": "#9A6A2A"
+    },
+    "background": "#B5D8FE",
+    "background_name": "cornflower",
+    "background_oklch": [
+      0.87,
+      0.065,
+      250.7
+    ],
+    "accent": null,
+    "why": "The cornflower is the complement of the fruit colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.0,
+      "measure": "height 1–1.5 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Plant · Bromeliad family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Poales",
+      "family": "Bromeliaceae",
+      "genus": "Ananas",
+      "species": "A. comosus"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "1–1.5 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~2 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Fruit",
+        "value": "1 a plant",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Ripens",
+        "value": "in 18 mo",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Sunny tropical lowlands; first grown in South America, now farmed worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun, warmth and sandy, well-drained soil; it stores water in its stiff leaves.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "A pineapple is many fruits fused together: each 'scale' on the skin is one little flower's fruit.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "You can grow a new plant by planting the leafy crown from the top of the fruit.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Ananas comosus: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Ananas%20comosus",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Ananas comosus: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Ananas%20comosus&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "pineapple",
+      "ananas comosus",
+      "tropical fruit",
+      "fruit plant",
+      "bromeliad",
+      "plant",
+      "hawaii",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Nanas",
+      "kicker": "Tanaman · Keluarga bromelia",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "1–1,5 m"
+        },
+        {
+          "label": "Usia",
+          "value": "~2 tahun"
+        },
+        {
+          "label": "Buah",
+          "value": "1/tanaman"
+        },
+        {
+          "label": "Matang",
+          "value": "18 bulan"
+        }
+      ],
+      "habitat": "Dataran rendah tropis cerah; pertama ditanam di Amerika Selatan, kini di seluruh dunia.",
+      "diet": "Matahari, hangat, dan tanah berpasir berdrainase baik; ia menyimpan air di daunnya yang kaku.",
+      "facts": [
+        "Nanas adalah banyak buah yang menyatu: tiap 'sisik' di kulitnya adalah buah dari satu bunga kecil.",
+        "Kamu bisa menanam tanaman baru dengan menanam mahkota berdaun dari ujung buahnya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

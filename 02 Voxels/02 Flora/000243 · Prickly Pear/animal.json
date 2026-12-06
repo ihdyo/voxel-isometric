@@ -1,0 +1,193 @@
+{
+  "code": "000243",
+  "common": "Prickly Pear",
+  "scientific": "Opuntia ficus-indica",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "pad": "#5E9A4A",
+      "fruit": "#D8365A",
+      "spine": "#F2E8C8",
+      "bloom": "#F2B82A"
+    },
+    "background": "#F1C3EC",
+    "background_name": "orchid",
+    "background_oklch": [
+      0.87,
+      0.075,
+      329.8
+    ],
+    "accent": null,
+    "why": "The orchid is the complement of the pad colour, so the model pops against it.",
+    "size": {
+      "real_m": 4.0,
+      "measure": "height 3–5 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Cactus · Cactus family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Caryophyllales",
+      "family": "Cactaceae",
+      "genus": "Opuntia",
+      "species": "O. ficus-indica"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "3–5 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "20+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Pads",
+        "value": "flat",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Fruit",
+        "value": "tunas",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Hot, dry lands of Mexico; grown in warm regions worldwide, including the Mediterranean.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun and rare rain; its thick flat pads store water.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its flat green pads are really stems, and its sweet red-purple fruit, called tunas, is eaten fresh.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Young pads, called nopales, are a popular vegetable in Mexican cooking.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Opuntia ficus-indica: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Opuntia%20ficus-indica",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Opuntia ficus-indica: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Opuntia%20ficus-indica&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "prickly pear",
+      "opuntia ficus-indica",
+      "opuntia",
+      "nopal",
+      "cactus",
+      "desert",
+      "mexico",
+      "succulent",
+      "plant"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status not recalled with confidence: check the Red List."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kaktus Pir Berduri",
+      "kicker": "Kaktus · Keluarga kaktus",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "3–5 m"
+        },
+        {
+          "label": "Usia",
+          "value": "20+ tahun"
+        },
+        {
+          "label": "Pad",
+          "value": "pipih"
+        },
+        {
+          "label": "Buah",
+          "value": "tuna"
+        }
+      ],
+      "habitat": "Lahan panas dan kering di Meksiko; ditanam di wilayah hangat, termasuk Mediterania.",
+      "diet": "Matahari dan hujan langka; padnya yang tebal dan pipih menyimpan air.",
+      "facts": [
+        "Pad hijau pipihnya sebenarnya batang, dan buah merah-ungu manisnya, tuna, dimakan segar.",
+        "Pad mudanya, nopal, adalah sayuran populer dalam masakan Meksiko."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

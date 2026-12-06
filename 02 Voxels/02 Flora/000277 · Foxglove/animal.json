@@ -1,0 +1,193 @@
+{
+  "code": "000277",
+  "common": "Foxglove",
+  "scientific": "Digitalis purpurea",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "bloom": "#C94A9A",
+      "leaf": "#6AA060",
+      "spot": "#6A2A5A",
+      "stem": "#7AAA6A"
+    },
+    "background": "#C4DFAB",
+    "background_name": "lime",
+    "background_oklch": [
+      0.871,
+      0.075,
+      130.2
+    ],
+    "accent": null,
+    "why": "The lime is the complement of the bloom colour, so the model pops against it.",
+    "size": {
+      "real_m": 1.5,
+      "measure": "height 1–2 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Flower · Plantain family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Lamiales",
+      "family": "Plantaginaceae",
+      "genus": "Digitalis",
+      "species": "D. purpurea"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "1–2 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "2 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Bells",
+        "value": "to 80",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Poison",
+        "value": "yes",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Woodland clearings, hillsides and hedges of western Europe; grown in cottage gardens.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Dappled sun and moist, well-drained soil; it blooms in its second year.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Bees crawl right inside its pink, speckled bells to find the nectar and pollen.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "All parts of the plant are poisonous, and a medicine for the heart comes from it, in tiny, careful doses.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Digitalis purpurea: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Digitalis%20purpurea",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Digitalis purpurea: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Digitalis%20purpurea&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "foxglove",
+      "digitalis purpurea",
+      "digitalis",
+      "pink flower",
+      "wildflower",
+      "cottage garden",
+      "poison",
+      "plant",
+      "nature"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only.",
+    "Status recalled from memory; check the Red List. Every part is poisonous."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Foxglove",
+      "kicker": "Bunga · Keluarga plantain",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "1–2 m"
+        },
+        {
+          "label": "Usia",
+          "value": "2 tahun"
+        },
+        {
+          "label": "Lonceng",
+          "value": "hingga 80"
+        },
+        {
+          "label": "Racun",
+          "value": "ya"
+        }
+      ],
+      "habitat": "Tanah lapang hutan, lereng, dan pagar di Eropa barat; ditanam di taman pondok.",
+      "diet": "Matahari berbayang dan tanah lembap berdrainase baik; ia mekar pada tahun keduanya.",
+      "facts": [
+        "Lebah merangkak masuk ke dalam lonceng merah mudanya yang berbintik untuk mencari nektar dan serbuk sari.",
+        "Semua bagian tanaman beracun, dan obat jantung berasal darinya, dalam dosis kecil yang hati-hati."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

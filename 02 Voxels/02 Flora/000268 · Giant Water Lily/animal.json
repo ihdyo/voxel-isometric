@@ -1,0 +1,190 @@
+{
+  "code": "000268",
+  "common": "Giant Water Lily",
+  "scientific": "Victoria amazonica",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "pad": "#4F9A5A",
+      "rim": "#8A3A4A",
+      "bloom": "#F7D5E0",
+      "rib": "#A83A4A"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the pad colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.5,
+      "measure": "pad diameter up to 3 m; shown at the flower and pad edge height about 0.5 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Aquatic · Water lily family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Nymphaeales",
+      "family": "Nymphaeaceae",
+      "genus": "Victoria",
+      "species": "V. amazonica"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Pad",
+        "value": "to 3 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Holds",
+        "value": "~45 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Bloom",
+        "value": "2 nights",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Home",
+        "value": "Amazon",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Still backwaters, lakes and floodplain pools of the Amazon basin.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Full sun and warm, still, nutrient-rich water; it grows huge in a single season.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its round pads can grow up to 3 metres across, and strong ones hold a child on top.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its flower opens white on the first night and turns pink on the second, warm inside to attract beetles.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Victoria amazonica: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Victoria%20amazonica",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Victoria amazonica: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Victoria%20amazonica&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "giant water lily",
+      "victoria amazonica",
+      "amazon",
+      "water lily",
+      "aquatic plant",
+      "pond",
+      "plant"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Teratai Raksasa",
+      "kicker": "Tanaman air · Keluarga teratai",
+      "stats": [
+        {
+          "label": "Daun",
+          "value": "maks 3 m"
+        },
+        {
+          "label": "Tahan",
+          "value": "~45 kg"
+        },
+        {
+          "label": "Mekar",
+          "value": "2 malam"
+        },
+        {
+          "label": "Asal",
+          "value": "Amazon"
+        }
+      ],
+      "habitat": "Rawa belakang yang tenang, danau, dan kolam dataran banjir di lembah Amazon.",
+      "diet": "Matahari penuh dan air hangat tenang kaya hara; ia tumbuh raksasa dalam satu musim.",
+      "facts": [
+        "Daun bulatnya bisa selebar 3 meter, dan yang kuat sanggup menahan seorang anak di atasnya.",
+        "Bunganya putih di malam pertama, merah muda di malam kedua, dan hangat di dalam untuk menarik kumbang."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

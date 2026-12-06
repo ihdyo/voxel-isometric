@@ -1,0 +1,191 @@
+{
+  "code": "000255",
+  "common": "Snake Plant",
+  "scientific": "Dracaena trifasciata",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#3E8A4A",
+      "band": "#2A5E3A",
+      "edge": "#E8D45A",
+      "pot": "#D8A070"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.9,
+      "measure": "height 0.6–1.2 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Plant · Asparagus family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Asparagales",
+      "family": "Asparagaceae",
+      "genus": "Dracaena",
+      "species": "D. trifasciata"
+    },
+    "conservation": {
+      "code": "NE",
+      "status": "Not Evaluated",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "0.6–1.2 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "10+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Light",
+        "value": "any",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Water",
+        "value": "little",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Dry forests and rocky places of tropical West Africa; grown indoors worldwide.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Low or bright light and very little water; it is nearly impossible to kill.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It stores water in its thick leaves and can survive weeks without any, so it's a champion of neglected corners.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its leaves are called 'mother-in-law's tongue' because of their sharp, pointed shape.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Dracaena trifasciata: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Dracaena%20trifasciata",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Dracaena trifasciata: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Dracaena%20trifasciata&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "snake plant",
+      "dracaena trifasciata",
+      "mother-in-law's tongue",
+      "sansevieria",
+      "houseplant",
+      "succulent",
+      "plant",
+      "green"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Lidah Mertua",
+      "kicker": "Tanaman · Keluarga asparagus",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "0,6–1,2 m"
+        },
+        {
+          "label": "Usia",
+          "value": "10+ tahun"
+        },
+        {
+          "label": "Cahaya",
+          "value": "apa saja"
+        },
+        {
+          "label": "Air",
+          "value": "sedikit"
+        }
+      ],
+      "habitat": "Hutan kering dan tempat berbatu di Afrika Barat tropis; ditanam di dalam ruangan di seluruh dunia.",
+      "diet": "Cahaya redup atau terang dan sangat sedikit air; nyaris mustahil dimatikan.",
+      "facts": [
+        "Ia menyimpan air di daun tebalnya dan tahan berminggu-minggu tanpa air, juara sudut yang terlupakan.",
+        "Daunnya disebut 'lidah mertua' karena bentuknya yang tajam dan runcing."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

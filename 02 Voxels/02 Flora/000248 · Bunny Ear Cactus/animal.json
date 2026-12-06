@@ -1,0 +1,192 @@
+{
+  "code": "000248",
+  "common": "Bunny Ear Cactus",
+  "scientific": "Opuntia microdasys",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "pad": "#6AA04A",
+      "dot": "#F2E8C0",
+      "bloom": "#F2C82A",
+      "dark": "#3E6E3A"
+    },
+    "background": "#FEC3C6",
+    "background_name": "rose pink",
+    "background_oklch": [
+      0.871,
+      0.068,
+      15.2
+    ],
+    "accent": null,
+    "why": "The rose pink is the complement of the pad colour, so the model pops against it.",
+    "size": {
+      "real_m": 0.5,
+      "measure": "height 40–60 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Cactus · Cactus family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Caryophyllales",
+      "family": "Cactaceae",
+      "genus": "Opuntia",
+      "species": "O. microdasys"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "40–60 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "20+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Spines",
+        "value": "none",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Dots",
+        "value": "glochids",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Dry desert plains of northern and central Mexico.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun and rare rain; it stores water in its flat, oval pads.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It has no long spines, but its soft-looking dots hide tiny barbed hairs called glochids that stick to skin.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Its pairs of oval pads look like a bunny's ears, giving it the name.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Opuntia microdasys: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Opuntia%20microdasys",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Opuntia microdasys: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Opuntia%20microdasys&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "bunny ear cactus",
+      "opuntia microdasys",
+      "opuntia",
+      "cactus",
+      "desert",
+      "mexico",
+      "succulent",
+      "plant",
+      "cute"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Kaktus Telinga Kelinci",
+      "kicker": "Kaktus · Keluarga kaktus",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "40–60 cm"
+        },
+        {
+          "label": "Usia",
+          "value": "20+ tahun"
+        },
+        {
+          "label": "Duri",
+          "value": "tidak ada"
+        },
+        {
+          "label": "Titik",
+          "value": "glokid"
+        }
+      ],
+      "habitat": "Dataran gurun kering di Meksiko utara dan tengah.",
+      "diet": "Matahari dan hujan langka; ia menyimpan air di padnya yang pipih dan lonjong.",
+      "facts": [
+        "Ia tak punya duri panjang, tetapi titik lembutnya menyimpan rambut berkait kecil, glokid, yang menempel di kulit.",
+        "Pad lonjongnya yang berpasangan tampak seperti telinga kelinci, asal namanya."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "code": "000213",
+  "common": "Umbrella Thorn Acacia",
+  "scientific": "Vachellia tortilis",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "leaf": "#7A9A3A",
+      "bark": "#6A5446",
+      "thorn": "#F0E6D0",
+      "dry": "#B8A05A"
+    },
+    "background": "#F1C3EC",
+    "background_name": "orchid",
+    "background_oklch": [
+      0.87,
+      0.075,
+      329.8
+    ],
+    "accent": null,
+    "why": "The orchid is the complement of the leaf colour, so the model pops against it.",
+    "size": {
+      "real_m": 10.0,
+      "measure": "height 4–21 m",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "sitter",
+    "actions": [
+      "pose",
+      "idle"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Tree · Legume family",
+    "classification": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Vachellia",
+      "species": "V. tortilis"
+    },
+    "conservation": {
+      "code": "LC",
+      "status": "Least Concern",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Height",
+        "value": "4–21 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "100+ yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Roots",
+        "value": "to 30 m",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Thorns",
+        "value": "pairs",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Dry savannas and semi-deserts of Africa and the Middle East.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Sun and scarce rain; very deep roots find water far below the ground.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "Its flat, umbrella-shaped crown gives shade to giraffes, lions and anyone in the heat of the savanna.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Pairs of sharp thorns protect its tiny leaves from the animals that browse them.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Vachellia tortilis: plant record (lookup page: to be read at the research step)",
+      "publisher": "Plants of the World Online, Royal Botanic Gardens, Kew (search; the species page was not opened)",
+      "url": "https://powo.science.kew.org/results?q=Vachellia%20tortilis",
+      "accessed": null,
+      "peer_reviewed": "no (curated database); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Vachellia tortilis: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Vachellia%20tortilis&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "umbrella thorn acacia",
+      "vachellia tortilis",
+      "acacia",
+      "umbrella thorn",
+      "flat-top tree",
+      "savanna",
+      "africa",
+      "tree",
+      "nature",
+      "desert tree"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the flora records for volume 1 (000202–000300, with the Saguaro 000101): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Akasia Payung Berduri",
+      "kicker": "Pohon · Keluarga polong",
+      "stats": [
+        {
+          "label": "Tinggi",
+          "value": "4–21 m"
+        },
+        {
+          "label": "Usia",
+          "value": "100+ tahun"
+        },
+        {
+          "label": "Akar",
+          "value": "hingga 30 m"
+        },
+        {
+          "label": "Duri",
+          "value": "berpasang"
+        }
+      ],
+      "habitat": "Sabana dan semigurun kering di Afrika dan Timur Tengah.",
+      "diet": "Matahari dan hujan langka; akar yang sangat dalam menemukan air jauh di bawah tanah.",
+      "facts": [
+        "Tajuknya yang datar seperti payung menaungi jerapah, singa, dan siapa saja di panas sabana.",
+        "Duri tajam berpasangan melindungi daunnya yang kecil dari hewan yang merumput."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}

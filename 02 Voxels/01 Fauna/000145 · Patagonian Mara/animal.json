@@ -1,0 +1,192 @@
+{
+  "code": "000145",
+  "common": "Patagonian Mara",
+  "scientific": "Dolichotis patagonum",
+  "status": "Research",
+  "facing": "+X",
+  "look": {
+    "palette": {
+      "coat": "#9A8268",
+      "belly": "#F2E8D8",
+      "dark": "#4A3E34",
+      "eye": "#1A120D"
+    },
+    "background": "#E3D59C",
+    "background_name": "steppe butter yellow",
+    "background_oklch": [
+      0.871,
+      0.075,
+      96.0
+    ],
+    "accent": null,
+    "why": "The butter yellow of dry steppe; it sets off the coat so the model stands out.",
+    "size": {
+      "real_m": 0.8,
+      "measure": "head-and-body 69–75 cm",
+      "source": [
+        1
+      ]
+    }
+  },
+  "motion": {
+    "plan": "walker",
+    "actions": [
+      "pose",
+      "idle",
+      "walk"
+    ],
+    "status": "planned 2026-12-06: no model yet; the plan and actions are set from the body plan (animal.json, key-prompt.md)"
+  },
+  "info": {
+    "kicker": "Mammal · Rodent",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia",
+      "order": "Rodentia",
+      "family": "Caviidae",
+      "genus": "Dolichotis",
+      "species": "D. patagonum"
+    },
+    "conservation": {
+      "code": "NT",
+      "status": "Near Threatened",
+      "assessed": "",
+      "trend": "",
+      "source": [
+        2
+      ]
+    },
+    "stats": [
+      {
+        "label": "Length",
+        "value": "69–75 cm",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Weight",
+        "value": "8–16 kg",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Lifespan",
+        "value": "~14 yrs",
+        "source": [
+          1
+        ]
+      },
+      {
+        "label": "Pairs",
+        "value": "for life",
+        "source": [
+          1
+        ]
+      }
+    ],
+    "habitat": {
+      "text": "Dry grasslands and scrub of Argentina, including Patagonia.",
+      "source": [
+        1
+      ]
+    },
+    "diet": {
+      "text": "Grasses and herbs, nibbled in the cool of the day.",
+      "source": [
+        1
+      ]
+    },
+    "facts": [
+      {
+        "text": "It looks like a hare on long legs, but it's a rodent and a cousin of the guinea pig.",
+        "source": [
+          1
+        ]
+      },
+      {
+        "text": "Mates stay together for life, and pups wait in a shared burrow.",
+        "source": [
+          1
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Dolichotis patagonum: species account (lookup page: to be read at the research step)",
+      "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology (search; the species page was not opened)",
+      "url": "https://animaldiversity.org/search/?q=Dolichotis+patagonum",
+      "accessed": null,
+      "peer_reviewed": "no (edited species account); NOT READ YET: general knowledge until verified"
+    },
+    {
+      "id": 2,
+      "title": "Dolichotis patagonum: IUCN Red List assessment (lookup page: to be read at the research step)",
+      "publisher": "IUCN Red List of Threatened Species (search; the assessment was not opened)",
+      "url": "https://www.iucnredlist.org/search?query=Dolichotis%20patagonum&searchType=species",
+      "accessed": null,
+      "peer_reviewed": "yes (assessment) but NOT READ YET: status from general knowledge until verified"
+    }
+  ],
+  "stock": {
+    "title": null,
+    "info_title": null,
+    "keywords": [
+      "patagonian mara",
+      "dolichotis patagonum",
+      "mara",
+      "rodent",
+      "patagonia",
+      "argentina",
+      "long legs",
+      "wildlife"
+    ]
+  },
+  "approvals": {
+    "preview": null,
+    "final": null
+  },
+  "notes": [
+    "Seeded 2026-12-06 (owner: create the fauna records for volume 2 (000102–000201): records and mds only, the model is prompted later).",
+    "DRAFT FROM GENERAL KNOWLEDGE: every figure, the IUCN status and the taxonomy are NOT checked against sources. Sources 1 and 2 are lookup pages (search results) that were not opened; at the research step replace them with the species page and the assessment's DOI, verify every card fact, and fill conservation.assessed and trend.",
+    "No photographs: the owner removed the photo from every item, so there are none to download or log; the record is text only."
+  ],
+  "history": [
+    "2026-12-06 Research (folder created; record and docs seeded, no model yet)"
+  ],
+  "i18n": {
+    "id": {
+      "common": "Mara Patagonia",
+      "kicker": "Mamalia · Pengerat",
+      "stats": [
+        {
+          "label": "Panjang",
+          "value": "69–75 cm"
+        },
+        {
+          "label": "Berat",
+          "value": "8–16 kg"
+        },
+        {
+          "label": "Usia",
+          "value": "~14 tahun"
+        },
+        {
+          "label": "Pasangan",
+          "value": "setia"
+        }
+      ],
+      "habitat": "Padang rumput kering dan semak di Argentina, termasuk Patagonia.",
+      "diet": "Rumput dan herba, dikunyah pada saat udara sejuk.",
+      "facts": [
+        "Ia tampak seperti kelinci berkaki panjang, tetapi ia pengerat dan kerabat marmut.",
+        "Pasangan setia seumur hidup, dan anaknya menunggu di liang bersama."
+      ],
+      "note": "Bahasa Indonesia, translated from info (the same facts and sources)"
+    }
+  }
+}
